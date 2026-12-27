@@ -85,7 +85,7 @@ cime-feed/
 
 ### C. React Frontend & Local Server (`web/` & `serve.sh`)
 1. **UI/UX (`web/src/`):**
-   - Two sections that are never mixed: **Vulnerabilities** (all vulnerability domains, `index.json`) and **News** (`data/news/`, `news.json`), with categories `news`, `alerts`, `vendor-updates`, `research`, `exploits`, `community`.
+   - Two sections that are never mixed: **Vulnerabilities** (all vulnerability domains, `index.json`) and **News** (`data/news/`, `news.json`), with categories `news`, `alerts`, `vendor-updates`, `research`, `exploits`, `community`, `writeups`.
    - Dark-mode security analyst aesthetic (crisp borders, monospace metadata badges, high contrast).
    - Dynamic filters derived from the generated index: Instant live search input (across title, summary, source, tags), Domain selector (`All`, `frontend`, etc.—auto-populated as new domains appear in `data/`), and Category filter tabs; items grouped under date lines.
    - **Pagination (`Pagination.tsx`):** Full numeric pagination (`1, 2, 3, 4, 5 ... N`) with Previous/Next buttons, ellipsis truncation for large page counts (`1000+`), page size selector (`25`, `50`, `100`), and a direct "Go to page" input.

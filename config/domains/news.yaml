@@ -11,6 +11,7 @@ categories:
   - slug: research
   - slug: exploits
   - slug: community
+  - slug: writeups
 feeds:
   - {name: BleepingComputer, category: news, url: https://www.bleepingcomputer.com/feed/}
   - {name: The Hacker News, category: news, url: https://feeds.feedburner.com/TheHackersNews}
@@ -60,3 +61,13 @@ feeds:
   - {name: Debian, category: vendor-updates, url: https://www.debian.org/security/dsa}
   - {name: Lobsters, category: community, url: https://lobste.rs/t/security.rss}
   - {name: Hacker News, category: community, url: "https://hnrss.org/newest?q=CVE&points=30"}
+  - {name: InfoSec Write-ups, category: writeups, url: https://infosecwriteups.com/feed}
+  - {name: Intigriti, category: writeups, url: https://www.intigriti.com/researchers/blog/feed}
+  - {name: YesWeHack, category: writeups, url: https://www.yeswehack.com/feed}
+  - {name: Orange Tsai, category: writeups, url: https://blog.orange.tw/atom.xml}
+  - {name: Doyensec, category: writeups, url: https://blog.doyensec.com/atom.xml}
+  - {name: STAR Labs, category: writeups, url: https://starlabs.sg/blog/index.xml}
+  - {name: Exodus Intelligence, category: writeups, url: https://blog.exodusintel.com/feed/}
+  - {name: Trail of Bits, category: writeups, url: https://blog.trailofbits.com/feed/}
+  - {name: secret.club, category: writeups, url: https://secret.club/feed.xml}
+  - {name: 0xdf, category: writeups, url: https://0xdf.gitlab.io/feed.xml}
