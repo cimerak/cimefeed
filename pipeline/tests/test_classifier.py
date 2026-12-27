@@ -6,7 +6,7 @@ from cime_feed.classifier import classify
 from cime_feed.cli import load_domains
 from cime_feed.collectors import Item
 
-CONFIG = load_domains(Path(__file__).parents[2])[0]
+CONFIG = next(c for c in load_domains(Path(__file__).parents[2]) if c["domain"] == "frontend")
 
 
 def item(title, **kwargs):

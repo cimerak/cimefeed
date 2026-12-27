@@ -59,12 +59,13 @@ cime-feed/
 ### A. Extensible Python Ingestion & Granular Storage (`pipeline/`)
 1. **Dependencies:** `httpx`, `feedparser`, `pyyaml`, `pytest`, `respx`.
 2. **Extensibility by Design (Config-Driven):**
-   - Load every `*.yaml` file in `config/domains/` dynamically (`frontend.yaml` and `backend.yaml` active now; `priority` sets which picks first). Adding a new domain later (e.g., `backend.yaml`, `web3.yaml`, `windows.yaml`) requires only dropping in a new YAML file—no core pipeline rewrites.
+   - Load every `*.yaml` file in `config/domains/` dynamically (`supply-chain.yaml`, `frontend.yaml` and `backend.yaml` active now; `priority` sets which picks first). Adding a new domain later (e.g., `backend.yaml`, `web3.yaml`, `windows.yaml`) requires only dropping in a new YAML file—no core pipeline rewrites.
 3. **Strict Deduplication (`state.py`):**
    - Canonicalize every URL before hashing: lowercase scheme/host, strip `utm_*`/`ref` query parameters, strip URL fragments (`#...`), and strip trailing slashes.
    - Compare `sha256(canonical_url)` against the URLs already stored; there is no separate registry file.
 4. **Resilient Collectors (`collectors/`):**
    - **GHSA (`ghsa.py`):** Uses `GITHUB_TOKEN` (via `${{ secrets.GITHUB_TOKEN }}` in CI, with unauthenticated fallback locally) against GitHub GraphQL/REST Advisories API parameterized by the domain config's ecosystem (`NPM`) and client-side CWEs (`CWE-79`, `CWE-1321`, `CWE-352`, `CWE-601`, `CWE-346`, `CWE-94`, `CWE-1021`).
+   - **Supply chain (`supply-chain.yaml`):** GHSA malware advisories (newest 1,000 per run), CWE-506 advisories (reviewed and unreviewed), GitHub Actions advisories and KEV "malicious code" entries. Each GHSA block can set `type`, `sort` and `category`.
    - **RSS/Atom (`rss.py`):** Per-feed `try/except` isolation, 10s connect / 15s read timeout, custom User-Agent. Defaults in `frontend.yaml`: PortSwigger Research (`https://portswigger.net`), Chrome Releases (`https://googleblog.com`), WebKit Security (`https://webkit.org`), Mozilla Security (`https://mozilla.org`).
    - **Backend (`backend.yaml`):** Node.js, Python, Java, PHP, Go, Ruby, .NET and Rust via a GHSA package watch list; C/C++ libraries via NVD product names (`nvd.py`) and the oss-security list.
 5. **Routing & Storage (`classifier.py` & `storage.py`):**

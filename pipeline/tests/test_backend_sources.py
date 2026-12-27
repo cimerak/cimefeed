@@ -49,4 +49,23 @@ def test_mailing_list_replies_are_skipped():
 
 def test_priority_decides_which_domain_goes_first():
     root = Path(__file__).parents[2]
-    assert [c["domain"] for c in cli.load_domains(root)] == ["frontend", "backend"]
+    assert [c["domain"] for c in cli.load_domains(root)] == ["supply-chain", "frontend", "backend"]
+
+
+@respx.mock
+def test_ghsa_malware_block_says_which_versions_are_bad():
+    advisory = {
+        "type": "malware", "html_url": "https://g.test/1", "published_at": "2026-12-01T00:00:00Z",
+        "summary": "Malicious code in evil (npm)",
+        "description": "## Source: scanner (abc123)\nSteals tokens.",
+        "vulnerabilities": [{"package": {"ecosystem": "npm", "name": "evil"},
+                             "vulnerable_version_range": "= 1.0.1"}],
+    }
+    route = respx.get(ghsa.API).respond(json=[advisory])
+
+    [item] = ghsa.collect([{"type": "malware", "category": "malicious-package"}])
+
+    assert dict(route.calls[0].request.url.params)["type"] == "malware"
+    assert item.category == "malicious-package"
+    assert item.text == "Bad versions: 1.0.1. Steals tokens."
+    assert item.tags == ["evil", "npm"]

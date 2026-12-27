@@ -1,0 +1,28 @@
+domain: supply-chain
+
+# Picks first, so poisoned packages and software land here rather than in another domain.
+priority: 0
+
+keep_months: 6
+
+# Each block is one GitHub advisory query. `category` files its results directly.
+ghsa:
+  # Malicious packages (npm, PyPI, RubyGems, ...). A separate list, not returned by normal queries.
+  # 10 pages = the newest 1,000.
+  - {type: malware, sort: published, max_pages: 10, category: malicious-package}
+  # Trusted software that was poisoned: reviewed, then not yet reviewed (WordPress plugins, crates, ...).
+  - {cwes: [CWE-506], sort: published, max_pages: 3, category: compromised-software}
+  - {type: unreviewed, cwes: [CWE-506], sort: published, max_pages: 3, category: compromised-software}
+  # GitHub Actions: the CI/CD side of the supply chain.
+  - {ecosystem: actions, max_pages: 3, category: ci-cd}
+
+# Exploited-in-the-wild entries for software shipped with malicious code.
+kev:
+  match: [malicious code]
+
+default_category: compromised-software
+
+categories:
+  - slug: compromised-software
+  - slug: malicious-package
+  - slug: ci-cd
