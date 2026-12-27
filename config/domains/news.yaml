@@ -38,3 +38,14 @@ feeds:
   # Sploitus is a flood of unvetted PoCs: keep only those tied to a CVE.
   - {name: Sploitus, category: exploits, require_any: [CVE-], url: https://sploitus.com/rss}
   - {name: Metasploit, category: exploits, url: https://www.rapid7.com/blog/tag/metasploit/rss/}
+  # The update guide lists thousands of CVEs a quarter: keep remote code execution only.
+  - {name: Microsoft MSRC, category: vendor-updates, require_any: [Remote Code Execution], url: https://api.msrc.microsoft.com/update-guide/rss}
+  - {name: Microsoft Security, category: research, url: https://www.microsoft.com/en-us/security/blog/feed/}
+  - {name: Apple Security Research, category: research, url: https://security.apple.com/blog/feed.rss}
+  # Android has no bulletin feed; Google's security blog covers it.
+  - {name: Google Security, category: research, url: https://blog.google/security/rss/}
+  - {name: Google Threat Intelligence, category: research, url: https://cloudblog.withgoogle.com/topics/threat-intelligence/rss/}
+  - {name: Zero Day Initiative, category: alerts, url: https://www.zerodayinitiative.com/rss/published/}
+  - {name: ZDI Blog, category: research, url: "https://www.thezdi.com/blog?format=rss"}
+  - {name: AWS, category: vendor-updates, url: https://aws.amazon.com/security/security-bulletins/rss/feed/}
+  - {name: Debian, category: vendor-updates, url: https://www.debian.org/security/dsa}
