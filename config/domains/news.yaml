@@ -9,6 +9,7 @@ categories:
   - slug: alerts
   - slug: vendor-updates
   - slug: research
+  - slug: exploits
 feeds:
   - {name: BleepingComputer, category: news, url: https://www.bleepingcomputer.com/feed/}
   - {name: The Hacker News, category: news, url: https://feeds.feedburner.com/TheHackersNews}
@@ -17,6 +18,7 @@ feeds:
   - {name: CISA Advisories, category: alerts, url: https://www.cisa.gov/cybersecurity-advisories/all.xml}
   - {name: NCSC UK, category: alerts, url: https://www.ncsc.gov.uk/api/1/services/v1/all-rss-feed.xml}
   - {name: CERT-EU, category: alerts, url: https://cert.europa.eu/publications/security-advisories-rss}
+  - {name: oss-security, category: alerts, url: https://seclists.org/rss/oss-sec.rss}
   - {name: Cisco, category: vendor-updates, url: https://sec.cloudapps.cisco.com/security/center/psirtrss20/CiscoSecurityAdvisory.xml}
   - {name: Fortinet, category: vendor-updates, url: https://www.fortiguard.com/rss/ir.xml}
   - {name: Palo Alto, category: vendor-updates, url: https://security.paloaltonetworks.com/rss.xml}
@@ -31,3 +33,8 @@ feeds:
   - {name: Wiz, category: research, url: https://www.wiz.io/feed/rss.xml}
   - {name: Socket, category: research, url: https://socket.dev/api/blog/feed.atom}
   - {name: ReversingLabs, category: research, url: https://www.reversinglabs.com/blog/rss.xml}
+  - {name: Exploit-DB, category: exploits, url: https://www.exploit-db.com/rss.xml}
+  - {name: Full Disclosure, category: exploits, url: https://seclists.org/rss/fulldisclosure.rss}
+  # Sploitus is a flood of unvetted PoCs: keep only those tied to a CVE.
+  - {name: Sploitus, category: exploits, require_any: [CVE-], url: https://sploitus.com/rss}
+  - {name: Metasploit, category: exploits, url: https://www.rapid7.com/blog/tag/metasploit/rss/}
