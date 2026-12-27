@@ -1,6 +1,7 @@
 """Entrypoint: python -m cime_feed.cli run"""
 
 import argparse
+import json
 import logging
 import re
 import sys
@@ -12,7 +13,7 @@ import yaml
 from . import storage
 from .classifier import classify
 from .collectors import ghsa, iso_utc, kev, mfsa, rss
-from .state import SeenStore, url_hash, write_json
+from .state import url_hash, write_text
 
 log = logging.getLogger("cime_feed")
 API_SOURCES = {"ghsa": ghsa, "kev": kev, "mfsa": mfsa}
@@ -39,13 +40,15 @@ def load_domains(root: Path) -> list[dict]:
 def run(root: Path, limit: int | None = None) -> int:
     """limit caps the number of new items per source, per domain."""
     data_dir = root / "data"
-    seen = SeenStore(data_dir / ".seen_hashes.json")
+    # What is already stored is the dedup registry.
+    seen = {url_hash(r["url"]) for r in storage.read_all(data_dir)}
     configs = load_domains(root)
     if not configs:
         log.error("no domain configs in %s", root / "config" / "domains")
         return 1
 
-    records, attempted, broken = [], 0, []
+    stored, attempted, broken = 0, 0, []
+    now = datetime.now(timezone.utc)
     for config in configs:
         feeds = config.get("feeds", [])
         items, failed = rss.collect(feeds)
@@ -61,8 +64,13 @@ def run(root: Path, limit: int | None = None) -> int:
                 log.warning("%s failed: %s", key, error)
                 broken.append(key.upper())
 
+        keep = config.get("keep_months")  # unset means keep everything
+        oldest = storage.cutoff_month(now.date(), keep) if keep is not None else ""
+        records = []
         counts: dict[str, int] = {}
         for item in sorted(items, key=lambda i: i.published_at, reverse=True):
+            if item.published_at[:7] < oldest:
+                continue
             digest = url_hash(item.url)
             if digest in seen or (limit is not None and counts.get(item.source, 0) >= limit):
                 continue
@@ -73,10 +81,6 @@ def run(root: Path, limit: int | None = None) -> int:
             counts[item.source] = counts.get(item.source, 0) + 1
             records.append(
                 {
-                    "id": digest[:16],
-                    "hash": digest,
-                    "domain": config["domain"],
-                    "date": item.published_at[:10],
                     "published_at": item.published_at,
                     "category": category,
                     "title": item.title,
@@ -88,20 +92,21 @@ def run(root: Path, limit: int | None = None) -> int:
             )
         log.info("%s: new items per source %s", config["domain"], counts)
 
-    # Data first, registry last: a crash in between just re-ingests next run.
-    storage.store(data_dir, records)
-    seen.save()
+        domain_dir = data_dir / config["domain"]
+        storage.store(domain_dir, records)
+        stored += len(records)
+        if removed := storage.prune(domain_dir, oldest):
+            log.info("%s: deleted old months %s", config["domain"], ", ".join(removed))
+
     # Written on every run so the dashboard can show that ingestion is still alive.
-    write_json(
-        data_dir / "status.json",
-        {
-            "last_run": iso_utc(datetime.now(timezone.utc)),
-            "new_items": len(records),
-            "sources": attempted,
-            "failed": sorted(set(broken)),
-        },
-    )
-    log.info("stored %d new items; %d/%d sources failed", len(records), len(broken), attempted)
+    status = {
+        "last_run": iso_utc(now),
+        "new_items": stored,
+        "sources": attempted,
+        "failed": sorted(set(broken)),
+    }
+    write_text(data_dir / "status.json", json.dumps(status, indent=2) + "\n")
+    log.info("stored %d new items; %d/%d sources failed", stored, len(broken), attempted)
     return 1 if attempted and len(broken) == attempted else 0
 
 

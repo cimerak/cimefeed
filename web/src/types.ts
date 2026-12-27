@@ -1,6 +1,4 @@
 export interface FeedItem {
-  id: string
-  hash: string
   domain: string
   date: string
   published_at: string

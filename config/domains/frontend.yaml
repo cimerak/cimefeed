@@ -1,5 +1,8 @@
 domain: frontend
 
+# Keep the current month and this many before it. Older files are deleted and not re-collected.
+keep_months: 6
+
 # GitHub advisories are the union of three queries, so one missing CWE cannot hide a bug.
 ghsa:
   ecosystem: npm

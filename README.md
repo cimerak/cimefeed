@@ -36,4 +36,8 @@ python3 -m venv .venv && .venv/bin/pip install -e './pipeline[test]'
 .venv/bin/python -m cime_feed.cli run --limit 15   # --limit: new items per source
 ```
 
-Items are filed under their publication date (UTC).
+## Storage
+
+`data/<domain>/YYYY-MM.jsonl` holds one item per line, filed by publication month (UTC).
+`data/status.json` records the last run. The site's `index.json` is generated at build time.
+`keep_months` in the domain config deletes older month files; Git history still has them.

@@ -1,7 +1,6 @@
-"""URL canonicalisation and the global dedup registry."""
+"""URL canonicalisation, the basis of deduplication."""
 
 import hashlib
-import json
 import os
 from pathlib import Path
 from urllib.parse import urlsplit, urlunsplit
@@ -28,31 +27,9 @@ def url_hash(url: str) -> str:
     return hashlib.sha256(canonicalize_url(url).encode("utf-8")).hexdigest()
 
 
-def write_json(path: Path, value) -> None:
+def write_text(path: Path, text: str) -> None:
     """Atomic write, so an interrupted run cannot leave a truncated file."""
     path.parent.mkdir(parents=True, exist_ok=True)
     tmp = path.with_name(path.name + ".tmp")
-    tmp.write_text(json.dumps(value, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    tmp.write_text(text, encoding="utf-8")
     os.replace(tmp, path)
-
-
-def read_json(path: Path, default):
-    """A missing file yields the default. A corrupt one raises: never silently reset data."""
-    if not path.exists():
-        return default
-    return json.loads(path.read_text(encoding="utf-8"))
-
-
-class SeenStore:
-    def __init__(self, path: Path):
-        self.path = path
-        self.hashes: set[str] = set(read_json(path, []))
-
-    def __contains__(self, digest: str) -> bool:
-        return digest in self.hashes
-
-    def add(self, digest: str) -> None:
-        self.hashes.add(digest)
-
-    def save(self) -> None:
-        write_json(self.path, sorted(self.hashes))

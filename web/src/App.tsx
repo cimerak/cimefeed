@@ -173,7 +173,7 @@ export default function App() {
               </h2>
               <ul className="space-y-1.5">
                 {group.map((item) => (
-                  <BugCard key={item.hash} item={item} showDomain={!domain} />
+                  <BugCard key={item.url} item={item} showDomain={!domain} />
                 ))}
               </ul>
             </section>
