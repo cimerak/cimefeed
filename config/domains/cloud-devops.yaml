@@ -1,0 +1,53 @@
+domain: cloud-devops
+
+# Before backend, so server entries (Apache and so on) land here.
+priority: 2
+
+keep_months: 6
+
+# Only the packages listed here are collected (all severities).
+ghsa:
+  - ecosystem: go
+    max_pages: 3
+    packages: [github.com/docker/docker, github.com/moby/moby, github.com/moby/buildkit,
+               github.com/containerd/containerd, github.com/containerd/containerd/v2,
+               github.com/opencontainers/runc, k8s.io/kubernetes, k8s.io/ingress-nginx,
+               helm.sh/helm/v3, github.com/argoproj/argo-cd/v2, github.com/argoproj/argo-cd/v3,
+               github.com/argoproj/argo-workflows/v3, github.com/traefik/traefik/v2,
+               github.com/traefik/traefik/v3, github.com/caddyserver/caddy/v2, code.gitea.io/gitea,
+               github.com/grafana/grafana, github.com/prometheus/prometheus,
+               github.com/hashicorp/terraform, github.com/hashicorp/vault,
+               github.com/hashicorp/consul, istio.io/istio, github.com/goharbor/harbor]
+  - ecosystem: maven
+    max_pages: 2
+    packages: ["org.jenkins-ci.main:jenkins-core"]
+
+# Servers with no package database on GitHub, watched by NVD product name (vendor:product).
+nvd:
+  products: ["f5:nginx", "apache:http_server", "haproxy:haproxy", "gitlab:gitlab",
+             "redis:redis", "postgresql:postgresql"]
+
+kev:
+  match: [docker, kubernetes, containerd, runc, jenkins, gitlab, nginx, http server, haproxy,
+          redis, postgresql, grafana, vmware, citrix, fortinet, teamcity]
+
+feeds:
+  - {name: Kubernetes CVEs, url: "https://kubernetes.io/docs/reference/issues-security/official-cve-feed/feed.xml", trusted: true}
+  - {name: AWS Security Bulletins, url: "https://aws.amazon.com/security/security-bulletins/rss/feed/", trusted: true}
+
+default_category: cloud-other
+
+categories:
+  - slug: containers-kubernetes
+    keywords: [Docker, Moby, BuildKit, containerd, runc, Kubernetes, kubelet, kubectl, Helm, Istio,
+               Harbor, container]
+  - slug: ci-cd
+    keywords: [Jenkins, GitLab, Argo, Gitea, TeamCity, pipeline, runner]
+  - slug: web-servers
+    keywords: [NGINX, Apache, HAProxy, Traefik, Caddy, ingress-nginx]
+  - slug: databases
+    keywords: [Redis, PostgreSQL]
+  - slug: monitoring-secrets
+    keywords: [Grafana, Prometheus, Vault, Consul, Terraform]
+  - slug: network-appliances
+    keywords: [Fortinet, FortiOS, FortiSandbox, FortiWeb, FortiClient, Citrix, NetScaler, VMware]

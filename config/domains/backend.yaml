@@ -1,7 +1,7 @@
 domain: backend
 
 # Lower number picks first when two domains match the same item.
-priority: 2
+priority: 3
 keep_months: 6
 
 # The watch list for languages GitHub has a package database for. Only these packages

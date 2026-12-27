@@ -49,6 +49,9 @@ def _collect_one(feed: dict, client: httpx.Client) -> list[Item]:
             continue
         body = (entry.get("content") or [{}])[0].get("value") or entry.get("summary", "")
         text = strip_html(body)
+        # A title that is only an ID says nothing: add the start of the text.
+        if text and re.fullmatch(r"CVE-\d+-\d+", title):
+            title = f"{title}: {text[:110].rstrip()}"
         if required and not any(
             re.search(rf"(?<!\w){re.escape(word)}", f"{title} {text}", re.IGNORECASE)
             for word in required

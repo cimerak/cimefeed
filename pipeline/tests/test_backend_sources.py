@@ -49,7 +49,7 @@ def test_mailing_list_replies_are_skipped():
 
 def test_priority_decides_which_domain_goes_first():
     root = Path(__file__).parents[2]
-    assert [c["domain"] for c in cli.load_domains(root)] == ["supply-chain", "frontend", "backend"]
+    assert [c["domain"] for c in cli.load_domains(root)] == ["supply-chain", "frontend", "cloud-devops", "backend"]
 
 
 @respx.mock
