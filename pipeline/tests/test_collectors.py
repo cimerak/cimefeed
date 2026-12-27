@@ -1,9 +1,13 @@
+import io
+import json
+import zipfile
+from datetime import datetime, timezone
 from pathlib import Path
 
 import httpx
 import respx
 
-from cime_feed.collectors import ghsa, kev, mfsa, rss, strip_html
+from cime_feed.collectors import asb, ghsa, iso_utc, kev, mfsa, rss, strip_html
 
 FEED = (Path(__file__).parent / "fixtures" / "feed.xml").read_bytes()
 
@@ -122,3 +126,34 @@ def test_future_dates_are_capped_at_now():
     )
     items, _ = rss.collect([{"name": "f", "url": "https://future.test/"}])
     assert items[0].published_at < "2100"
+
+
+@respx.mock
+def test_asb_reads_recent_bulletin_entries():
+    def entry(ident, published, types, **extra):
+        specific = {"severity": "High", "types": types}
+        return {
+            "id": ident,
+            "published": published,
+            "aliases": ["A-1", "CVE-2026-1"],
+            "details": "A possible\nbypass.",
+            "affected": [{"package": {"name": "platform/frameworks/base"}, "ecosystem_specific": specific}],
+            **extra,
+        }
+
+    now = iso_utc(datetime.now(timezone.utc))
+    buffer = io.BytesIO()
+    with zipfile.ZipFile(buffer, "w") as archive:
+        for record in (
+            entry("ASB-A-1", now, ["DoS", "EoP"]),
+            entry("ASB-A-2", "2019-01-01T00:00:00Z", ["RCE"]),
+            entry("ASB-A-3", now, ["RCE"], withdrawn=now),
+        ):
+            archive.writestr(f"{record['id']}.json", json.dumps(record))
+    respx.get(asb.URL).respond(content=buffer.getvalue())
+
+    [item] = asb.collect({})
+    assert item.title == "CVE-2026-1: High privilege escalation in platform/frameworks/base"
+    assert item.category == "privilege-escalation"
+    assert item.url == "https://osv.dev/vulnerability/ASB-A-1"
+    assert item.summary == "A possible bypass."

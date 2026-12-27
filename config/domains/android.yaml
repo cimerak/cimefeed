@@ -1,0 +1,27 @@
+domain: android
+
+# Lower number picks first when two domains match the same item.
+priority: 1
+keep_months: 6
+
+# Google's monthly Android Security Bulletin, including chip maker parts.
+asb:
+  max_age_days: 220
+
+# Android flaws that are being exploited right now.
+kev:
+  match: [android, pixel, qualcomm, mediatek, samsung, arm mali]
+
+default_category: android-other
+
+categories:
+  - slug: rce
+    keywords: [remote code execution, RCE, code injection]
+  - slug: privilege-escalation
+    keywords: [privilege escalation, escalation of privilege, elevation of privilege, use-after-free,
+               out-of-bounds, memory corruption]
+  - slug: info-leak
+    keywords: [information disclosure, information leak]
+  - slug: denial-of-service
+    keywords: [denial of service]
+  - slug: android-other

@@ -12,11 +12,11 @@ import yaml
 
 from . import storage
 from .classifier import classify
-from .collectors import ghsa, iso_utc, kev, mfsa, nvd, rss
+from .collectors import asb, ghsa, iso_utc, kev, mfsa, nvd, rss
 from .state import url_hash, write_text
 
 log = logging.getLogger("cime_feed")
-API_SOURCES = {"ghsa": ghsa, "kev": kev, "mfsa": mfsa}
+API_SOURCES = {"asb": asb, "ghsa": ghsa, "kev": kev, "mfsa": mfsa}
 SLUG = re.compile(r"[a-z0-9][a-z0-9-]*")
 
 
