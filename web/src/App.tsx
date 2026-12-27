@@ -100,7 +100,17 @@ export default function App() {
   return (
     <main className="mx-auto max-w-4xl space-y-4 p-4">
       <header className="flex items-baseline justify-between border-b border-zinc-800 pb-2">
-        <h1 className="font-mono text-xl font-bold text-emerald-400">cime-feed</h1>
+        <h1 className="font-mono text-xl font-bold text-emerald-400">
+          <a
+            href="https://github.com/cimerak/cimefeed"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="hover:underline"
+            title="View the repository on GitHub"
+          >
+            cime-feed
+          </a>
+        </h1>
         <span className="font-mono text-xs text-zinc-500">
           {results.length} / {items?.length ?? 0} items
           {status && ` · updated ${age < 1 ? 'under 1' : Math.floor(age)}h ago`}
