@@ -9,6 +9,12 @@ const unique = (values: string[]) => [...new Set(values)].sort()
 const CHIP_LIMIT = 10
 const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec']
 
+type Section = 'vulnerabilities' | 'news'
+const SECTIONS: [Section, string][] = [
+  ['vulnerabilities', 'index.json'],
+  ['news', 'news.json'],
+]
+
 /** "2024-11-12" -> "12 Nov 2024", independent of the viewer's time zone. */
 function dayLabel(date: string) {
   const [year, month, day] = date.split('-').map(Number)
@@ -22,7 +28,11 @@ function byDay(items: FeedItem[]) {
 }
 
 export default function App() {
-  const [items, setItems] = useState<FeedItem[] | null>(null)
+  const [section, setSection] = useState<Section>(() =>
+    location.hash === '#news' ? 'news' : 'vulnerabilities',
+  )
+  const [feeds, setFeeds] = useState<Partial<Record<Section, FeedItem[]>>>({})
+  const items = feeds[section] ?? null
   const [error, setError] = useState('')
   const [query, setQuery] = useState('')
   const [domain, setDomain] = useState('')
@@ -33,13 +43,15 @@ export default function App() {
   const [size, setSize] = useState(PAGE_SIZES[0])
 
   useEffect(() => {
-    fetch('data/index.json', { cache: 'no-cache' })
-      .then((response) => {
-        if (!response.ok) throw new Error(`HTTP ${response.status}`)
-        return response.json()
-      })
-      .then(setItems)
-      .catch((e: Error) => setError(e.message))
+    for (const [name, file] of SECTIONS) {
+      fetch(`data/${file}`, { cache: 'no-cache' })
+        .then((response) => {
+          if (!response.ok) throw new Error(`HTTP ${response.status}`)
+          return response.json()
+        })
+        .then((loaded: FeedItem[]) => setFeeds((all) => ({ ...all, [name]: loaded })))
+        .catch((e: Error) => setError(`${file}: ${e.message}`))
+    }
     // Optional: the feed still works without a status file.
     fetch('data/status.json', { cache: 'no-cache' })
       .then((response) => (response.ok ? response.json() : null))
@@ -84,6 +96,15 @@ export default function App() {
   const age = status ? (Date.now() - Date.parse(status.last_run)) / 3_600_000 : 0
   const stale = age > 36
 
+  /** Each section has its own filters, so switching starts clean. */
+  const open = (next: Section) => {
+    setSection(next)
+    history.replaceState(null, '', next === 'news' ? '#news' : location.pathname)
+    setDomain('')
+    setCategory('')
+    setPage(1)
+  }
+
   const pagination = (
     <Pagination
       page={current}
@@ -124,6 +145,19 @@ export default function App() {
         </p>
       )}
 
+      <nav className="flex gap-4 font-mono text-sm" aria-label="Section">
+        {SECTIONS.map(([name]) => (
+          <button
+            key={name}
+            aria-current={name === section ? 'page' : undefined}
+            className={`cursor-pointer border-b-2 pb-1 capitalize ${name === section ? 'border-emerald-500 text-emerald-300' : 'border-transparent text-zinc-500'}`}
+            onClick={() => open(name)}
+          >
+            {name}
+          </button>
+        ))}
+      </nav>
+
       <div className="flex flex-wrap gap-2">
         <input
           type="search"
@@ -134,20 +168,22 @@ export default function App() {
           value={query}
           onChange={(e) => filter(setQuery)(e.target.value)}
         />
-        <select
-          aria-label="Domain"
-          className={control}
-          value={domain}
-          onChange={(e) => {
-            filter(setDomain)(e.target.value)
-            setCategory('')
-          }}
-        >
-          <option value="">All domains</option>
-          {unique((items ?? []).map((i) => i.domain)).map((d) => (
-            <option key={d}>{d}</option>
-          ))}
-        </select>
+        {section === 'vulnerabilities' && (
+          <select
+            aria-label="Domain"
+            className={control}
+            value={domain}
+            onChange={(e) => {
+              filter(setDomain)(e.target.value)
+              setCategory('')
+            }}
+          >
+            <option value="">All domains</option>
+            {unique((items ?? []).map((i) => i.domain)).map((d) => (
+              <option key={d}>{d}</option>
+            ))}
+          </select>
+        )}
       </div>
 
       <div className="flex flex-wrap gap-1" role="group" aria-label="Category">
@@ -168,8 +204,8 @@ export default function App() {
         )}
       </div>
 
-      {error ? (
-        <p className="text-red-400">Could not load data/index.json: {error}</p>
+      {error && !items ? (
+        <p className="text-red-400">Could not load data/{error}</p>
       ) : items === null ? (
         <p className="text-zinc-500">Loading…</p>
       ) : (
@@ -183,7 +219,7 @@ export default function App() {
               </h2>
               <ul className="space-y-1.5">
                 {group.map((item) => (
-                  <BugCard key={item.url} item={item} showDomain={!domain} />
+                  <BugCard key={item.url} item={item} showDomain={section === 'vulnerabilities' && !domain} />
                 ))}
               </ul>
             </section>

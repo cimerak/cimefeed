@@ -1,0 +1,33 @@
+# The News section: reading material, shown apart from the vulnerabilities.
+# Highest priority number: a link also found by a vulnerability domain stays there.
+domain: news
+priority: 10
+keep_months: 6
+default_category: news
+categories:
+  - slug: news
+  - slug: alerts
+  - slug: vendor-updates
+  - slug: research
+feeds:
+  - {name: BleepingComputer, category: news, url: https://www.bleepingcomputer.com/feed/}
+  - {name: The Hacker News, category: news, url: https://feeds.feedburner.com/TheHackersNews}
+  - {name: SecurityWeek, category: news, url: https://www.securityweek.com/feed/}
+  - {name: The Record, category: news, url: https://therecord.media/feed}
+  - {name: CISA Advisories, category: alerts, url: https://www.cisa.gov/cybersecurity-advisories/all.xml}
+  - {name: NCSC UK, category: alerts, url: https://www.ncsc.gov.uk/api/1/services/v1/all-rss-feed.xml}
+  - {name: CERT-EU, category: alerts, url: https://cert.europa.eu/publications/security-advisories-rss}
+  - {name: Cisco, category: vendor-updates, url: https://sec.cloudapps.cisco.com/security/center/psirtrss20/CiscoSecurityAdvisory.xml}
+  - {name: Fortinet, category: vendor-updates, url: https://www.fortiguard.com/rss/ir.xml}
+  - {name: Palo Alto, category: vendor-updates, url: https://security.paloaltonetworks.com/rss.xml}
+  - {name: Ubuntu, category: vendor-updates, url: https://ubuntu.com/security/notices/rss.xml}
+  - {name: Project Zero, category: research, url: https://projectzero.google/feed.xml}
+  - {name: Unit 42, category: research, url: https://unit42.paloaltonetworks.com/feed/}
+  - {name: Cisco Talos, category: research, url: https://blog.talosintelligence.com/rss/}
+  - {name: SANS ISC, category: research, url: https://isc.sans.edu/rssfeed_full.xml}
+  - {name: Datadog Security Labs, category: research, url: https://securitylabs.datadoghq.com/rss/feed.xml}
+  - {name: GitHub Security, category: research, url: https://github.blog/security/feed/}
+  - {name: watchTowr Labs, category: research, url: https://labs.watchtowr.com/rss/}
+  - {name: Wiz, category: research, url: https://www.wiz.io/feed/rss.xml}
+  - {name: Socket, category: research, url: https://socket.dev/api/blog/feed.atom}
+  - {name: ReversingLabs, category: research, url: https://www.reversinglabs.com/blog/rss.xml}

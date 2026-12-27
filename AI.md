@@ -59,7 +59,7 @@ cime-feed/
 ### A. Extensible Python Ingestion & Granular Storage (`pipeline/`)
 1. **Dependencies:** `httpx`, `feedparser`, `pyyaml`, `pytest`, `respx`.
 2. **Extensibility by Design (Config-Driven):**
-   - Load every `*.yaml` file in `config/domains/` dynamically (`supply-chain.yaml`, `frontend.yaml`, `cloud-devops.yaml` and `backend.yaml` active now; `priority` sets which picks first). Adding a new domain later (e.g., `backend.yaml`, `web3.yaml`, `windows.yaml`) requires only dropping in a new YAML file—no core pipeline rewrites.
+   - Load every `*.yaml` file in `config/domains/` dynamically (`supply-chain.yaml`, `frontend.yaml`, `cloud-devops.yaml`, `backend.yaml` and `news.yaml` active now; `priority` sets which picks first). Adding a new domain later (e.g., `backend.yaml`, `web3.yaml`, `windows.yaml`) requires only dropping in a new YAML file—no core pipeline rewrites.
 3. **Strict Deduplication (`state.py`):**
    - Canonicalize every URL before hashing: lowercase scheme/host, strip `utm_*`/`ref` query parameters, strip URL fragments (`#...`), and strip trailing slashes.
    - Compare `sha256(canonical_url)` against the URLs already stored; there is no separate registry file.
@@ -85,6 +85,7 @@ cime-feed/
 
 ### C. React Frontend & Local Server (`web/` & `serve.sh`)
 1. **UI/UX (`web/src/`):**
+   - Two sections that are never mixed: **Vulnerabilities** (all vulnerability domains, `index.json`) and **News** (`data/news/`, `news.json`), with categories `news`, `alerts`, `vendor-updates`, `research`.
    - Dark-mode security analyst aesthetic (crisp borders, monospace metadata badges, high contrast).
    - Dynamic filters derived from the generated index: Instant live search input (across title, summary, source, tags), Domain selector (`All`, `frontend`, etc.—auto-populated as new domains appear in `data/`), and Category filter tabs; items grouped under date lines.
    - **Pagination (`Pagination.tsx`):** Full numeric pagination (`1, 2, 3, 4, 5 ... N`) with Previous/Next buttons, ellipsis truncation for large page counts (`1000+`), page size selector (`25`, `50`, `100`), and a direct "Go to page" input.
