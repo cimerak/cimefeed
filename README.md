@@ -26,7 +26,8 @@ The site is at `https://<user>.github.io/<repo>/` and is **public**.
 ## Adding a domain
 
 Add `config/domains/<name>.yaml`, modelled on `frontend.yaml`. No code changes are needed.
-A URL is stored once, so it belongs to the first domain (by filename) that accepts it.
+`priority` sets which domain picks first (lower wins).
+A URL is stored once, so it belongs to the first domain that accepts it.
 
 ## Development
 

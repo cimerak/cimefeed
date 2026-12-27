@@ -1,0 +1,103 @@
+domain: backend
+
+# Lower number picks first when two domains match the same item.
+priority: 2
+keep_months: 6
+
+# The watch list for languages GitHub has a package database for. Only these packages
+# are collected (all severities). Add a package name to watch it.
+ghsa:
+  - ecosystem: npm  # Node.js
+    max_pages: 3
+    packages: [express, koa, fastify, "@nestjs/core", "@nestjs/common", "@hapi/hapi", socket.io,
+               ws, undici, jsonwebtoken, passport, sequelize, typeorm, prisma, mongoose, multer,
+               body-parser]
+  - ecosystem: pip  # Python
+    max_pages: 3
+    packages: [django, djangorestframework, flask, werkzeug, jinja2, fastapi, starlette, uvicorn,
+               gunicorn, aiohttp, tornado, requests, urllib3, sqlalchemy, pyyaml, pillow,
+               cryptography, pyjwt, celery]
+  - ecosystem: maven  # Java
+    max_pages: 3
+    packages: ["org.springframework:spring-core", "org.springframework:spring-web",
+               "org.springframework:spring-webmvc", "org.springframework:spring-webflux",
+               "org.springframework.boot:spring-boot",
+               "org.springframework.security:spring-security-core",
+               "org.springframework.security:spring-security-web",
+               "org.apache.logging.log4j:log4j-core", "org.apache.tomcat.embed:tomcat-embed-core",
+               "org.apache.tomcat:tomcat-catalina", "org.apache.struts:struts2-core",
+               "com.fasterxml.jackson.core:jackson-databind", "io.netty:netty-codec-http",
+               "org.yaml:snakeyaml"]
+  - ecosystem: composer  # PHP
+    max_pages: 3
+    packages: [laravel/framework, symfony/symfony, symfony/http-foundation, symfony/http-kernel,
+               guzzlehttp/guzzle, guzzlehttp/psr7, twig/twig, drupal/core, phpmailer/phpmailer,
+               livewire/livewire]
+  - ecosystem: go
+    max_pages: 3
+    packages: [stdlib, golang.org/x/net, golang.org/x/crypto, google.golang.org/grpc,
+               github.com/gin-gonic/gin, github.com/labstack/echo/v4, github.com/gofiber/fiber/v2,
+               github.com/go-chi/chi/v5, github.com/golang-jwt/jwt/v5]
+  - ecosystem: rubygems  # Ruby
+    max_pages: 3
+    packages: [rails, actionpack, activerecord, activestorage, activesupport, actionview, rack,
+               sinatra, puma, devise, nokogiri]
+  - ecosystem: nuget  # .NET
+    max_pages: 3
+    packages: [Microsoft.AspNetCore.App.Runtime.linux-x64,
+               Microsoft.AspNetCore.App.Runtime.win-x64,
+               Microsoft.NetCore.App.Runtime.linux-x64, Newtonsoft.Json, System.Text.Json,
+               Microsoft.Data.SqlClient, System.IdentityModel.Tokens.Jwt]
+  - ecosystem: rust
+    max_pages: 3
+    packages: [tokio, hyper, actix-web, axum, warp, rustls, h2, reqwest, openssl, sqlx]
+
+# C and C++ have no package database on GitHub, so they are watched by NVD product name
+# (vendor:product). NVD can run weeks late; the oss-security list below is the early notice.
+nvd:
+  products: ["openssl:openssl", "haxx:curl", "haxx:libcurl", "openbsd:openssh", "gnu:glibc",
+             "xmlsoft:libxml2", "libexpat_project:libexpat", "zlib:zlib", "libpng:libpng",
+             "sqlite:sqlite", "ffmpeg:ffmpeg", "php:php", "wordpress:wordpress"]
+
+kev:
+  match: [linux, openssl, openssh, curl, glibc, libxml2, sqlite, ffmpeg, apache, tomcat, struts,
+          log4j, spring, django, laravel, php, wordpress, drupal, node.js, rails, asp.net, .net]
+
+feeds:
+  - name: oss-security
+    url: https://seclists.org/rss/oss-sec.rss
+    trusted: true
+    require_any: [OpenSSL, curl, libcurl, OpenSSH, glibc, libxml2, expat, zlib, libpng, SQLite,
+                  FFmpeg, Linux kernel]
+
+default_category: backend-other
+
+categories:
+  - slug: memory-safety
+    cwes: [CWE-119, CWE-120, CWE-121, CWE-122, CWE-125, CWE-190, CWE-191, CWE-415, CWE-416,
+           CWE-476, CWE-787,
+           CWE-908, CWE-824, CWE-843]
+    keywords: [buffer overflow, out-of-bounds, use-after-free, double free, integer overflow,
+               memory corruption, null pointer]
+  - slug: injection
+    cwes: [CWE-74, CWE-79, CWE-93, CWE-116, CWE-77, CWE-78, CWE-89, CWE-90, CWE-91, CWE-917, CWE-943, CWE-1336]
+    keywords: [SQL injection, command injection, template injection, SSTI, LDAP injection, XSS, CRLF]
+  - slug: deserialization-rce
+    cwes: [CWE-94, CWE-95, CWE-502]
+    keywords: [deserialization, remote code execution, RCE, code injection, arbitrary code]
+  - slug: auth-access
+    cwes: [CWE-290, CWE-295, CWE-346, CWE-352, CWE-522, CWE-601, CWE-284, CWE-285, CWE-287, CWE-288, CWE-306, CWE-347, CWE-639, CWE-862, CWE-863]
+    keywords: [authentication bypass, authorization bypass, privilege escalation, JWT, IDOR]
+  - slug: ssrf-smuggling
+    cwes: [CWE-113, CWE-444, CWE-918]
+    keywords: [SSRF, server-side request forgery, request smuggling, response splitting]
+  - slug: path-files
+    cwes: [CWE-22, CWE-23, CWE-36, CWE-59, CWE-434]
+    keywords: [path traversal, directory traversal, arbitrary file, symlink, file upload]
+  - slug: denial-of-service
+    cwes: [CWE-248, CWE-400, CWE-401, CWE-407, CWE-409, CWE-617, CWE-674, CWE-770, CWE-789,
+           CWE-835, CWE-1333]
+    keywords: [denial of service, DoS, ReDoS, resource exhaustion, infinite loop]
+  - slug: info-leak
+    cwes: [CWE-200, CWE-201, CWE-209, CWE-524, CWE-532]
+    keywords: [information disclosure, information leak, sensitive data]

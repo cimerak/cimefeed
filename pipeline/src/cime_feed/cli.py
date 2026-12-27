@@ -12,7 +12,7 @@ import yaml
 
 from . import storage
 from .classifier import classify
-from .collectors import ghsa, iso_utc, kev, mfsa, rss
+from .collectors import ghsa, iso_utc, kev, mfsa, nvd, rss
 from .state import url_hash, write_text
 
 log = logging.getLogger("cime_feed")
@@ -34,6 +34,8 @@ def load_domains(root: Path) -> list[dict]:
             if not SLUG.fullmatch(slug):  # slugs become directory and file names
                 raise ValueError(f"{path.name}: invalid slug {slug!r}")
         configs.append(config)
+    # The first domain to see an item keeps it, so the order is configurable.
+    configs.sort(key=lambda c: (c.get("priority", 100), c["domain"]))
     return configs
 
 
@@ -63,6 +65,11 @@ def run(root: Path, limit: int | None = None) -> int:
             except Exception as error:  # the other sources must still be ingested
                 log.warning("%s failed: %s", key, error)
                 broken.append(key.upper())
+        if "nvd" in config:
+            attempted += 1
+            found, failed_products = nvd.collect(config["nvd"])
+            items += found
+            broken += failed_products
 
         keep = config.get("keep_months")  # unset means keep everything
         oldest = storage.cutoff_month(now.date(), keep) if keep is not None else ""

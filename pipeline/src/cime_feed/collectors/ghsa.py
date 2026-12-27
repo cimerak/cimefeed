@@ -12,33 +12,38 @@ API = "https://api.github.com/advisories"
 
 
 def _queries(config: dict) -> list[dict]:
-    queries = [{"cwes": ",".join(c.removeprefix("CWE-") for c in config["cwes"])}]
+    queries = []
+    if config.get("cwes"):
+        queries.append({"cwes": ",".join(c.removeprefix("CWE-") for c in config["cwes"])})
     if config.get("packages"):
         queries.append({"affects": ",".join(config["packages"])})
     queries += [{"severity": s} for s in config.get("severities", [])]
     return queries
 
 
-def collect(config: dict, client: httpx.Client | None = None) -> list[Item]:
+def collect(config: dict | list[dict], client: httpx.Client | None = None) -> list[Item]:
+    """config is one query block, or a list of them (one per package ecosystem)."""
+    blocks = config if isinstance(config, list) else [config]
     owned = client is None
     client = client or httpx.Client(timeout=TIMEOUT)
     advisories: dict[str, dict] = {}
     try:
-        for query in _queries(config):
-            params = {
-                "ecosystem": config["ecosystem"],
-                # "updated" also catches advisories reviewed long after publication.
-                "sort": "updated",
-                "per_page": config.get("per_page", 100),
-                **query,
-            }
-            url = API
-            for _ in range(config.get("max_pages", 1)):
-                response = get(client, url, params)
-                advisories.update({a["html_url"]: a for a in response.json()})
-                url, params = response.links.get("next", {}).get("url"), None
-                if not url:
-                    break
+        for block in blocks:
+            for query in _queries(block):
+                params = {
+                    "ecosystem": block["ecosystem"],
+                    # "updated" also catches advisories reviewed long after publication.
+                    "sort": "updated",
+                    "per_page": block.get("per_page", 100),
+                    **query,
+                }
+                url = API
+                for _ in range(block.get("max_pages", 1)):
+                    response = get(client, url, params)
+                    advisories.update({a["html_url"]: a for a in response.json()})
+                    url, params = response.links.get("next", {}).get("url"), None
+                    if not url:
+                        break
     finally:
         if owned:
             client.close()

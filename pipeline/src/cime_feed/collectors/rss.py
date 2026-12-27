@@ -44,7 +44,8 @@ def _collect_one(feed: dict, client: httpx.Client) -> list[Item]:
     for entry in parsed.entries:
         url = entry.get("link", "")
         title = _title(entry)
-        if not title or not is_web_url(url):
+        # "Re:" entries are mailing list replies, not new reports.
+        if not title or title.startswith("Re:") or not is_web_url(url):
             continue
         body = (entry.get("content") or [{}])[0].get("value") or entry.get("summary", "")
         text = strip_html(body)

@@ -1,5 +1,8 @@
 domain: frontend
 
+# Lower number picks first when two domains match the same item.
+priority: 1
+
 # Keep the current month and this many before it. Older files are deleted and not re-collected.
 keep_months: 6
 
