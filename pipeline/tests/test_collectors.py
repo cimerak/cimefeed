@@ -111,3 +111,14 @@ advisories:
     assert item.published_at == "2026-12-01T00:00:00Z"
     assert item.text == "CVE-2026-1: Use-after-free in DOM"
     assert mfsa.parse("mfsa2026-10.yml", source.replace("Firefox 162", "Thunderbird 1")) is None
+
+
+@respx.mock
+def test_future_dates_are_capped_at_now():
+    respx.get("https://future.test/").respond(
+        content=b'<rss version="2.0"><channel><item><title>Early</title>'
+        b"<link>https://future.test/a</link>"
+        b"<pubDate>Fri, 01 Jan 2100 00:00:00 GMT</pubDate></item></channel></rss>"
+    )
+    items, _ = rss.collect([{"name": "f", "url": "https://future.test/"}])
+    assert items[0].published_at < "2100"

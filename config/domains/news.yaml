@@ -10,11 +10,20 @@ categories:
   - slug: vendor-updates
   - slug: research
   - slug: exploits
+  - slug: community
 feeds:
   - {name: BleepingComputer, category: news, url: https://www.bleepingcomputer.com/feed/}
   - {name: The Hacker News, category: news, url: https://feeds.feedburner.com/TheHackersNews}
   - {name: SecurityWeek, category: news, url: https://www.securityweek.com/feed/}
   - {name: The Record, category: news, url: https://therecord.media/feed}
+  - {name: Dark Reading, category: news, url: https://www.darkreading.com/rss.xml}
+  - {name: Help Net Security, category: news, url: https://www.helpnetsecurity.com/feed/}
+  - {name: CyberScoop, category: news, url: https://cyberscoop.com/feed/}
+  - {name: Security Affairs, category: news, url: https://securityaffairs.com/feed}
+  - {name: The Register, category: news, url: https://www.theregister.com/security/headlines.atom}
+  - {name: Krebs on Security, category: news, url: https://krebsonsecurity.com/feed/}
+  - {name: Ars Technica, category: news, url: https://arstechnica.com/security/feed/}
+  - {name: Infosecurity Magazine, category: news, url: https://www.infosecurity-magazine.com/rss/news/}
   - {name: CISA Advisories, category: alerts, url: https://www.cisa.gov/cybersecurity-advisories/all.xml}
   - {name: NCSC UK, category: alerts, url: https://www.ncsc.gov.uk/api/1/services/v1/all-rss-feed.xml}
   - {name: CERT-EU, category: alerts, url: https://cert.europa.eu/publications/security-advisories-rss}
@@ -49,3 +58,5 @@ feeds:
   - {name: ZDI Blog, category: research, url: "https://www.thezdi.com/blog?format=rss"}
   - {name: AWS, category: vendor-updates, url: https://aws.amazon.com/security/security-bulletins/rss/feed/}
   - {name: Debian, category: vendor-updates, url: https://www.debian.org/security/dsa}
+  - {name: Lobsters, category: community, url: https://lobste.rs/t/security.rss}
+  - {name: Hacker News, category: community, url: "https://hnrss.org/newest?q=CVE&points=30"}

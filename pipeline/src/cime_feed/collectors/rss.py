@@ -58,11 +58,9 @@ def _collect_one(feed: dict, client: httpx.Client) -> list[Item]:
         ):
             continue
         stamp = entry.get("published_parsed") or entry.get("updated_parsed")
-        moment = (
-            datetime.fromtimestamp(calendar.timegm(stamp), timezone.utc)
-            if stamp
-            else datetime.now(timezone.utc)
-        )
+        # A date in the future would pin an entry to the top of the site.
+        now = datetime.now(timezone.utc)
+        moment = min(datetime.fromtimestamp(calendar.timegm(stamp), timezone.utc), now) if stamp else now
         items.append(
             Item(
                 title=title,
