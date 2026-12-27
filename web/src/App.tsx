@@ -94,7 +94,8 @@ export default function App() {
   const chips = categories.filter((c, i) => allChips || i < CHIP_LIMIT || c === category)
 
   const age = status ? (Date.now() - Date.parse(status.last_run)) / 3_600_000 : 0
-  const stale = age > 36
+  const problems = status ? status.failed.map((name) => `Failed last run: ${name}`) : []
+  if (age > 36) problems.unshift(`No ingestion for ${Math.floor(age)} hours: check the Actions tab.`)
 
   /** Each section has its own filters, so switching starts clean. */
   const open = (next: Section) => {
@@ -138,11 +139,32 @@ export default function App() {
         </span>
       </header>
 
-      {status && (stale || status.failed.length > 0) && (
-        <p role="alert" className="border border-amber-800 p-2 font-mono text-xs text-amber-300">
-          {stale && `No ingestion for ${Math.floor(age)} hours: check the Actions tab. `}
-          {status.failed.length > 0 && `Failed last run: ${status.failed.join(', ')}`}
-        </p>
+      {problems.length > 0 && (
+        <>
+          {/* In the side margin on wide screens, the bottom corner on narrow ones. */}
+          <button
+            popoverTarget="problems"
+            aria-label={`Feed problems: ${problems.length}`}
+            title="Feed problems"
+            className="fixed right-4 bottom-4 flex size-8 cursor-pointer items-center justify-center rounded-full border border-amber-800 bg-zinc-950 font-mono text-sm font-bold text-amber-300 lg:top-4 lg:bottom-auto"
+          >
+            !
+            <span className="absolute -top-1 -right-1 rounded-full bg-amber-300 px-1 text-[10px] leading-4 text-zinc-950">
+              {problems.length}
+            </span>
+          </button>
+          <div
+            id="problems"
+            popover="auto"
+            className="inset-auto right-4 bottom-14 max-h-[60vh] w-64 overflow-y-auto border border-amber-800 bg-zinc-950 p-3 font-mono text-xs text-amber-300 lg:top-14 lg:bottom-auto"
+          >
+            <ul className="space-y-1">
+              {problems.map((problem) => (
+                <li key={problem}>{problem}</li>
+              ))}
+            </ul>
+          </div>
+        </>
       )}
 
       <nav className="flex gap-4 font-mono text-sm" aria-label="Section">
