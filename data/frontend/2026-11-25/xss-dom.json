@@ -1,0 +1,21 @@
+[
+  {
+    "id": "17de9781149781d5",
+    "hash": "17de9781149781d51244cfc0cbc6569a341792a6e3e0598fc9a1d15e2008b0fd",
+    "domain": "frontend",
+    "date": "2026-11-25",
+    "published_at": "2026-11-25T15:26:23Z",
+    "category": "xss-dom",
+    "title": "@waline/client vulnerable to stored XSS through unsanitized comment edit previews",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-crj3-q72p-ggqm",
+    "tags": [
+      "CVE-2026-64670",
+      "critical",
+      "CWE-79",
+      "CWE-116",
+      "@waline/client"
+    ],
+    "summary": "Summary `@waline/client` renders the comment editor's live preview with `marked` and no sanitizer (`utils/markdown.ts`), and the preview is injected with `v-html`. When a comment is edited, the editor is seeded with the comment's raw, un-sanitized body (`orig`). Only administrators and the comment owner can edit. So a…"
+  }
+]

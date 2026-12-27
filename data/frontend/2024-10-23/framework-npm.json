@@ -1,0 +1,15 @@
+[
+  {
+    "id": "9cb9dc5b4250e39b",
+    "hash": "9cb9dc5b4250e39bbf955d5b4e4a77b5ec4c6552fb0e01b4dced023518e43477",
+    "domain": "frontend",
+    "date": "2024-10-23",
+    "published_at": "2024-10-23T12:59:05Z",
+    "category": "framework-npm",
+    "title": "Concealing payloads in URL credentials",
+    "source": "PortSwigger Research",
+    "url": "https://portswigger.net/research/concealing-payloads-in-url-credentials",
+    "tags": [],
+    "summary": "Last year Johan Carlsson discovered you could conceal payloads inside the credentials part of the URL . This was fascinating to me especially because the payload is not actually visible in the URL in"
+  }
+]

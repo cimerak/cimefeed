@@ -1,0 +1,19 @@
+[
+  {
+    "id": "e4e66adf0de28c6d",
+    "hash": "e4e66adf0de28c6d028dddf6bb88b31bca4146d57c0644e063d049c1c5ada30b",
+    "domain": "frontend",
+    "date": "2024-02-06",
+    "published_at": "2024-02-06T00:00:00Z",
+    "category": "browser-engine",
+    "title": "CVE-2023-4762: Google Chromium V8 Type Confusion Vulnerability",
+    "source": "CISA KEV",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-4762",
+    "tags": [
+      "actively-exploited",
+      "CVE-2023-4762",
+      "CWE-843"
+    ],
+    "summary": "Google Chromium V8 contains a type confusion vulnerability that allows a remote attacker to execute code via a crafted HTML page. This vulnerability could affect multiple web browsers that utilize Chromium, including, but not limited to, Google Chrome, Microsoft Edge, and Opera."
+  }
+]

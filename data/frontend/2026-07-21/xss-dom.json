@@ -1,0 +1,22 @@
+[
+  {
+    "id": "c1ebcad21a4e1a59",
+    "hash": "c1ebcad21a4e1a59972fc5c444b4121e84158de80b9d73b6e929b6b03648b61a",
+    "domain": "frontend",
+    "date": "2026-07-21",
+    "published_at": "2026-07-21T19:41:07Z",
+    "category": "xss-dom",
+    "title": "DOMPurify: `CUSTOM_ELEMENT_HANDLING` bypasses `afterSanitizeElements` for allowed custom elements.",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-c2j3-45gr-mqc4",
+    "tags": [
+      "CVE-2026-66010",
+      "low",
+      "CWE-79",
+      "CWE-184",
+      "CWE-693",
+      "dompurify"
+    ],
+    "summary": "Summary There is a possible hook-policy inconsistency in DOMPurify 3.4.11 involving `CUSTOM_ELEMENT_HANDLING`. When a custom element is allowed via `CUSTOM_ELEMENT_HANDLING.tagNameCheck`, it appears that the element does not go through `afterSanitizeElements` in the same way as a normal element. As a result, an applic…"
+  }
+]

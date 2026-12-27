@@ -1,0 +1,21 @@
+[
+  {
+    "id": "72d03a3df186a0d2",
+    "hash": "72d03a3df186a0d24384f2e324dd2222099983f6acf8249e32f515a96b95bab9",
+    "domain": "frontend",
+    "date": "2026-05-08",
+    "published_at": "2026-05-08T20:43:17Z",
+    "category": "auth-cors-csrf",
+    "title": "Cline Kanban Server has a Cross-Origin WebSocket Hijacking Vulnerability",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-5c57-rqjx-35g2",
+    "tags": [
+      "CVE-2026-44211",
+      "critical",
+      "CWE-306",
+      "CWE-1385",
+      "cline"
+    ],
+    "summary": "Summary The `kanban` npm package (used by the `cline` CLI) starts a WebSocket server on `127.0.0.1:3484` with no Origin header validation. Any website a developer visits can silently connect to the kanban server via WebSocket and: 1. Leak sensitive data in real-time: workspace filesystem paths, task titles/description…"
+  }
+]

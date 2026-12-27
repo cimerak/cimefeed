@@ -1,0 +1,15 @@
+[
+  {
+    "id": "49a2c153951e2f80",
+    "hash": "49a2c153951e2f80f62c8042731cc6c11f5231dab11a833559d6abb6e4357a55",
+    "domain": "frontend",
+    "date": "2023-11-02",
+    "published_at": "2023-11-02T23:00:00Z",
+    "category": "xss-dom",
+    "title": "Office Documents Poisoning in SHVE",
+    "source": "Doyensec",
+    "url": "https://blog.doyensec.com/2023/11/03/Office-Document-Poisoning.html",
+    "tags": [],
+    "summary": "Hello, folks! We’re back with an exciting update on Session Hijacking Visual Exploitation (SHVE) that introduces an insidious twist to traditional exploitation techniques using Office documents. We all know how Office documents laced with macros have been a longstanding entry point for infiltrating systems. SHVE now t…"
+  }
+]

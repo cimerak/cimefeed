@@ -1,0 +1,46 @@
+[
+  {
+    "id": "70e6dc82d3225599",
+    "hash": "70e6dc82d3225599f8975d200a4195ad670f9fd7e442e2479bd19472d5d84e81",
+    "domain": "frontend",
+    "date": "2026-09-23",
+    "published_at": "2026-09-23T18:12:33Z",
+    "category": "framework-npm",
+    "title": "9router: Mass assignment in PATCH /api/settings allows authenticated authorization downgrade",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-vmjq-hvgq-2wv4",
+    "tags": [
+      "CVE-2026-56679",
+      "high",
+      "CWE-915",
+      "9router"
+    ],
+    "summary": "Summary The `PATCH /api/settings` endpoint writes the entire request body to persistent settings without a field whitelist. An authenticated user can set security-critical fields that are not meant to be modifiable here — notably `requireLogin`. Setting `requireLogin: false` disables authentication for the whole appli…"
+  },
+  {
+    "id": "31fa76f66e5ed987",
+    "hash": "31fa76f66e5ed9879da7d34711734ae5663e17913bdea968bd195cdcf23fe8ad",
+    "domain": "frontend",
+    "date": "2026-09-23",
+    "published_at": "2026-09-23T18:00:00Z",
+    "category": "framework-npm",
+    "title": "Upcoming Next.js September Security Release",
+    "source": "Next.js Blog",
+    "url": "https://nextjs.org/blog/upcoming-nextjs-security-release-september-2026",
+    "tags": [],
+    "summary": "Next.js is preparing a scheduled September security release for September 30, 2026."
+  },
+  {
+    "id": "18c2273a44fdf779",
+    "hash": "18c2273a44fdf779ed9fde2d46697e6d5b40accaf8b5b5a16c60a2747b3d4940",
+    "domain": "frontend",
+    "date": "2026-09-23",
+    "published_at": "2026-09-23T14:00:00Z",
+    "category": "framework-npm",
+    "title": "HTTP/3 in Burp Suite - it’s time to find a bigger wordlist",
+    "source": "PortSwigger Research",
+    "url": "https://portswigger.net/research/http3-in-burp-suite",
+    "tags": [],
+    "summary": "How many bugs have you missed because you didn’t send quite enough HTTP requests? Turbo Intruder now supports HTTP/3, can comfortably exceed 100,000 requests per second over Wi-Fi, and auto-tunes for"
+  }
+]

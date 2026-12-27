@@ -1,0 +1,20 @@
+[
+  {
+    "id": "d3df82e7d2cd02fe",
+    "hash": "d3df82e7d2cd02fe0f059a83b857375e509514bac4932241911136fcfe1fa09a",
+    "domain": "frontend",
+    "date": "2026-10-09",
+    "published_at": "2026-10-09T20:56:52Z",
+    "category": "framework-npm",
+    "title": "Tina: Code injection via unescaped Git branch name in generated client source",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-pwhx-cvv3-qj5c",
+    "tags": [
+      "CVE-2026-108259",
+      "high",
+      "CWE-94",
+      "@tinacms/cli"
+    ],
+    "summary": "Summary `@tinacms/cli` inserts the raw Git branch value into the generated `client.ts` source without escaping or encoding. A Git-valid branch name can close the string literal and inject an arbitrary JavaScript expression that executes when the consumer build imports the generated client module. Affected component -…"
+  }
+]

@@ -1,0 +1,40 @@
+[
+  {
+    "id": "85619423af3fc013",
+    "hash": "85619423af3fc0138720128ceb0c6e47e863b8225c5a20f44ae5a79e63a6b5a0",
+    "domain": "frontend",
+    "date": "2026-03-27",
+    "published_at": "2026-03-27T20:41:29Z",
+    "category": "xss-dom",
+    "title": "DOMPurify is vulnerable to mutation-XSS via Re-Contextualization",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-h8r8-wccr-v5f2",
+    "tags": [
+      "CVE-2026-65914",
+      "medium",
+      "CWE-79",
+      "dompurify"
+    ],
+    "summary": "Description A mutation-XSS (mXSS) condition was confirmed when sanitized HTML is reinserted into a new parsing context using `innerHTML` and special wrappers. The vulnerable wrappers confirmed in browser behavior are `script`, `xmp`, `iframe`, `noembed`, `noframes`, and `noscript`. The payload remains seemingly benign…"
+  },
+  {
+    "id": "7f56fb52209c14e9",
+    "hash": "7f56fb52209c14e949364dd633ff0de41d31c28d4a31a94bd8371d4f6c95c7f9",
+    "domain": "frontend",
+    "date": "2026-03-27",
+    "published_at": "2026-03-27T18:22:10Z",
+    "category": "xss-dom",
+    "title": "Handlebars.js has JavaScript Injection in CLI Precompiler via Unescaped Names and Options",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-xjpj-3mr7-gcpf",
+    "tags": [
+      "CVE-2026-33941",
+      "high",
+      "CWE-79",
+      "CWE-94",
+      "CWE-116",
+      "handlebars"
+    ],
+    "summary": "Summary The Handlebars CLI precompiler (`bin/handlebars` / `lib/precompiler.js`) concatenates user-controlled strings — template file names and several CLI options — directly into the JavaScript it emits, without any escaping or sanitization. An attacker who can influence template filenames or CLI arguments can inject…"
+  }
+]

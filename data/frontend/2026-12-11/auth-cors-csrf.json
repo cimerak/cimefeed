@@ -1,0 +1,35 @@
+[
+  {
+    "id": "6da087d2383f43b5",
+    "hash": "6da087d2383f43b544060675ba6b3948164975d40228ab5f3fceb3ea765d8a4f",
+    "domain": "frontend",
+    "date": "2026-12-11",
+    "published_at": "2026-12-11T17:58:41Z",
+    "category": "auth-cors-csrf",
+    "title": "something",
+    "source": "Jorian Woltjer",
+    "url": "https://jorianwoltjer.com/blog/p/ctf/lakectf-quals-2026/something",
+    "tags": [],
+    "summary": "The idea of this challenge is a long chain of Same-Origin Method Execution (SOME). Clicking submit Arbitrary content can be rendered on /render/:id , but with the non-admin session the CSP may only be script-src 'none' or script-src 'self' . On the same origin, there is a /jsonp/:id endpoint that's commonly abused in…"
+  },
+  {
+    "id": "123e438c473dbf10",
+    "hash": "123e438c473dbf10c6dab1a88c8e4e50bb4dca099997a135548244b6a486ed0b",
+    "domain": "frontend",
+    "date": "2026-12-11",
+    "published_at": "2026-12-11T00:38:47Z",
+    "category": "auth-cors-csrf",
+    "title": "tinyhttp: Open Redirect via Backslash Preservation in @tinyhttp/res",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-8q4p-mhxr-fq83",
+    "tags": [
+      "CVE-2026-85989",
+      "medium",
+      "CWE-20",
+      "CWE-177",
+      "CWE-601",
+      "@tinyhttp/res"
+    ],
+    "summary": "Summary _A vulnerability exists in the `@tinyhttp/res` package where the `setLocationHeader` function fails to properly encode or reject backslash (`\\`) characters in the authority portion of a URL. This can lead to an Open Redirect when user-controlled input is passed to `res.redirect()` or `res.location()`._ This be…"
+  }
+]

@@ -1,0 +1,15 @@
+[
+  {
+    "id": "dea192c2a3b70885",
+    "hash": "dea192c2a3b70885e99799409f3a7f37647703e8bb15481b47e53d381c2224ee",
+    "domain": "frontend",
+    "date": "2026-11-04",
+    "published_at": "2026-11-04T15:12:29Z",
+    "category": "framework-npm",
+    "title": "Making HTTP header injection critical with one prompt",
+    "source": "PortSwigger Research",
+    "url": "https://portswigger.net/research/making-http-header-injection-critical-with-one-prompt",
+    "tags": [],
+    "summary": "You can now escalate HTTP header injection to a CRLF-Powered Desync and exploit it to serve random users a redirect to your collaborator, in a single prompt. We’ve just introduced a new scan check for"
+  }
+]

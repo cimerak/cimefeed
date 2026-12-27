@@ -1,0 +1,15 @@
+[
+  {
+    "id": "b9f1d07019818842",
+    "hash": "b9f1d07019818842b0364954640502e333f62459c4a879678c8c06a4c3098c25",
+    "domain": "frontend",
+    "date": "2026-02-10",
+    "published_at": "2026-02-10T00:00:00Z",
+    "category": "auth-cors-csrf",
+    "title": "Azure DevOps Agent Interception",
+    "source": "CTBB Lab",
+    "url": "https://lab.ctbb.show/research/azure-devops-agent-interception",
+    "tags": [],
+    "summary": "Imagine the scenario: you just ended up on a Windows Azure VM with RCE in your hands and start wondering how to potentially bring more impact, and then you notice the Azure DevOps agent folder. As an ex-DevOps engineer, I couldn’t stop, so Critical Thinking mode was enabled. This article documents the technical flow f…"
+  }
+]

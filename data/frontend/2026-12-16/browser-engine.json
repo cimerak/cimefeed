@@ -1,0 +1,19 @@
+[
+  {
+    "id": "b0cbb9271c623002",
+    "hash": "b0cbb9271c62300271e3706f8394b1b08419c2a65e5acfa68b62af72ef2aead8",
+    "domain": "frontend",
+    "date": "2026-12-16",
+    "published_at": "2026-12-16T00:00:00Z",
+    "category": "browser-engine",
+    "title": "CVE-2024-3157: Google Chromium Out-of-Bounds Write Vulnerability",
+    "source": "CISA KEV",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-3157",
+    "tags": [
+      "actively-exploited",
+      "CVE-2024-3157",
+      "CWE-787"
+    ],
+    "summary": "Google Chromium contains an out-of-bounds write vulnerability in the Compositing component that may allow a remote attacker who has compromised the GPU process to potentially perform a sandbox escape via specific UI gestures. This vulnerability could affect multiple web browsers that utilize Chromium, including, but n…"
+  }
+]

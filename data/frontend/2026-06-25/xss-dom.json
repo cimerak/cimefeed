@@ -1,0 +1,38 @@
+[
+  {
+    "id": "d341ef3843824442",
+    "hash": "d341ef38438244427ce7089b0c1c06a2abe058729ff83cd2a15cc2806346a972",
+    "domain": "frontend",
+    "date": "2026-06-25",
+    "published_at": "2026-06-25T17:28:46Z",
+    "category": "xss-dom",
+    "title": "i18next-fs-backend vulnerable to prototype pollution via crafted missing-key string",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-2933-q333-qg83",
+    "tags": [
+      "CVE-2026-48713",
+      "critical",
+      "CWE-1321",
+      "i18next-fs-backend"
+    ],
+    "summary": "Impact `i18next-fs-backend` ≤ 2.6.5, when used to persist missing translation keys (e.g. via `i18next-http-middleware`'s `missingKeyHandler` exposed to untrusted input), is vulnerable to prototype pollution via crafted missing-key strings. `Backend.writeFile()` splits each queued missing-key string on the configured `…"
+  },
+  {
+    "id": "102d65256a78ac71",
+    "hash": "102d65256a78ac7144a06133b5944b8a5ed8c85641b3f101b39ae4164dd8ebfb",
+    "domain": "frontend",
+    "date": "2026-06-25",
+    "published_at": "2026-06-25T17:28:12Z",
+    "category": "xss-dom",
+    "title": "i18next-http-middleware: MissingKeyHandler does not reject keys whose segments contain prototype-polluting names",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-f49m-vf83-692w",
+    "tags": [
+      "CVE-2026-48714",
+      "critical",
+      "CWE-1321",
+      "i18next-http-middleware"
+    ],
+    "summary": "Impact `i18next-http-middleware` ≤ 3.9.6's `missingKeyHandler` blocked the literal request-body keys `__proto__`, `constructor`, and `prototype` (added in 3.9.3, see GHSA-5fgg-jcpf-8jjw), but did not reject dotted variants such as `\"__proto__.polluted\"`. Downstream backends that split the missing-key string on a confi…"
+  }
+]

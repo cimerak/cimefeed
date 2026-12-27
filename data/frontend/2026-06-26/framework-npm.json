@@ -1,0 +1,23 @@
+[
+  {
+    "id": "2a111d2ac7c62ed0",
+    "hash": "2a111d2ac7c62ed0da51595be3ab8978c71cb9ca0635e9a1d0c8fe3f44b45ceb",
+    "domain": "frontend",
+    "date": "2026-06-26",
+    "published_at": "2026-06-26T20:34:29Z",
+    "category": "framework-npm",
+    "title": "Backpropagate: backprop ui --auth and backprop ui --share do not enforce authentication",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-f65r-h4g3-3h9h",
+    "tags": [
+      "CVE-2026-48797",
+      "critical",
+      "CWE-358",
+      "CWE-862",
+      "CWE-1295",
+      "backpropagate",
+      "@mcptoolshop/backpropagate"
+    ],
+    "summary": "Summary In `backpropagate >= 1.1.0`, the optional Reflex web UI (`pip install backpropagate[ui]`, launched via `backprop ui`) exposes a training control plane: dataset upload, model load, training start/stop, multi-run orchestration, GGUF export, and HuggingFace Hub push. The CLI accepts two operator-facing flags inte…"
+  }
+]

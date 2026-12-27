@@ -1,0 +1,38 @@
+[
+  {
+    "id": "cf5d97003642c9dd",
+    "hash": "cf5d97003642c9dd756879701afd15f02dbf7e34d83b024074ba7937205ae644",
+    "domain": "frontend",
+    "date": "2026-03-03",
+    "published_at": "2026-03-03T18:31:33Z",
+    "category": "xss-dom",
+    "title": "DOMPurify contains a Cross-site Scripting vulnerability",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-v8jm-5vwx-cfxm",
+    "tags": [
+      "CVE-2025-15599",
+      "medium",
+      "CWE-79",
+      "dompurify"
+    ],
+    "summary": "DOMPurify 3.1.3 through 3.2.6 and 2.5.3 through 2.5.8 contain a cross-site scripting vulnerability that allows attackers to bypass attribute sanitization by exploiting missing textarea rawtext element validation in the SAFE_FOR_XML regex. Attackers can include closing rawtext tags like in attribute values to break out…"
+  },
+  {
+    "id": "7fdd38be96863c8d",
+    "hash": "7fdd38be96863c8da78148a6b64b96fbf6d2f4f48c2787b3a1902adc357c627f",
+    "domain": "frontend",
+    "date": "2026-03-03",
+    "published_at": "2026-03-03T18:31:33Z",
+    "category": "xss-dom",
+    "title": "DOMPurify contains a Cross-site Scripting vulnerability",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-v2wj-7wpq-c8vv",
+    "tags": [
+      "CVE-2026-0540",
+      "medium",
+      "CWE-79",
+      "dompurify"
+    ],
+    "summary": "DOMPurify 3.1.3 through 3.3.1 and 2.5.3 through 2.5.8, fixed in 2.5.9 and 3.3.2, contain a cross-site scripting vulnerability that allows attackers to bypass attribute sanitization by exploiting five missing rawtext elements (noscript, xmp, noembed, noframes, iframe) in the `SAFE_FOR_XML` regex. Attackers can include…"
+  }
+]

@@ -1,0 +1,39 @@
+[
+  {
+    "id": "584e19bb9b5424ad",
+    "hash": "584e19bb9b5424ad09996908816359a466b603d53b6e49ad59891de3536d0621",
+    "domain": "frontend",
+    "date": "2026-10-27",
+    "published_at": "2026-10-27T19:02:31Z",
+    "category": "auth-cors-csrf",
+    "title": "undici vulnerable to cache poisoning and cross-user disclosure via cross-origin redirects",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-4w7w-5xrc-9h26",
+    "tags": [
+      "CVE-2026-109829",
+      "high",
+      "CWE-346",
+      "CWE-524",
+      "undici"
+    ],
+    "summary": "Impact When an originless `Agent` composes the redirect and cache interceptors as `compose(redirect(), cache())` with a shared cache (`type: 'shared'`), the cache builds its key from the original request URL before the redirect handler changes the origin. The response produced after a redirect is then stored under the…"
+  },
+  {
+    "id": "041399ac461cf076",
+    "hash": "041399ac461cf076ec32d8dac3cc203cabd2f25d46b3852bfb46d2b18be4eeac",
+    "domain": "frontend",
+    "date": "2026-10-27",
+    "published_at": "2026-10-27T15:32:05Z",
+    "category": "auth-cors-csrf",
+    "title": "better-auth: OAuth state can be used as a Magic Link to sign in as another user",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-965c-763c-88jm",
+    "tags": [
+      "CVE-2026-114607",
+      "critical",
+      "CWE-287",
+      "better-auth"
+    ],
+    "summary": "Am I affected? You may be affected if you use `better-auth` from `1.4.0-beta.18` through versions before `1.7.7` with the Magic Link plugin and social or Generic OAuth sign-in. You are affected if **all** of these are true: - Magic Link is enabled with default `storeToken: \"plain\"`, or with `storeToken: \"hashed\"` and…"
+  }
+]

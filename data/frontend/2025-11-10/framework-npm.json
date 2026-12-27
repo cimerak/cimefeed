@@ -1,0 +1,15 @@
+[
+  {
+    "id": "5c322368dd29fb13",
+    "hash": "5c322368dd29fb134bd7650d51e20c5b71a995720f65e075df8400041cb9375c",
+    "domain": "frontend",
+    "date": "2025-11-10",
+    "published_at": "2025-11-10T00:00:00Z",
+    "category": "framework-npm",
+    "title": "Unicode surrogates conversion to (simplified) replacement characters",
+    "source": "CTBB Lab",
+    "url": "https://lab.ctbb.show/research/unicode-surrogates-to-replacement-characters",
+    "tags": [],
+    "summary": "Hello hackers. 👋 TLDR I was able to bypass strong validation with unicode surrogates that some parsers treat as simple question mark - ?. You can use probably any of low or high surrogates. I used: \\udc2a . Background There are some databases where using wildcard characters can pose security risks. There was an endpoi…"
+  }
+]

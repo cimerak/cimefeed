@@ -1,0 +1,58 @@
+[
+  {
+    "id": "33ca77451a8053b1",
+    "hash": "33ca77451a8053b1ca94a097ce6f1cf5c7a809c2a1d723936e89d3b874f31ce0",
+    "domain": "frontend",
+    "date": "2026-09-24",
+    "published_at": "2026-09-24T19:33:23Z",
+    "category": "xss-dom",
+    "title": "xhtml-purifier has HTML attribute-injection (sanitizer bypass) that leads to XSS",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-j8r4-32c5-33rc",
+    "tags": [
+      "CVE-2026-61784",
+      "medium",
+      "CWE-79",
+      "CWE-116",
+      "xhtml-purifier"
+    ],
+    "summary": "xhtml-purifier does not HTML-entity-encode attribute values when serializing its sanitized output. In attributeString() (XHTMLPurifier.js, around line 148) the attribute value is concatenated directly into a double-quoted attribute without encoding. As a result, an attacker-controlled value in any allowed attribute (c…"
+  },
+  {
+    "id": "b36b01380aab8560",
+    "hash": "b36b01380aab856078f5c7f2a76921956bdd378eb7f2bf93b379354254840462",
+    "domain": "frontend",
+    "date": "2026-09-24",
+    "published_at": "2026-09-24T19:24:30Z",
+    "category": "xss-dom",
+    "title": "CyberChef: Prototype pollution in Series Chart operation",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-fx6f-382r-j72c",
+    "tags": [
+      "CVE-2026-57439",
+      "medium",
+      "CWE-79",
+      "CWE-1321",
+      "cyberchef"
+    ],
+    "summary": "On 5 June 2026 CyberChef received a security vulnerability report from @hyuunnn detailing a vulnerability in the Series Chart operation, where malicious input could result in prototype pollution of the data structures outputted from the operation. Other operations following Series Chart could have their behaviour mani…"
+  },
+  {
+    "id": "21d0c4b800fe0f85",
+    "hash": "21d0c4b800fe0f8506104f1d6707a9096c0fcd89f90ef476a075c5d23a19fe1b",
+    "domain": "frontend",
+    "date": "2026-09-24",
+    "published_at": "2026-09-24T14:57:55Z",
+    "category": "xss-dom",
+    "title": "SunEditor: Critical XSS vulnerability - sanitizer bypass",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-6rf4-v2fh-m6p4",
+    "tags": [
+      "CVE-2026-59167",
+      "critical",
+      "CWE-79",
+      "suneditor"
+    ],
+    "summary": "Summary SUNEDITOR `v2.47.10` appears to allow JavaScript execution through crafted namespaced HTML elements. The sanitization logic does not fully remove executable event-handler attributes from certain custom/namespaced tags. As a result, an attacker may be able to inject HTML content that executes JavaScript when th…"
+  }
+]

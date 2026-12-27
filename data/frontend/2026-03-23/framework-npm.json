@@ -1,0 +1,21 @@
+[
+  {
+    "id": "3d888a7833ba99eb",
+    "hash": "3d888a7833ba99eb736ee4bd6f0238bfe0b7b8c993bd8c0463cae89ebbb77012",
+    "domain": "frontend",
+    "date": "2026-03-23",
+    "published_at": "2026-03-23T06:30:29Z",
+    "category": "framework-npm",
+    "title": "jsrsasign: Incomplete Comparison Allows DSA Private Key Recovery via Biased Nonce Generation",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-5jx8-q4cp-rhh6",
+    "tags": [
+      "CVE-2026-4599",
+      "critical",
+      "CWE-338",
+      "CWE-1023",
+      "jsrsasign"
+    ],
+    "summary": "Versions of the package jsrsasign from 7.0.0 and before 11.1.1 are vulnerable to Incomplete Comparison with Missing Factors via the getRandomBigIntegerZeroToMax and getRandomBigIntegerMinToMax functions in src/crypto-1.1.js; an attacker can recover the private key by exploiting the incorrect compareTo checks that acce…"
+  }
+]

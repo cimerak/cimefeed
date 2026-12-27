@@ -1,0 +1,21 @@
+[
+  {
+    "id": "7646872b3e8f246a",
+    "hash": "7646872b3e8f246ae077ba9dd2bfa488753007f1a571d7517021a9ed02427371",
+    "domain": "frontend",
+    "date": "2026-10-29",
+    "published_at": "2026-10-29T16:39:56Z",
+    "category": "framework-npm",
+    "title": "Vite: `server.fs.deny` bypassed with queries",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-8g5g-mxqh-grgj",
+    "tags": [
+      "CVE-2026-118662",
+      "medium",
+      "CWE-180",
+      "CWE-284",
+      "vite"
+    ],
+    "summary": "Summary The contents of files that are specified by [`server.fs.deny`](https://vite.dev/config/server-options#server-fs-deny) can be returned to the browser. This is the same as https://github.com/vitejs/vite/security/advisories/GHSA-v2wj-q39q-566r. Impact Only apps that match the following conditions are affected: -…"
+  }
+]

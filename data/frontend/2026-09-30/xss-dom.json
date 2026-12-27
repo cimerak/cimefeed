@@ -1,0 +1,168 @@
+[
+  {
+    "id": "67c649e5f6d60315",
+    "hash": "67c649e5f6d60315e9ac5e7eb60b9f6b5eba47c4fdafb32c7237a4418fbd211b",
+    "domain": "frontend",
+    "date": "2026-09-30",
+    "published_at": "2026-09-30T23:46:16Z",
+    "category": "xss-dom",
+    "title": "hono/jsx renders plain strings unescaped in boundary components, leading to XSS",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-hxh3-vqpv-xpqv",
+    "tags": [
+      "CVE-2026-93981",
+      "medium",
+      "CWE-79",
+      "hono"
+    ],
+    "summary": "Summary `hono/jsx` does not HTML-escape a plain string placed directly as a child or `fallback` of `Suspense` or `ErrorBoundary`, as the only child of a `Context.Provider`, or as the root value of `renderToString()` / `renderToReadableStream()` from `hono/jsx/dom/server`. Such a string is emitted as markup instead of…"
+  },
+  {
+    "id": "8cb6cf56472cf30c",
+    "hash": "8cb6cf56472cf30c310af4717f2af39a65675bed6cc0176a77560a12cf4f452a",
+    "domain": "frontend",
+    "date": "2026-09-30",
+    "published_at": "2026-09-30T15:40:05Z",
+    "category": "xss-dom",
+    "title": "Serialize JavaScript: Cross-site scripting (XSS) via unescaped </script> in serialized function bodies",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-gfhx-hw2g-v5hg",
+    "tags": [
+      "CVE-2026-97711",
+      "low",
+      "CWE-79",
+      "CWE-80",
+      "serialize-javascript"
+    ],
+    "summary": "Impact `serialize-javascript` escapes its output so it is safe to embed inside a ` ` into the output, terminating the script element early so the remainder is parsed as HTML. `SCRIPT_CLOSE_REGEXP` used `<\\/script[^>]*>` as its first alternative. The character class excludes only `>`, so a single match could run from o…"
+  },
+  {
+    "id": "f4fb8d4e8d35fcd0",
+    "hash": "f4fb8d4e8d35fcd0d1493776b882040d90797f32380415959197a1f79540bd66",
+    "domain": "frontend",
+    "date": "2026-09-30",
+    "published_at": "2026-09-30T15:37:57Z",
+    "category": "xss-dom",
+    "title": "DOMPurify: IN_PLACE: node-removing afterSanitize hook leaves detached subtree event handlers armed, causing DOM XSS",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-p98j-92pf-mc4p",
+    "tags": [
+      "low",
+      "CWE-79",
+      "dompurify"
+    ],
+    "summary": "Summary In `IN_PLACE` mode DOMPurify sanitizes the caller's live DOM subtree directly. To close a known hazard (GHSA-55q2-fjhq-7xh7), the library neutralizes any node a hook detaches during sanitization by stripping its subtree's non-allow-listed attributes, but this neutralization is wired only into the `beforeSaniti…"
+  },
+  {
+    "id": "cb71e7cb3ff764bf",
+    "hash": "cb71e7cb3ff764bfc6d3c5963ff7d16a5aee9d8cb5c490cd2037bb35c032cd4e",
+    "domain": "frontend",
+    "date": "2026-09-30",
+    "published_at": "2026-09-30T15:35:14Z",
+    "category": "xss-dom",
+    "title": "Axios: Header Injection via Inherited headers After Minimal Interceptor",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-j8rh-479h-cp32",
+    "tags": [
+      "CVE-2026-101904",
+      "medium",
+      "CWE-74",
+      "CWE-1321",
+      "axios"
+    ],
+    "summary": "Summary Axios request interceptors may return a replacement config object. If an interceptor returns a plain object without an own `headers` property, `dispatchRequest()` later evaluates `config.headers` and can resolve an inherited `Object.prototype.headers` value. In a process where another vulnerability has pollute…"
+  },
+  {
+    "id": "de625f69b3049110",
+    "hash": "de625f69b3049110b425c629c370efe2eddff23c961ab678d38582154d863499",
+    "domain": "frontend",
+    "date": "2026-09-30",
+    "published_at": "2026-09-30T15:34:46Z",
+    "category": "xss-dom",
+    "title": "Axios: Fetch Adapter Header Injection via Inherited FormData getHeaders",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-4hqw-qxg8-jxx2",
+    "tags": [
+      "CVE-2026-101900",
+      "medium",
+      "CWE-74",
+      "CWE-693",
+      "CWE-1321",
+      "axios"
+    ],
+    "summary": "Summary Axios contains a guard in the Node HTTP adapter to avoid using an inherited `Object.prototype.getHeaders` as a FormData header source. The fetch adapter calls the shared `resolveConfig()` helper before dispatch, and that helper lacks the same guard. If another vulnerability pollutes `Object.prototype` with For…"
+  },
+  {
+    "id": "f9539e8a1eb0a207",
+    "hash": "f9539e8a1eb0a20757febef75d57065fbd89fb7f879d2fb43abd35969256f87a",
+    "domain": "frontend",
+    "date": "2026-09-30",
+    "published_at": "2026-09-30T15:32:51Z",
+    "category": "xss-dom",
+    "title": "Axios: Node HTTP adapter prototype-pollution gadget allows request socket hijack via inherited createConnection",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-m8m8-qj5v-23w3",
+    "tags": [
+      "CVE-2026-101905",
+      "high",
+      "CWE-441",
+      "CWE-1321",
+      "axios"
+    ],
+    "summary": "Summary Axios' Node HTTP adapter can act as a read-side prototype-pollution gadget for Node's sensitive `createConnection` request option. The adapter creates a null-prototype options object, but Node's HTTP client can copy or normalize request options into ordinary objects before connection creation. If `Object.proto…"
+  },
+  {
+    "id": "c53ae5b51bcb17c4",
+    "hash": "c53ae5b51bcb17c4ca8ebee30c36ff19d92265b240c852dbefa53553c6a5c19a",
+    "domain": "frontend",
+    "date": "2026-09-30",
+    "published_at": "2026-09-30T15:13:16Z",
+    "category": "xss-dom",
+    "title": "Axios: Prototype pollution gadget in fetch adapter can alter outbound requests",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-vh66-26gq-q6x8",
+    "tags": [
+      "CVE-2026-101908",
+      "medium",
+      "CWE-1321",
+      "axios"
+    ],
+    "summary": "Summary Axios fetch adapter requests can be altered by inherited properties on `fetchOptions`. The adapter resolves method, headers, body, signal, and credentials into `resolvedOptions`, creates a `Request`, and then calls `fetch(request, fetchOptions)` instead of `fetch(request, resolvedOptions)`. In runtimes such as…"
+  },
+  {
+    "id": "bbb09dd40f557848",
+    "hash": "bbb09dd40f557848d5d2fecd594fa535bfccf8d5c25be1a0e4e8c6bf27321dd7",
+    "domain": "frontend",
+    "date": "2026-09-30",
+    "published_at": "2026-09-30T15:12:49Z",
+    "category": "xss-dom",
+    "title": "Axios: Prototype-Pollution Gadget in the Default Instance Allows Inherited Object.prototype.method to Override HTTP Method",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-9fr6-4gfg-395g",
+    "tags": [
+      "CVE-2026-101902",
+      "medium",
+      "CWE-1321",
+      "axios"
+    ],
+    "summary": "Summary Axios default-instance requests that omit an explicit method can read an inherited `method` value from `Object.prototype`. If another vulnerability in the same process pollutes `Object.prototype.method`, calls such as `axios.request({ url })` and `axios({ url })` can send a state-changing HTTP method instead o…"
+  },
+  {
+    "id": "18960580097b7a5d",
+    "hash": "18960580097b7a5d2f223b4fa1bc5eaf60ee57e6266653803e83a9b9478393e6",
+    "domain": "frontend",
+    "date": "2026-09-30",
+    "published_at": "2026-09-30T15:02:45Z",
+    "category": "xss-dom",
+    "title": "Axios: Prototype Pollution Gadget in axios toFormData Options",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-x97p-jq2g-jp4f",
+    "tags": [
+      "CVE-2026-101909",
+      "high",
+      "CWE-1321",
+      "axios"
+    ],
+    "summary": "Summary Axios form serialization reads `visitor`, `maxDepth`, `dots`, `indexes`, `metaTokens`, and `Blob` from an internal options object without own-property guards. When `Object.prototype` has been polluted elsewhere in the same process, those inherited values can change how axios serializes multipart and URL-encode…"
+  }
+]

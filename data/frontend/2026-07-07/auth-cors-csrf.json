@@ -1,0 +1,23 @@
+[
+  {
+    "id": "287564e3d0f155d8",
+    "hash": "287564e3d0f155d8382bde98b3fcf0ce9dd4af8f27a6145ec7300763615da541",
+    "domain": "frontend",
+    "date": "2026-07-07",
+    "published_at": "2026-07-07T20:11:50Z",
+    "category": "auth-cors-csrf",
+    "title": "Better Auth: OAuth refresh-token replay via missing client authentication on oidc-provider and mcp plugins",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-pw9m-5jxm-xr6h",
+    "tags": [
+      "CVE-2026-53512",
+      "critical",
+      "CWE-287",
+      "CWE-306",
+      "CWE-345",
+      "CWE-863",
+      "better-auth"
+    ],
+    "summary": "Am I affected? Users are affected if all of the following are true: - Their application uses `better-auth` and has enabled at least one of: `oidcProvider()` (imported from `better-auth/plugins/oidc-provider`), or `mcp()` (imported from `better-auth/plugins/mcp`). - Their application has at least one confidential OAuth…"
+  }
+]

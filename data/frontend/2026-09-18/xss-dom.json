@@ -1,0 +1,59 @@
+[
+  {
+    "id": "f054e47f8cdd0b30",
+    "hash": "f054e47f8cdd0b30533139af0367c30125ad96d1b22629f4f91eadc4307e8607",
+    "domain": "frontend",
+    "date": "2026-09-18",
+    "published_at": "2026-09-18T17:19:42Z",
+    "category": "xss-dom",
+    "title": "File Viewer: DOM XSS via unsafe hyperlink schemes in the legacy DOC renderer",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-3753-m2x2-q623",
+    "tags": [
+      "CVE-2026-91127",
+      "high",
+      "CWE-79",
+      "CWE-83",
+      "@file-viewer/doc",
+      "msdoc-viewer"
+    ],
+    "summary": "Summary Before 2.3.1, the legacy `.doc` renderer emitted document hyperlink targets after HTML escaping but without a URL-scheme allowlist. A crafted `.doc` could therefore render a live `javascript:`, `vbscript:`, `data:`, or similarly unsafe link. Script could execute in the embedding origin if a viewer clicked it.…"
+  },
+  {
+    "id": "c3560f25b5ac8414",
+    "hash": "c3560f25b5ac84145e0164860162af3197b9acc3d908ceefceaafef945448312",
+    "domain": "frontend",
+    "date": "2026-09-18",
+    "published_at": "2026-09-18T17:17:36Z",
+    "category": "xss-dom",
+    "title": "md-editor-v3: XSS via fenced-code language rendering bypass",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-3rm2-h79c-8qw6",
+    "tags": [
+      "CVE-2026-84992",
+      "medium",
+      "CWE-79",
+      "md-editor-v3"
+    ],
+    "summary": "Summary `MdPreview` interpolates a fenced-code language into HTML attributes without escaping it. A crafted info string therefore executes JavaScript even when the shipped `XSSPlugin` is enabled. Details `useMarkdownIt()` (`packages/MdEditor/layouts/Content/composition/useMarkdownIt.ts:206`) registers a `highlight` ca…"
+  },
+  {
+    "id": "d64243590d70e097",
+    "hash": "d64243590d70e097306b37c56abc90b37fe4a23cc413cb088c91203ea4ff6330",
+    "domain": "frontend",
+    "date": "2026-09-18",
+    "published_at": "2026-09-18T13:11:59Z",
+    "category": "xss-dom",
+    "title": "Opencast: Stored XSS in Paella player via WebVTT/DFXP caption cue text",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-m6c8-jcw2-5r25",
+    "tags": [
+      "CVE-2026-77615",
+      "high",
+      "CWE-79",
+      "org.opencastproject:opencast-engage-paella-player-7",
+      "paella-core"
+    ],
+    "summary": "Summary The Opencast Paella player renders caption cue text into `innerHTML` without escaping. The captions canvas clears `_captionsContainer.innerHTML` and then appends each active cue with `_captionsContainer.innerHTML += cue`, so HTML inside a WebVTT or DFXP cue becomes live DOM and executes in the Opencast origin.…"
+  }
+]

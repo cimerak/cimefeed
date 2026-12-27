@@ -1,0 +1,15 @@
+[
+  {
+    "id": "43b16443c849bf47",
+    "hash": "43b16443c849bf479c26b7780c671cdf4163e056e03aef2fa2d925bd8fae7266",
+    "domain": "frontend",
+    "date": "2026-12-17",
+    "published_at": "2026-12-17T13:56:31Z",
+    "category": "framework-npm",
+    "title": "What damage can you do with response header injection?",
+    "source": "PortSwigger Research",
+    "url": "https://portswigger.net/research/response-header-injection",
+    "tags": [],
+    "summary": "A response header injection is often written off as a low-impact bug. In this post I'll show how a single injected header can silently exfiltrate secrets, poison the browser cache, fix sessions, plant"
+  }
+]

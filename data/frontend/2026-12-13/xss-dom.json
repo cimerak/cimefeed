@@ -1,0 +1,15 @@
+[
+  {
+    "id": "9d7858892203933c",
+    "hash": "9d7858892203933c6e73d976ae22e652f1b5aca1f70d2cb1d645e7ff94668434",
+    "domain": "frontend",
+    "date": "2026-12-13",
+    "published_at": "2026-12-13T09:09:51Z",
+    "category": "xss-dom",
+    "title": "The x3 Daily",
+    "source": "Jorian Woltjer",
+    "url": "https://jorianwoltjer.com/blog/p/ctf/x3-ctf-2026/the-x3-daily",
+    "tags": [],
+    "summary": "This was a \"leet\" challenge getting only 1 single solve near the end of the CTF by 🧙‍♂️ Alemmi . It was part of the yearly x3 CTF 2026 which was a ton of fun to help with and see players attempt and flag your challenges! The following one involves a few fun tricks that have been laying in my \"CTF Challenges TODO\" list…"
+  }
+]

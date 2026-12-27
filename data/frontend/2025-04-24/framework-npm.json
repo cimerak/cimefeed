@@ -1,0 +1,20 @@
+[
+  {
+    "id": "c9a7d150176a9fd5",
+    "hash": "c9a7d150176a9fd5ee5cd8769d1d246ae581f4b29c8f7d9bf0fadabf42270800",
+    "domain": "frontend",
+    "date": "2025-04-24",
+    "published_at": "2025-04-24T16:31:32Z",
+    "category": "framework-npm",
+    "title": "React Router allows pre-render data spoofing on React-Router framework mode",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-cpj6-fhp6-mr6j",
+    "tags": [
+      "CVE-2025-43865",
+      "high",
+      "CWE-345",
+      "react-router"
+    ],
+    "summary": "Summary After some research, it turns out that it's possible to modify pre-rendered data by adding a header to the request. This allows to completely spoof its contents and modify all the values ​​of the data object passed to the HTML. Latest versions are impacted. Details The vulnerable header is `X-React-Router-Prer…"
+  }
+]

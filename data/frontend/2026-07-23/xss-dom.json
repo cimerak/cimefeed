@@ -1,0 +1,40 @@
+[
+  {
+    "id": "86dd742da2f60e45",
+    "hash": "86dd742da2f60e452e50dc0530dfbecd6525fa4921127337b48c014c2964cdc9",
+    "domain": "frontend",
+    "date": "2026-07-23",
+    "published_at": "2026-07-23T19:36:31Z",
+    "category": "xss-dom",
+    "title": "React Router: Open redirect leading to XSS",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-jjmj-jmhj-qwj2",
+    "tags": [
+      "CVE-2026-53668",
+      "medium",
+      "CWE-79",
+      "CWE-601",
+      "react-router",
+      "react-router-dom"
+    ],
+    "summary": "Applications with open redirects could permit attacker crafted links to result in redirects to unexpected external location or XSS vectors."
+  },
+  {
+    "id": "256cec46478e99f6",
+    "hash": "256cec46478e99f6a824bbd1a18255a32996f3b5b0bc50e3278411ea5ff7d3ab",
+    "domain": "frontend",
+    "date": "2026-07-23",
+    "published_at": "2026-07-23T19:35:57Z",
+    "category": "xss-dom",
+    "title": "React Router: RSCErrorHandler Missing Protocol Validation (XSS)",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-h8fp-f39c-q6mh",
+    "tags": [
+      "CVE-2026-53667",
+      "medium",
+      "CWE-79",
+      "react-router"
+    ],
+    "summary": "This is a follow up to https://github.com/remix-run/react-router/security/advisories/GHSA-8646-j5j9-6r62. React Router was alerted of a code path in the (unstable) RSC error handling path in which redirects from untrusted sources could still result in an XSS vector via attacker-supplied redirect targets > [!NOTE] > Th…"
+  }
+]

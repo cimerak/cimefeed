@@ -1,0 +1,19 @@
+[
+  {
+    "id": "333c95584ea269f3",
+    "hash": "333c95584ea269f36e292877a4d673bd68739b80f597ff6fac3a5817d59ecedf",
+    "domain": "frontend",
+    "date": "2026-02-28",
+    "published_at": "2026-02-28T02:04:39Z",
+    "category": "framework-npm",
+    "title": "SvelteKit has deserialization expansion in unvalidated `form` remote function leading to Denial of Service (experimental only)",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-fpg4-jhqr-589c",
+    "tags": [
+      "low",
+      "CWE-770",
+      "@sveltejs/kit"
+    ],
+    "summary": "Some relatively small inputs can cause very large files arrays in `form` handlers. If the SvelteKit application code doesn't check `files.length` or individual files' sizes and performs expensive processing with them, it can result in Denial of Service. Only users with `experimental.remoteFunctions: true` who are usin…"
+  }
+]

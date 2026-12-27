@@ -1,0 +1,34 @@
+[
+  {
+    "id": "72316aef52ebb8fa",
+    "hash": "72316aef52ebb8fa1c06c3f922a0a18295100da624e249d986efd48553e7b1a3",
+    "domain": "frontend",
+    "date": "2025-11-15",
+    "published_at": "2025-11-15T22:32:08Z",
+    "category": "framework-npm",
+    "title": "從 React 中學習 JavaScript 底層運作",
+    "source": "huli",
+    "url": "https://blog.huli.tw/2025/11/16/learn-advanced-javascript-from-react/",
+    "tags": [
+      "JavaScript",
+      "JavaScript"
+    ],
+    "summary": "前陣子去 JSDC 的線上前導活動分享了這個主題，想說既然都分享了，不如就寫篇文章好了。這篇文章的靈感來源以及內容其實都是來自於 《JavaScript 重修就好》 。當初寫書的時候就有參考 React 原始碼中的一些東西，這篇只是把原本分散在書中的各個 React 相關章節整理起來重寫一遍。 我覺得從這些開源專案的程式碼中學一些新的概念滿有趣的，畢竟這些很多人用的框架通常碰過的 bug 也越多，學到這些問題的解法以後，也可以再回去反思以前自己學過的東西。 這篇分成三個小章節： React 舊版的 XSS 從 React Fiber 學習 event loop 從 V8 bug 學習底層運作 開頭先聲明一下，雖然標題叫做「從 Re…"
+  },
+  {
+    "id": "66727b8f79252093",
+    "hash": "66727b8f7925209386318c2cb1faf06e7ee14d3c8b24470adce2ea35424fa931",
+    "domain": "frontend",
+    "date": "2025-11-15",
+    "published_at": "2025-11-15T22:32:08Z",
+    "category": "framework-npm",
+    "title": "Learning the Core of JavaScript from React",
+    "source": "huli",
+    "url": "https://blog.huli.tw/2025/11/16/en/learn-advanced-javascript-from-react/",
+    "tags": [
+      "JavaScript",
+      "JavaScript"
+    ],
+    "summary": "Recently, I shared this topic at the online pre-event of JSDC . Since I already shared it, I thought it would be good to write an article. The inspiration and content of this article actually come from “JavaScript Relearning” (only available in Chinese). When I wrote the book, I referenced some elements from the React…"
+  }
+]

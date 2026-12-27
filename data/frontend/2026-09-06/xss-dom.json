@@ -1,0 +1,15 @@
+[
+  {
+    "id": "dc754ce3bc0dedfe",
+    "hash": "dc754ce3bc0dedfe2babe001ad0e1fb2a1c0fcec83642e6ae8db85b25694145f",
+    "domain": "frontend",
+    "date": "2026-09-06",
+    "published_at": "2026-09-06T11:37:19Z",
+    "category": "xss-dom",
+    "title": "DOMPurify 3.4.15",
+    "source": "DOMPurify Releases",
+    "url": "https://github.com/cure53/DOMPurify/releases/tag/3.4.15",
+    "tags": [],
+    "summary": "Added better clobbering hardening when XML content is involved, thanks @gnyselcuk Added several smaller hardening and edge-case improvements, thanks @leechristensen Bumped several dependencies where possible"
+  }
+]

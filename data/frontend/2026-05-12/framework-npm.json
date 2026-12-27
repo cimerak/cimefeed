@@ -1,0 +1,39 @@
+[
+  {
+    "id": "201c302bf6b2154d",
+    "hash": "201c302bf6b2154dff807a4219f6854e0d8fd8dff64461c4788ff30ab852a0e5",
+    "domain": "frontend",
+    "date": "2026-05-12",
+    "published_at": "2026-05-12T18:30:38Z",
+    "category": "framework-npm",
+    "title": "Open Source Kubectl MCP Server vulnerable to arbitrary code execution via user interaction with crafted HTML page",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-94gr-w3q5-rfqr",
+    "tags": [
+      "CVE-2025-65719",
+      "critical",
+      "CWE-94",
+      "kubectl-mcp-server"
+    ],
+    "summary": "An issue in Open Source Kubectl MCP Server v1.1.1 allows attackers to execute arbitrary code on a victim system via user interaction with a crafted HTML page."
+  },
+  {
+    "id": "26d7c9ce52042d1d",
+    "hash": "26d7c9ce52042d1d0ba1531e84f4ac9288cb56e52fb72a2219ceaef39d743b6b",
+    "domain": "frontend",
+    "date": "2026-05-12",
+    "published_at": "2026-05-12T16:17:59Z",
+    "category": "framework-npm",
+    "title": "OpenClaude Sandbox Bypass via Model-Controlled `dangerouslyDisableSandbox` Input",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-m77w-p5jj-xmhg",
+    "tags": [
+      "CVE-2026-42074",
+      "critical",
+      "CWE-284",
+      "CWE-306",
+      "openclaude"
+    ],
+    "summary": "Summary The `dangerouslyDisableSandbox` parameter is exposed as part of the BashTool input schema, meaning the LLM (an untrusted principal per the project's own threat model) can set it to `true` in any `tool_use` response. Combined with the default `allowUnsandboxedCommands: true` setting, a prompt-injected model can…"
+  }
+]

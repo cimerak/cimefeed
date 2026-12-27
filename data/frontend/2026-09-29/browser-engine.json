@@ -1,0 +1,20 @@
+[
+  {
+    "id": "f735bc485af05d7f",
+    "hash": "f735bc485af05d7fd7edbfb134a3fd0e8356fa2f701b5da58fd9b5dcf4f29623",
+    "domain": "frontend",
+    "date": "2026-09-29",
+    "published_at": "2026-09-29T18:22:07Z",
+    "category": "browser-engine",
+    "title": "undici vulnerable to downstream response splitting via retry interceptor",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-r53p-7pc4-xj5r",
+    "tags": [
+      "CVE-2026-18540",
+      "low",
+      "CWE-444",
+      "undici"
+    ],
+    "summary": "Impact Undici's `interceptors.retry()` can resume a request after a partial response and append the resumed bytes to an already partially delivered body, while the application still receives the original response's status and headers. When that response carried a `Content-Length`, the application can receive a longer…"
+  }
+]

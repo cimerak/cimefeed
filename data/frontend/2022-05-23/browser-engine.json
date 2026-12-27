@@ -1,0 +1,70 @@
+[
+  {
+    "id": "df50b1bb7eb13e54",
+    "hash": "df50b1bb7eb13e54c5c151372960491e003f36ef3abe3d98fe0c96e4f13fd49f",
+    "domain": "frontend",
+    "date": "2022-05-23",
+    "published_at": "2022-05-23T00:00:00Z",
+    "category": "browser-engine",
+    "title": "CVE-2019-13720: Google Chrome WebAudio Use-After-Free Vulnerability",
+    "source": "CISA KEV",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2019-13720",
+    "tags": [
+      "actively-exploited",
+      "CVE-2019-13720",
+      "CWE-416"
+    ],
+    "summary": "Google Chrome WebAudio contains a use-after-free vulnerability that allows a remote attacker to potentially exploit heap corruption via a crafted HTML page."
+  },
+  {
+    "id": "99846e8db69cd22d",
+    "hash": "99846e8db69cd22d0c266168517affcd2fad5f66c81fb062bdafd24fc2c0c2aa",
+    "domain": "frontend",
+    "date": "2022-05-23",
+    "published_at": "2022-05-23T00:00:00Z",
+    "category": "browser-engine",
+    "title": "CVE-2019-5786: Google Chrome Blink Use-After-Free Vulnerability",
+    "source": "CISA KEV",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2019-5786",
+    "tags": [
+      "actively-exploited",
+      "CVE-2019-5786",
+      "CWE-416"
+    ],
+    "summary": "Google Chrome Blink contains a heap use-after-free vulnerability that allows an attacker to potentially perform out of bounds memory access via a crafted HTML page."
+  },
+  {
+    "id": "830b8a36c06835b0",
+    "hash": "830b8a36c06835b0b863b3a723622f97edfabfb376a6d0833ca118ff206a18a8",
+    "domain": "frontend",
+    "date": "2022-05-23",
+    "published_at": "2022-05-23T00:00:00Z",
+    "category": "browser-engine",
+    "title": "CVE-2019-11707: Mozilla Firefox and Thunderbird Type Confusion Vulnerability",
+    "source": "CISA KEV",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2019-11707",
+    "tags": [
+      "actively-exploited",
+      "CVE-2019-11707",
+      "CWE-843"
+    ],
+    "summary": "Mozilla Firefox and Thunderbird contain a type confusion vulnerability that can occur when manipulating JavaScript objects due to issues in Array.pop, allowing for an exploitable crash."
+  },
+  {
+    "id": "040c82ada9989190",
+    "hash": "040c82ada99891902eb372c38379c970bb50b9d67928ac3690721b6264f2cc26",
+    "domain": "frontend",
+    "date": "2022-05-23",
+    "published_at": "2022-05-23T00:00:00Z",
+    "category": "browser-engine",
+    "title": "CVE-2019-11708: Mozilla Firefox and Thunderbird Sandbox Escape Vulnerability",
+    "source": "CISA KEV",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2019-11708",
+    "tags": [
+      "actively-exploited",
+      "CVE-2019-11708",
+      "CWE-20"
+    ],
+    "summary": "Mozilla Firefox and Thunderbird contain a sandbox escape vulnerability that could result in remote code execution."
+  }
+]

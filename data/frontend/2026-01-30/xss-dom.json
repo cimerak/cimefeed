@@ -1,0 +1,15 @@
+[
+  {
+    "id": "0fedee354e9f8ca7",
+    "hash": "0fedee354e9f8ca70cb3ffbf179363fcfbe45bf54eebf3ecd151d0ea95118b1a",
+    "domain": "frontend",
+    "date": "2026-01-30",
+    "published_at": "2026-01-30T00:00:00Z",
+    "category": "xss-dom",
+    "title": "Parse and Parse: MIME Validation Bypass to XSS via Parser Differential",
+    "source": "CTBB Lab",
+    "url": "https://lab.ctbb.show/research/parse-and-parse-mime-validation-bypass-to-xss-via-parser-differential",
+    "tags": [],
+    "summary": "Parse and Parse: MIME Validation Bypass to XSS via Parser Differential This research is an extension of Content-Type research from BlackFan . More specifically, the response Content-Type tricks . Unfortunately, the multiple Content-Type trick is not clearly explained by BlackFan. Therefore, I’ll explain and demonstrat…"
+  }
+]

@@ -1,0 +1,15 @@
+[
+  {
+    "id": "dd1d0ba552f5a9e0",
+    "hash": "dd1d0ba552f5a9e01fa6458bca1d10333702bb826594ce6afaf0180dca509d30",
+    "domain": "frontend",
+    "date": "2018-05-23",
+    "published_at": "2018-05-23T22:00:00Z",
+    "category": "browser-engine",
+    "title": "Electron Windows Protocol Handler MITM/RCE (bypass for CVE-2018-1000006 fix)",
+    "source": "Doyensec",
+    "url": "https://blog.doyensec.com/2018/05/24/electron-win-protocol-handler-bug-bypass.html",
+    "tags": [],
+    "summary": "As part of an engagement for one of our clients, we analyzed the patch for the recent Electron Windows Protocol handler RCE bug (CVE-2018-1000006) and identified a bypass. Under certain circumstances this bypass leads to session hijacking and remote code execution. The vulnerability is triggered by simply visiting a w…"
+  }
+]

@@ -1,0 +1,73 @@
+[
+  {
+    "id": "9281121ab405e2b7",
+    "hash": "9281121ab405e2b71300c56b385e4598284f89faf95c0717519f53ac79bc5021",
+    "domain": "frontend",
+    "date": "2026-12-22",
+    "published_at": "2026-12-22T19:47:59Z",
+    "category": "xss-dom",
+    "title": "sanitize-html: SMIL attributeName extra-colon bypass (e.g. \"xlink:href:x\") allows javascript: URI injection (XSS); incomplete fix of GHSA-374f-7chj-9948",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-8g6g-w2rq-xcmc",
+    "tags": [
+      "CVE-2026-145156",
+      "medium",
+      "CWE-79",
+      "sanitize-html"
+    ],
+    "summary": "Summary sanitize-html 2.18.0 and 2.18.1 (latest) still let a SMIL ` ` or ` ` element animate a link's `xlink:href` to a `javascript:` URL when `attributeName` has an extra colon, for example `attributeName=\"xlink:href:x\"`. The 2.18.0 fix (GHSA-374f-7chj-9948) removes animate/set when `attributeName` is `href` or `xlin…"
+  },
+  {
+    "id": "dcf58229238afe70",
+    "hash": "dcf58229238afe709701d82210830911ec739d8f7952312f25f89331c6d6b59d",
+    "domain": "frontend",
+    "date": "2026-12-22",
+    "published_at": "2026-12-22T18:38:17Z",
+    "category": "xss-dom",
+    "title": "axios: Prototype-polluted unsubscribe causes an uncaught exception in fetch signal cleanup",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-6746-99mh-37fc",
+    "tags": [
+      "CVE-2026-139876",
+      "high",
+      "CWE-1321",
+      "axios"
+    ],
+    "summary": "Summary axios versions 1.7.6 through 1.20.0 contain an unsafe prototype-chain method lookup in fetch-adapter signal cleanup. If another vulnerability has polluted Object.prototype.unsubscribe, axios may treat that inherited value as a signal method when a request uses the fetch adapter with a real AbortSignal. A truth…"
+  },
+  {
+    "id": "0ffe9d7fc3bd82f4",
+    "hash": "0ffe9d7fc3bd82f4f3cf78d477cf36c3c9bccb8686d10b40817d71ad45302f51",
+    "domain": "frontend",
+    "date": "2026-12-22",
+    "published_at": "2026-12-22T13:55:03Z",
+    "category": "xss-dom",
+    "title": "XSS golfing with AI",
+    "source": "PortSwigger Research",
+    "url": "https://portswigger.net/research/xss-golfing-with-ai",
+    "tags": [],
+    "summary": "In this post, I'll show you how I used AI to find new ways to call functions with arguments but without parentheses, then golfed the results down hole by hole. We'll start with a 127 character vector"
+  },
+  {
+    "id": "7d9c401f5a8cda23",
+    "hash": "7d9c401f5a8cda233378b033e1b0559263e02c7e06c6eae49f6a59737cc5387b",
+    "domain": "frontend",
+    "date": "2026-12-22",
+    "published_at": "2026-12-22T00:15:23Z",
+    "category": "xss-dom",
+    "title": "Highcharts library bundled with Vaadin Charts has multiple vulnerabilities",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-cfx6-c7xx-c77g",
+    "tags": [
+      "CVE-2026-107588",
+      "low",
+      "CWE-79",
+      "CWE-1321",
+      "com.vaadin:vaadin",
+      "com.vaadin:vaadin-charts-flow",
+      "com.vaadin:vaadin-charts-flow-svg-generator",
+      "@vaadin/charts"
+    ],
+    "summary": "Vaadin Charts bundles Highcharts pinned to an exact version, so an application cannot remove these vulnerabilities by upgrading Highcharts on its own. Five of the six vulnerabilities Highsoft disclosed on 29 September 2026 reach acoss the bundled versions: writes to Object.prototype through dotted series.keys paths, a…"
+  }
+]

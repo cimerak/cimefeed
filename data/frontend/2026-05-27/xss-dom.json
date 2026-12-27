@@ -1,0 +1,20 @@
+[
+  {
+    "id": "821a2ca706ddfb1d",
+    "hash": "821a2ca706ddfb1d7a6e838d1e5782c64f8ca23d3743d404e3e57df016e2f20a",
+    "domain": "frontend",
+    "date": "2026-05-27",
+    "published_at": "2026-05-27T00:09:12Z",
+    "category": "xss-dom",
+    "title": "LiquidJS's strip_html filter bypass via newline characters in HTML tags enables XSS",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-2qv6-9wx5-cwv4",
+    "tags": [
+      "CVE-2026-44644",
+      "medium",
+      "CWE-79",
+      "liquidjs"
+    ],
+    "summary": "Summary The `strip_html` filter in liquidjs is intended to remove HTML tags from a string before rendering, and is widely used as an XSS sanitizer. The implementation uses a regex whose catch-all branch (`<.*?>`) does not match line terminators, so any HTML tag containing a `\\n` or `\\r` character passes through unmodi…"
+  }
+]

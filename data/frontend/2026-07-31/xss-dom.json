@@ -1,0 +1,38 @@
+[
+  {
+    "id": "a211ec7fa1dbae91",
+    "hash": "a211ec7fa1dbae91f3fabc3230fc9b999e640516bf4c3ec7b6a67922209bb09f",
+    "domain": "frontend",
+    "date": "2026-07-31",
+    "published_at": "2026-07-31T21:49:25Z",
+    "category": "xss-dom",
+    "title": "Apostrophe has Server-Side Prototype Pollution in apos.util.set via patch operators that leads to process-wide authorization bypass",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-6h5j-32cf-4253",
+    "tags": [
+      "CVE-2026-53609",
+      "critical",
+      "CWE-1321",
+      "apostrophe"
+    ],
+    "summary": "Summary `apos.util.set()` traverses dot-notation paths without sanitizing `__proto__`, allowing an authenticated editor to write arbitrary values to `Object.prototype` via the `$pullAll` patch operator. A confirmed gadget in `publicApiCheck()` causes this to bypass authorization on all piece-type REST API endpoints fo…"
+  },
+  {
+    "id": "fdc40281146f43c6",
+    "hash": "fdc40281146f43c667ede10b4916b7e7f8d9345a63f95544264af7f4c869024a",
+    "domain": "frontend",
+    "date": "2026-07-31",
+    "published_at": "2026-07-31T21:43:51Z",
+    "category": "xss-dom",
+    "title": "sanitize-html has incomplete URI scheme validation in that allows javascript: URIs through action, formaction, data, poster, and background attributes",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-vccv-cmxp-4j9h",
+    "tags": [
+      "CVE-2026-53606",
+      "medium",
+      "CWE-79",
+      "sanitize-html"
+    ],
+    "summary": "Summary sanitize-html uses `allowedSchemesAppliedToAttributes` (default: `['href', 'src', 'cite']`) to gate the `naughtyHref()` function that blocks dangerous URI schemes like `javascript:` and `vbscript:`. The HTML specification defines 10+ attributes that accept URIs (`action`, `formaction`, `data`, `poster`, `backg…"
+  }
+]

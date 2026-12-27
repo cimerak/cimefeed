@@ -1,0 +1,123 @@
+[
+  {
+    "id": "64ebab624a7f5858",
+    "hash": "64ebab624a7f585826f6f22b830156261d08df6ba25b82f8f57da8f514af3048",
+    "domain": "frontend",
+    "date": "2026-09-30",
+    "published_at": "2026-09-30T18:00:00Z",
+    "category": "framework-npm",
+    "title": "September 2026 Security Release",
+    "source": "Next.js Blog",
+    "url": "https://nextjs.org/blog/september-2026-security-release",
+    "tags": [],
+    "summary": "The September 2026 security release for Next.js is now available"
+  },
+  {
+    "id": "70ea68d0d39605bc",
+    "hash": "70ea68d0d39605bc2f508f2dabba38cfe032f9d67183a3f60c2f4615d0ee88e4",
+    "domain": "frontend",
+    "date": "2026-09-30",
+    "published_at": "2026-09-30T15:32:30Z",
+    "category": "framework-npm",
+    "title": "Axios: CIDR-form NO_PROXY entries are ignored, causing proxy exclusion bypass for internal IP ranges",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-44g4-m2mj-wpvx",
+    "tags": [
+      "CVE-2026-101899",
+      "medium",
+      "CWE-693",
+      "axios"
+    ],
+    "summary": "Summary Axios supports proxy environment variables and evaluates `NO_PROXY` exclusions in the Node.js adapter. CIDR-form `NO_PROXY` entries such as `127.0.0.0/8`, `10.0.0.0/8`, or `169.254.169.254/32` are not interpreted as IP ranges. As a result, a request to an IP address inside a configured CIDR exclusion can still…"
+  },
+  {
+    "id": "9b06c7030e169be2",
+    "hash": "9b06c7030e169be284c1875f189c65625180e41492d84ee1595ba331116b1167",
+    "domain": "frontend",
+    "date": "2026-09-30",
+    "published_at": "2026-09-30T15:03:21Z",
+    "category": "framework-npm",
+    "title": "Axios: ReDoS in fromDataURI data: URL parser freezes the Node event loop (DoS)",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-c29m-xwm3-cm6r",
+    "tags": [
+      "CVE-2026-101903",
+      "high",
+      "CWE-1333",
+      "axios"
+    ],
+    "summary": "Summary Axios for Node.js parses `data:` URLs in `lib/helpers/fromDataURI.js`. The current RFC-2397 parser uses a regular expression whose media type groups allow `/` inside both sides of the `type/subtype` match. A malformed `data:` URL containing many slashes and no comma forces the JavaScript regex engine to try ma…"
+  },
+  {
+    "id": "4c8e3e8415e139c2",
+    "hash": "4c8e3e8415e139c2e1bff43dd979d523523ca30f3a080caf2455901ddc38e73b",
+    "domain": "frontend",
+    "date": "2026-09-30",
+    "published_at": "2026-09-30T15:03:02Z",
+    "category": "framework-npm",
+    "title": "Axios: ReDoS (O(N²)) in shouldBypassProxy host normalization, reachable via untrusted redirect Location",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-mghh-pgcx-3jjj",
+    "tags": [
+      "CVE-2026-101906",
+      "high",
+      "CWE-400",
+      "CWE-1333",
+      "axios"
+    ],
+    "summary": "Summary Axios `shouldBypassProxy()` normalizes hostnames with `hostname.replace(/\\.+$/, '')`. For a hostname shaped as many dots followed by a non-dot, the anchored regex can perform quadratic backtracking. Because axios re-evaluates proxy bypass rules for redirected requests, a malicious server can trigger this synch…"
+  },
+  {
+    "id": "a9029710eda8b8ac",
+    "hash": "a9029710eda8b8ac4ea43bcf1f42b926b85c5d0a55fc2d3136eabf529508dad0",
+    "domain": "frontend",
+    "date": "2026-09-30",
+    "published_at": "2026-09-30T15:02:14Z",
+    "category": "framework-npm",
+    "title": "Axios: HTTP/2 adapter bypasses configured DNS lookup and proxy controls",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-3pq3-5fj3-cg6v",
+    "tags": [
+      "CVE-2026-101898",
+      "high",
+      "CWE-918",
+      "axios"
+    ],
+    "summary": "Summary Axios for Node.js does not apply configured DNS lookup or proxy controls when a request uses `httpVersion: 2`. The HTTP/1 adapter path wraps and forwards `config.lookup`, builds normal request options, and applies proxy routing through `setProxy()`. The HTTP/2 path builds a session with `http2.connect()` using…"
+  },
+  {
+    "id": "1293d6914485cd9e",
+    "hash": "1293d6914485cd9e623b30b3df1427af9ed54529015f1eaf563741ac0ea27742",
+    "domain": "frontend",
+    "date": "2026-09-30",
+    "published_at": "2026-09-30T15:01:07Z",
+    "category": "framework-npm",
+    "title": "Axios: Denial of Service via Unhandled 'error' Event in HTTP/2 ClientHttp2Session Initialization",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-542g-h47m-68v8",
+    "tags": [
+      "CVE-2026-101901",
+      "high",
+      "CWE-400",
+      "axios"
+    ],
+    "summary": "Summary Axios versions with Node.js HTTP/2 support can terminate the caller’s process when a ClientHttp2Session emits an error event that is not handled by axios. This affects applications that use the Node HTTP adapter with httpVersion: 2. A malicious, unavailable, or non-HTTP/2 endpoint can cause an uncaught excepti…"
+  },
+  {
+    "id": "c8f6b3bdfaa953f3",
+    "hash": "c8f6b3bdfaa953f34f65d25cc245c275c0715de21bfc8f0d2a80f842e7d7a98b",
+    "domain": "frontend",
+    "date": "2026-09-30",
+    "published_at": "2026-09-30T14:48:30Z",
+    "category": "framework-npm",
+    "title": "Next.js: Remote Code Execution in next/og ImageResponse",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-vcvr-r3jv-pc5j",
+    "tags": [
+      "critical",
+      "CWE-1395",
+      "next"
+    ],
+    "summary": "Impact The Node.js `ImageResponse` implementation from `next/og` is affected by an upstream vulnerability. This can lead to remote code execution. Affected applications pass attacker-controlled values into SVG content, attributes, or styles during image generation: import { ImageResponse } from 'next/og' export async…"
+  }
+]

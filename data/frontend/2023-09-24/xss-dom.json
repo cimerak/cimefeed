@@ -1,0 +1,15 @@
+[
+  {
+    "id": "bcfb360ef5bb2689",
+    "hash": "bcfb360ef5bb268992579384fbc97a90cefe35705336000eabe7dc91adc3cf88",
+    "domain": "frontend",
+    "date": "2023-09-24",
+    "published_at": "2023-09-24T22:00:00Z",
+    "category": "xss-dom",
+    "title": "Client-side JavaScript Instrumentation",
+    "source": "Doyensec",
+    "url": "https://blog.doyensec.com/2023/09/25/clientside-javascript-instrumentation.html",
+    "tags": [],
+    "summary": "There is a ton of code that is not worth your time and brain power. Binary reverse engineers commonly skip straight to the important code by using ltrace, strace, or frida. You can do the same for client side JavaScript using only common browser features. This will save time, make testing more fun and help keep your a…"
+  }
+]

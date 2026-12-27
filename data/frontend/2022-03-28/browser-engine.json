@@ -1,0 +1,36 @@
+[
+  {
+    "id": "e7c1f0f33003939c",
+    "hash": "e7c1f0f33003939c9d7e571f7c6c4980e74f541e5628cc8552d343e069aea371",
+    "domain": "frontend",
+    "date": "2022-03-28",
+    "published_at": "2022-03-28T00:00:00Z",
+    "category": "browser-engine",
+    "title": "CVE-2013-1690: Mozilla Firefox and Thunderbird Denial-of-Service Vulnerability",
+    "source": "CISA KEV",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2013-1690",
+    "tags": [
+      "actively-exploited",
+      "CVE-2013-1690",
+      "CWE-119"
+    ],
+    "summary": "Mozilla Firefox and Thunderbird do not properly handle onreadystatechange events in conjunction with page reloading, which allows remote attackers to cause a denial-of-service (DoS) or possibly execute malicious code via a crafted web site."
+  },
+  {
+    "id": "9b285f3e7f8e7c99",
+    "hash": "9b285f3e7f8e7c9993bbd501be04bda3953ffaf2efb53b0c12c7cd8b297318d2",
+    "domain": "frontend",
+    "date": "2022-03-28",
+    "published_at": "2022-03-28T00:00:00Z",
+    "category": "browser-engine",
+    "title": "CVE-2022-1096: Google Chromium V8 Type Confusion Vulnerability",
+    "source": "CISA KEV",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-1096",
+    "tags": [
+      "actively-exploited",
+      "CVE-2022-1096",
+      "CWE-843"
+    ],
+    "summary": "Google Chromium V8 Engine contains a type confusion vulnerability that allows a remote attacker to potentially exploit heap corruption via a crafted HTML page. This vulnerability could affect multiple web browsers that utilize Chromium, including, but not limited to, Google Chrome, Microsoft Edge, and Opera."
+  }
+]

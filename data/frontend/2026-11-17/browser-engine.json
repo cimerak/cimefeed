@@ -1,0 +1,19 @@
+[
+  {
+    "id": "dbc474e05fe3a89a",
+    "hash": "dbc474e05fe3a89a666e23f3770d6ebb7e3374ab7f90c3ce89711c2a93b5fd71",
+    "domain": "frontend",
+    "date": "2026-11-17",
+    "published_at": "2026-11-17T00:00:00Z",
+    "category": "browser-engine",
+    "title": "Security Vulnerabilities fixed in Firefox 160.0.1",
+    "source": "Mozilla Advisory",
+    "url": "https://www.mozilla.org/en-US/security/advisories/mfsa2026-130/",
+    "tags": [
+      "high",
+      "CVE-2026-130020",
+      "CVE-2026-130021"
+    ],
+    "summary": "CVE-2026-130020: Privilege escalation due to incorrect boundary conditions in the Graphics: CanvasWebGL component on Android; CVE-2026-130021: Use-after-free in the Audio/Video: Playback component"
+  }
+]

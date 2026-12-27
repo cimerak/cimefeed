@@ -1,0 +1,35 @@
+[
+  {
+    "id": "7b4c4cba546d24b0",
+    "hash": "7b4c4cba546d24b0ad32dbc6bdc8b3e515c1958b2667ceca183ca5084150df6a",
+    "domain": "frontend",
+    "date": "2026-12-18",
+    "published_at": "2026-12-18T20:33:17Z",
+    "category": "browser-engine",
+    "title": "Stable Channel Update for ChromeOS / ChromeOS Flex",
+    "source": "Chrome Releases",
+    "url": "http://chromereleases.googleblog.com/2026/12/stable-channel-update-for-chromeos_0949362430.html",
+    "tags": [
+      "ChromeOS",
+      "ChromeOS Flex",
+      "Stable updates"
+    ],
+    "summary": "The Stable channel is being updated to OS version 16868.42.0 (Browser version 158.0.8127.138) for most ChromeOS devices. If you find new issues, please let us know one of the following ways: File a bug Visit our ChromeOS communities General: Chromebook Help Community Beta Specific: ChromeOS Beta Help Community Report…"
+  },
+  {
+    "id": "06a352505655d201",
+    "hash": "06a352505655d20136a8a8fe9cc2d170ae8f99c225753150cf90500bcfed22da",
+    "domain": "frontend",
+    "date": "2026-12-18",
+    "published_at": "2026-12-18T01:40:52Z",
+    "category": "browser-engine",
+    "title": "Chrome for Android Update",
+    "source": "Chrome Releases",
+    "url": "http://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01616861603.html",
+    "tags": [
+      "Chrome for Android",
+      "Stable updates"
+    ],
+    "summary": "Hi, everyone! We've just released Chrome 159 (159.0.8154.112) for Android. It'll become available on Google Play over the next few days. This release includes stability and performance improvements. You can see a full list of the changes in the Git log . If you find a new issue, please let us know by filing a bug . An…"
+  }
+]

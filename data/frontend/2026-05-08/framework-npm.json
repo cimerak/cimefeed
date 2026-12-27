@@ -1,0 +1,40 @@
+[
+  {
+    "id": "45afe31826d2a450",
+    "hash": "45afe31826d2a450a12aa97447d9b50bd8c514cd15b93ae91bcd7d9d7a9796bb",
+    "domain": "frontend",
+    "date": "2026-05-08",
+    "published_at": "2026-05-08T16:20:58Z",
+    "category": "framework-npm",
+    "title": "vm2 has Sandbox Breakout Through Null Proto Exception",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-9vg3-4rfj-wgcm",
+    "tags": [
+      "CVE-2026-44009",
+      "critical",
+      "CWE-653",
+      "CWE-668",
+      "vm2"
+    ],
+    "summary": "Summary VM2 suffers from a sandbox breakout vulnerability. This allows attackers to write code which can escape from the VM2 sandbox and execute arbitrary commands on the host system. Details In `handleException` due to ``// SECURITY (post-GHSA-mpf8 hardening): use `from` (not `ensureThis`)`` exceptions with a null pr…"
+  },
+  {
+    "id": "f0412a1ba98f09c1",
+    "hash": "f0412a1ba98f09c175862c936d4b83927faf76cd85f4cf19baaef5af26e9028b",
+    "domain": "frontend",
+    "date": "2026-05-08",
+    "published_at": "2026-05-08T15:58:48Z",
+    "category": "framework-npm",
+    "title": "vm2 has sandbox breakout via `neutralizeArraySpeciesBatch`",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-9qj6-qjgg-37qq",
+    "tags": [
+      "CVE-2026-44008",
+      "critical",
+      "CWE-668",
+      "CWE-1100",
+      "vm2"
+    ],
+    "summary": "Summary VM2 suffers from a sandbox breakout vulnerability. This allows attackers to write code which can escape from the VM2 sandbox and execute arbitrary commands on the host system. Details The new method `neutralizeArraySpeciesBatch` works with objects from the other side but can call into this side via getter on t…"
+  }
+]

@@ -1,0 +1,15 @@
+[
+  {
+    "id": "8c9bafe9b1094f35",
+    "hash": "8c9bafe9b1094f354b4fee880d502b823f71538a01681b191e5655ce0325353e",
+    "domain": "frontend",
+    "date": "2025-12-10",
+    "published_at": "2025-12-10T12:32:00Z",
+    "category": "framework-npm",
+    "title": "The Fragile Lock: Novel Bypasses For SAML Authentication",
+    "source": "PortSwigger Research",
+    "url": "https://portswigger.net/research/the-fragile-lock",
+    "tags": [],
+    "summary": "TLDR This post shows how to achieve a full authentication bypass in the Ruby and PHP SAML ecosystem by exploiting several parser-level inconsistencies: including attribute pollution, namespace confusi"
+  }
+]

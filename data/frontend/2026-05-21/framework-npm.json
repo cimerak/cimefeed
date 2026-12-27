@@ -1,0 +1,78 @@
+[
+  {
+    "id": "de266ed9d8d3e147",
+    "hash": "de266ed9d8d3e1474e91974ef59a08640bf03cc11337512cf2d0412ef7307cb2",
+    "domain": "frontend",
+    "date": "2026-05-21",
+    "published_at": "2026-05-21T21:54:15Z",
+    "category": "framework-npm",
+    "title": "Boxlite: Path Traversal Vulnerability Leads to Arbitrary File Write on the Host",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-f396-4rp4-7v2j",
+    "tags": [
+      "CVE-2026-46703",
+      "critical",
+      "CWE-22",
+      "boxlite",
+      "boxlite-cli",
+      "@boxlite-ai/boxlite",
+      "github.com/boxlite-ai/boxlite/sdks/go"
+    ],
+    "summary": "Summary Boxlite is a sandbox service that allows users to create lightweight virtual machines (Boxes) and run OCI containers within them. Boxlite allows users to specify the OCI image used by containers in the sandbox. However, when processing tar entries in OCI images, Boxlite does not account for the possibility tha…"
+  },
+  {
+    "id": "899ab4a5d7e0a311",
+    "hash": "899ab4a5d7e0a3111b62ce71e50716d4afc33f454bf7cdbe1d627db08cf64e41",
+    "domain": "frontend",
+    "date": "2026-05-21",
+    "published_at": "2026-05-21T21:52:51Z",
+    "category": "framework-npm",
+    "title": "BoxLite: Permission Bypass Allows Modification of Read-Only Files",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-g6ww-w5j2-r7x3",
+    "tags": [
+      "CVE-2026-46695",
+      "critical",
+      "CWE-284",
+      "boxlite",
+      "@boxlite-ai/boxlite",
+      "github.com/boxlite-ai/boxlite/sdks/go",
+      "boxlite-cli"
+    ],
+    "summary": "Summary Boxlite is a sandbox service that allows users to create lightweight virtual machines (Boxes) and launch OCI containers within them to run untrusted code. One of the core security features claimed by Boxlite is the ability to mount host directories in read-only mode (read_only=True) into the VM via the virtiof…"
+  },
+  {
+    "id": "e46f77f2758245b3",
+    "hash": "e46f77f2758245b32e044313480a8e701deccf91dc9988441f60a2bb614d7f4a",
+    "domain": "frontend",
+    "date": "2026-05-21",
+    "published_at": "2026-05-21T20:45:14Z",
+    "category": "framework-npm",
+    "title": "@hulumi/policies: GitHub OIDC trust policy bypass via AWS set-qualified condition operators",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-q2f7-m237-v562",
+    "tags": [
+      "critical",
+      "CWE-284",
+      "@hulumi/policies"
+    ],
+    "summary": "Impact: @hulumi/policies versions before 1.3.2 only checked exact AWS IAM StringLike/StringEquals condition operator keys in G_OIDC_1. Set-qualified operators such as ForAnyValue:StringLike could hide wildcard GitHub Actions OIDC sub conditions from the mandatory guardrail. Patched in 1.3.2: the AWS trust-policy inspe…"
+  },
+  {
+    "id": "bf02787996117c59",
+    "hash": "bf02787996117c59e90b94396daf9a365efb6d2cddfa3d5b4c0a69023a5025bb",
+    "domain": "frontend",
+    "date": "2026-05-21",
+    "published_at": "2026-05-21T17:59:05Z",
+    "category": "framework-npm",
+    "title": "@sveltejs/kit: `query.batch` cross-talk",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-hgv7-v322-mmgr",
+    "tags": [
+      "medium",
+      "CWE-200",
+      "@sveltejs/kit"
+    ],
+    "summary": "`query.batch()` could, under very rare and specific timings, cause concurrent requests from different users to merge and resolve under single request context, enabling cross-user data disclosure."
+  }
+]

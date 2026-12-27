@@ -1,0 +1,15 @@
+[
+  {
+    "id": "699fd392742c8818",
+    "hash": "699fd392742c88185ac253d95da3b41567c0a064ef2b4003d268e4857880255b",
+    "domain": "frontend",
+    "date": "2026-02-25",
+    "published_at": "2026-02-25T00:00:00Z",
+    "category": "auth-cors-csrf",
+    "title": "Can a Predicted `window.open` Target Really Be That Impactful?",
+    "source": "CTBB Lab",
+    "url": "https://lab.ctbb.show/research/can-a-predicted-window-open-target-really-be-that-impactful",
+    "tags": [],
+    "summary": "TL;DR: A predictable window.open() target name in [REDACTED]’s OAuth flow allowed attackers to hijack the authorization popup via iframe name collision. This enabled me to force victims to unknowingly link attacker-controlled marketplace addons to their workspace, exposing workspace owner PII and configuration data. B…"
+  }
+]

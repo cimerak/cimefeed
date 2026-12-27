@@ -1,0 +1,46 @@
+[
+  {
+    "id": "df9eb8da7e62e4b2",
+    "hash": "df9eb8da7e62e4b25a0b3c485336ad05b1f3bc981f2c4def32edabacb4712347",
+    "domain": "frontend",
+    "date": "2026-12-11",
+    "published_at": "2026-12-11T23:39:20Z",
+    "category": "xss-dom",
+    "title": "d9: Unauthenticated persistent Denial of Service via prototype pollution in the `deep` query parameter",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-3422-566c-6jgv",
+    "tags": [
+      "high",
+      "CWE-1321",
+      "@wbce-d9/api",
+      "@wbce-d9/directus9"
+    ],
+    "summary": "> Port of upstream [GHSA-gwvv-rr68-cmv6](https://github.com/directus/directus/security/advisories/GHSA-gwvv-rr68-cmv6). d9 inherits the vulnerable code from Directus 9. Fixed in d9 by #527, released in `@wbce-d9/api` 12.9.1, `@wbce-d9/directus9` 12.0.29. Summary A single unauthenticated `GET` request to the Directus i…"
+  },
+  {
+    "id": "97560b1c84c281b1",
+    "hash": "97560b1c84c281b1fcf40ee58ce5bee3acfab67d1059a5f716df906dd691db13",
+    "domain": "frontend",
+    "date": "2026-12-11",
+    "published_at": "2026-12-11T17:58:30Z",
+    "category": "xss-dom",
+    "title": "sagejs",
+    "source": "Jorian Woltjer",
+    "url": "https://jorianwoltjer.com/blog/p/ctf/lakectf-quals-2026/sagejs",
+    "tags": [],
+    "summary": "The idea of this challenge is to use DOM clobbering to bypass a real-world HTML sanitizer, then golf the resulting XSS as short as possible. The web application looks like a Visual Studio Code clone, rendering typed HTML on the right: The page in src/index.html takes its HTML from the fragment and renders it automatic…"
+  },
+  {
+    "id": "feea5ae229664415",
+    "hash": "feea5ae229664415dc1ddde75459c126a0b9af7994df9a9abea621722c497219",
+    "domain": "frontend",
+    "date": "2026-12-11",
+    "published_at": "2026-12-11T11:02:56Z",
+    "category": "xss-dom",
+    "title": "DOM Invader v3",
+    "source": "PortSwigger Research",
+    "url": "https://portswigger.net/research/dom-invader-v3",
+    "tags": [],
+    "summary": "The next invasion DOM Invader has been rewritten from the ground up. Version 3 is a new extension, written in TypeScript, that ships in Burp's browser in place of the original. Everything the original"
+  }
+]

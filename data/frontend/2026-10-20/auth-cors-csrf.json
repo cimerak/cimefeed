@@ -1,0 +1,20 @@
+[
+  {
+    "id": "eae1a24a87557954",
+    "hash": "eae1a24a8755795450b26332bf82c5731cf5f21b2753a48465b742a74b8a47e5",
+    "domain": "frontend",
+    "date": "2026-10-20",
+    "published_at": "2026-10-20T14:35:49Z",
+    "category": "auth-cors-csrf",
+    "title": "@angular/platform-server: Open Redirect via Protocol-Relative URLs in Server-Side Rendering (SSR)",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-w739-gvwx-grc3",
+    "tags": [
+      "CVE-2026-111754",
+      "medium",
+      "CWE-601",
+      "@angular/platform-server"
+    ],
+    "summary": "An open redirect vulnerability was identified in `@angular/platform-server` when Server-Side Rendering (SSR) is enabled. When Angular SSR renders an incoming request, URL resolution and platform navigation are managed by `ServerPlatformLocation` using `resolveUrl` (or `parseUrl` in v20). While `resolveUrl` rejected pr…"
+  }
+]

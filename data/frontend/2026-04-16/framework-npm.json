@@ -1,0 +1,57 @@
+[
+  {
+    "id": "cd733557448f4926",
+    "hash": "cd733557448f4926b6054f62e36a6228673928e8005028d80cdab9ecd13ecd5e",
+    "domain": "frontend",
+    "date": "2026-04-16",
+    "published_at": "2026-04-16T22:34:57Z",
+    "category": "framework-npm",
+    "title": "protobufjs has an arbitrary code execution issue",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-xq3m-2v4x-88gg",
+    "tags": [
+      "CVE-2026-41242",
+      "critical",
+      "CWE-94",
+      "protobufjs"
+    ],
+    "summary": "Summary protobufjs could execute generated JavaScript code derived from protobuf schema metadata. When loading a crafted JSON descriptor, schema-controlled type names and type references could reach runtime code generation without sufficient validation. Impact An attacker who can provide a malicious protobuf definitio…"
+  },
+  {
+    "id": "c3caf9dbd62927c8",
+    "hash": "c3caf9dbd62927c84239e8e0d577c0088a56008699ed5bc15a6073a6854492c6",
+    "domain": "frontend",
+    "date": "2026-04-16",
+    "published_at": "2026-04-16T01:03:46Z",
+    "category": "framework-npm",
+    "title": "@fastify/express has a middleware authentication bypass via URL normalization gaps (duplicate slashes and semicolons)",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-6hw5-45gm-fj88",
+    "tags": [
+      "CVE-2026-33808",
+      "critical",
+      "CWE-436",
+      "@fastify/express"
+    ],
+    "summary": "Summary `@fastify/express` v4.0.4 fails to normalize URLs before passing them to Express middleware when Fastify router normalization options are enabled. This allows complete bypass of path-scoped authentication middleware via two vectors: 1. **Duplicate slashes** (`//admin/dashboard`) when `ignoreDuplicateSlashes: t…"
+  },
+  {
+    "id": "60593fb75c567e85",
+    "hash": "60593fb75c567e854abec00c05492a7fde994c2671fba073700b4d0015657e5e",
+    "domain": "frontend",
+    "date": "2026-04-16",
+    "published_at": "2026-04-16T01:02:59Z",
+    "category": "framework-npm",
+    "title": "Fastify's connection header abuse enables stripping of proxy-added headers",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-gwhp-pf74-vj37",
+    "tags": [
+      "CVE-2026-33805",
+      "critical",
+      "CWE-644",
+      "@fastify/reply-from",
+      "@fastify/http-proxy"
+    ],
+    "summary": "Summary `@fastify/reply-from` and `@fastify/http-proxy` process the client's `Connection` header after the proxy has added its own headers via `rewriteRequestHeaders`. This allows attackers to retroactively strip proxy-added headers (like access control or identification headers) from upstream requests by listing them…"
+  }
+]

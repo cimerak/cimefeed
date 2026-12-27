@@ -1,0 +1,37 @@
+[
+  {
+    "id": "8208182e5a5bbdcb",
+    "hash": "8208182e5a5bbdcb122832a586e41ac0481b20409ff14e8f93c1463f7068020c",
+    "domain": "frontend",
+    "date": "2026-12-12",
+    "published_at": "2026-12-12T00:40:34Z",
+    "category": "auth-cors-csrf",
+    "title": "convex: DNS rebinding can execute code on a developer’s computer in anonymous mode",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-qw8j-4xj7-6f28",
+    "tags": [
+      "high",
+      "CWE-346",
+      "convex"
+    ],
+    "summary": "Summary **Fix: update to `convex@1.48.0` or later and restart `npx convex dev`.** In `convex` 1.41.0 to 1.47.0, the local dashboard that `npx convex dev` serves in anonymous mode (including [agent mode](https://docs.convex.dev/cli/agent-mode)) was vulnerable to DNS rebinding. A malicious website could read the deploym…"
+  },
+  {
+    "id": "3195cfa6542b1b9f",
+    "hash": "3195cfa6542b1b9fe0111f66c4b770f829a71c83f59cc733da792afbab487ba7",
+    "domain": "frontend",
+    "date": "2026-12-12",
+    "published_at": "2026-12-12T00:16:36Z",
+    "category": "auth-cors-csrf",
+    "title": "Convex-dev/auth: Account takeover via verification-code brute force",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-hmvv-g278-4x95",
+    "tags": [
+      "critical",
+      "CWE-287",
+      "CWE-307",
+      "@convex-dev/auth"
+    ],
+    "summary": "Summary **We strongly recommend updating to `@convex-dev/auth@0.0.98` or later.** `@convex-dev/auth` from 0.0.25 up to 0.0.96 contains an authentication weakness in email and phone verification codes. In affected configurations, an unauthenticated attacker can sign in as another user of the application by performing a…"
+  }
+]

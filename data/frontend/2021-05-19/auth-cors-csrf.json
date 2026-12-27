@@ -1,0 +1,15 @@
+[
+  {
+    "id": "30b77f1d6dcf0851",
+    "hash": "30b77f1d6dcf08513a07f0a0dca447522c57763e85e6d9f88281af9db60784e9",
+    "domain": "frontend",
+    "date": "2021-05-19",
+    "published_at": "2021-05-19T22:00:00Z",
+    "category": "auth-cors-csrf",
+    "title": "That single GraphQL issue that you keep missing",
+    "source": "Doyensec",
+    "url": "https://blog.doyensec.com/2021/05/20/graphql-csrf.html",
+    "tags": [],
+    "summary": "With the increasing popularity of GraphQL on the web, we would like to discuss a particular class of vulnerabilities that is often hidden in GraphQL implementations. GraphQL what? GraphQL is an open source query language, loved by many, that can help you in building meaningful APIs. Its major features are: Aggregating…"
+  }
+]

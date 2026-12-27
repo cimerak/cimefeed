@@ -1,0 +1,28 @@
+[
+  {
+    "id": "ee0f8e8a0a4ec81e",
+    "hash": "ee0f8e8a0a4ec81e9eb5fa0d68224696380153c112d2e920d352927bdefdaffe",
+    "domain": "frontend",
+    "date": "2025-12-03",
+    "published_at": "2025-12-03T16:00:00Z",
+    "category": "framework-npm",
+    "title": "Security Advisory: CVE-2025-66478",
+    "source": "Next.js Blog",
+    "url": "https://nextjs.org/blog/CVE-2025-66478",
+    "tags": [],
+    "summary": "A critical vulnerability (CVE-2025-66478) has been identified in the React Server Components protocol. Users should upgrade to patched versions immediately."
+  },
+  {
+    "id": "6cca8612102368f4",
+    "hash": "6cca8612102368f45d242e439ebaea927f4e9cd90a792cda0b78c60c7fd51b8d",
+    "domain": "frontend",
+    "date": "2025-12-03",
+    "published_at": "2025-12-03T00:00:00Z",
+    "category": "framework-npm",
+    "title": "Critical Security Vulnerability in React Server Components",
+    "source": "React Blog",
+    "url": "https://react.dev/blog/2025/12/03/critical-security-vulnerability-in-react-server-components",
+    "tags": [],
+    "summary": "There is an unauthenticated remote code execution vulnerability in React Server Components. A fix has been published in versions 19.0.1, 19.1.2, and 19.2.1. We recommend upgrading immediately."
+  }
+]

@@ -1,0 +1,75 @@
+[
+  {
+    "id": "0e88fd798ffcd832",
+    "hash": "0e88fd798ffcd832fb66e58592e099552dc5217f049407929c05db28be0a5123",
+    "domain": "frontend",
+    "date": "2026-11-12",
+    "published_at": "2026-11-12T23:22:36Z",
+    "category": "xss-dom",
+    "title": "Hono: `css` helper does not escape a closing tag split between the template and an interpolated value, allowing HTML injection",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-3gg2-335m-rxc6",
+    "tags": [
+      "CVE-2026-126359",
+      "low",
+      "CWE-79",
+      "hono"
+    ],
+    "summary": "Summary The `css` helper in `hono/css` escapes a `/` that follows `<` inside an interpolated value so that a value cannot close the ` ` when that string starts with `/style>`. During server-side rendering the ` ` element is closed early and the rest of the value is interpreted as HTML. This issue arises only when `<`…"
+  },
+  {
+    "id": "cef34b9c5f78ef04",
+    "hash": "cef34b9c5f78ef04920fbbd38ab637eada5eef0c920a3090147c46325e179d1e",
+    "domain": "frontend",
+    "date": "2026-11-12",
+    "published_at": "2026-11-12T22:34:44Z",
+    "category": "xss-dom",
+    "title": "Astro: Reflected XSS via unescaped slot names in @astrojs/solid-js",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-jmv2-qgxf-f995",
+    "tags": [
+      "CVE-2026-126363",
+      "low",
+      "CWE-79",
+      "@astrojs/solid-js"
+    ],
+    "summary": "Summary The `@astrojs/solid-js` renderer wraps named slot content passed to Solid components in an ` ` element, and writes the slot name into its `name` attribute without HTML escaping. A slot name containing `\"` could end the attribute and inject arbitrary HTML into the page. For example, a page that takes a slot nam…"
+  },
+  {
+    "id": "b665a1b9f25e94ee",
+    "hash": "b665a1b9f25e94eedd782356cf75880f81bf7b4c993dd189e5b9d466a8920ef1",
+    "domain": "frontend",
+    "date": "2026-11-12",
+    "published_at": "2026-11-12T22:34:04Z",
+    "category": "xss-dom",
+    "title": "Astro: Reflected XSS via unescaped slot names in @astrojs/svelte",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-f4j9-crrj-867q",
+    "tags": [
+      "CVE-2026-126362",
+      "low",
+      "CWE-79",
+      "@astrojs/svelte"
+    ],
+    "summary": "Summary The `@astrojs/svelte` renderer wraps slotted content passed to Svelte components in an ` ` element, and writes the slot name into its `name` attribute without HTML escaping. A slot name containing `\"` could end the attribute and inject arbitrary HTML into the page. For example, a page that takes a slot name fr…"
+  },
+  {
+    "id": "45b8fe4f7b3fb803",
+    "hash": "45b8fe4f7b3fb8034e5addcdf58840441a2feb96621d01274076bb8ec789b3fe",
+    "domain": "frontend",
+    "date": "2026-11-12",
+    "published_at": "2026-11-12T21:42:12Z",
+    "category": "xss-dom",
+    "title": "basic-ftp: Uncaught TypeError in MLSD directory-listing parser via __proto__ fact name causes DoS in Client.list()",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-5pm8-86m8-9m6r",
+    "tags": [
+      "CVE-2026-126345",
+      "medium",
+      "CWE-248",
+      "CWE-1321",
+      "basic-ftp"
+    ],
+    "summary": "Summary basic-ftp's MLSD directory-listing parser (src/parseListMLSD.ts) looks up fact-handler functions in a plain object literal keyed directly by fact names taken from the FTP server's response, with no validation. A directory-listing line containing the fact name \"__proto__\" resolves this lookup to Object.prototyp…"
+  }
+]

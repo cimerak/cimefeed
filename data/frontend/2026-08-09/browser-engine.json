@@ -1,0 +1,15 @@
+[
+  {
+    "id": "9d78f29d1fa46051",
+    "hash": "9d78f29d1fa46051bd85c80a71d0fc81253d8b410260d1859ea7485251809ffa",
+    "domain": "frontend",
+    "date": "2026-08-09",
+    "published_at": "2026-08-09T00:00:00Z",
+    "category": "browser-engine",
+    "title": "Solving an ORB mystery",
+    "source": "CTBB Lab",
+    "url": "https://lab.ctbb.show/research/solving-an-orb-mystery",
+    "tags": [],
+    "summary": "This is a mini-investigation that happened in the CTBB Discord . From asking a simple question, we go deep into the browser’s darkest secrets and accidentally uncover what is essentially a bypass of Opaque Response Blocking (ORB) for the purposes of an XS-Leak. As with all good investigations, let’s first collect our…"
+  }
+]

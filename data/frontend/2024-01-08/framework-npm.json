@@ -1,0 +1,20 @@
+[
+  {
+    "id": "762f63ba4f041562",
+    "hash": "762f63ba4f041562cf4a861e5060a93f5c4c6720866720d10f27d2af3e07def7",
+    "domain": "frontend",
+    "date": "2024-01-08",
+    "published_at": "2024-01-08T15:22:40Z",
+    "category": "framework-npm",
+    "title": "@fastify/reply-from JSON Content-Type parsing confusion",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-v2v2-hph8-q5xp",
+    "tags": [
+      "CVE-2023-51701",
+      "medium",
+      "CWE-444",
+      "@fastify/reply-from"
+    ],
+    "summary": "Impact The main repo of fastify use [fast-content-type-parse](https://github.com/fastify/fast-content-type-parse) to parse request Content-Type, which will [trim after split](https://github.com/fastify/fast-content-type-parse/blob/2776d054dd48e9ce40b8d5e5ff9b46fee82b95f1/index.js#L59). The [fastify-reply-from](https:/…"
+  }
+]

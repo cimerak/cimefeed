@@ -1,0 +1,38 @@
+[
+  {
+    "id": "4f7aa2fd4891b0ad",
+    "hash": "4f7aa2fd4891b0ad7e11db9acd38467287451b45810add9116a2c53f553f8aa7",
+    "domain": "frontend",
+    "date": "2026-03-17",
+    "published_at": "2026-03-17T15:30:14Z",
+    "category": "auth-cors-csrf",
+    "title": "Next.js: null origin can bypass Server Actions CSRF checks",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-mq59-m269-xvcx",
+    "tags": [
+      "CVE-2026-27978",
+      "medium",
+      "CWE-352",
+      "next"
+    ],
+    "summary": "Summary `origin: null` was treated as a \"missing\" origin during Server Action CSRF validation. As a result, requests from opaque contexts (such as sandboxed iframes) could bypass origin verification instead of being validated as cross-origin requests. Impact An attacker could induce a victim browser to submit Server A…"
+  },
+  {
+    "id": "27e112d085f7b884",
+    "hash": "27e112d085f7b8841c0b9ed28e9a8a323a5493dadb031e93d017fd66a216dee0",
+    "domain": "frontend",
+    "date": "2026-03-17",
+    "published_at": "2026-03-17T15:29:48Z",
+    "category": "auth-cors-csrf",
+    "title": "Next.js: null origin can bypass dev HMR websocket CSRF checks",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-jcc7-9wpm-mj36",
+    "tags": [
+      "CVE-2026-27977",
+      "low",
+      "CWE-1385",
+      "next"
+    ],
+    "summary": "Summary In `next dev`, cross-site protections for internal development endpoints could treat `Origin: null` as a bypass case even when [`allowedDevOrigins`](https://nextjs.org/docs/app/api-reference/config/next-config-js/allowedDevOrigins) is configured. This could allow privacy-sensitive or opaque browser contexts, s…"
+  }
+]

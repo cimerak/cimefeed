@@ -1,0 +1,56 @@
+[
+  {
+    "id": "4a6c027e279a5981",
+    "hash": "4a6c027e279a59815ef7a58ab55ffbf0c709277e5d4fc6adfc079b1c90b59016",
+    "domain": "frontend",
+    "date": "2026-10-22",
+    "published_at": "2026-10-22T16:47:54Z",
+    "category": "auth-cors-csrf",
+    "title": "Electron: SameSite cookie restrictions are not applied to windows opened from links",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-2p8c-gr87-2676",
+    "tags": [
+      "CVE-2026-113796",
+      "medium",
+      "CWE-352",
+      "electron"
+    ],
+    "summary": "Impact Pages opened into a new window from a link were loaded as if the app itself had navigated there rather than the page that contained the link, so the request was treated as same-site: `SameSite=Strict` cookies were sent and `Sec-Fetch-Site` did not identify the initiating page. Content shown in the app could use…"
+  },
+  {
+    "id": "24d6a704fc222538",
+    "hash": "24d6a704fc222538c4167cc7909cdc34f7956adc39e32e2bf0c134ca9e4f2335",
+    "domain": "frontend",
+    "date": "2026-10-22",
+    "published_at": "2026-10-22T16:47:15Z",
+    "category": "auth-cors-csrf",
+    "title": "Electron: Pointer lock permission requests can be attributed to the wrong frame",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-x562-297c-g43g",
+    "tags": [
+      "CVE-2026-113798",
+      "medium",
+      "CWE-346",
+      "electron"
+    ],
+    "summary": "Impact For `pointerLock` permission requests made from some cross-origin iframes, `session.setPermissionRequestHandler()` was given the top-level frame's `requestingUrl` and `isMainFrame` instead of the requesting frame's. Apps that grant pointer lock based on the requesting origin could grant it to embedded content u…"
+  },
+  {
+    "id": "6d4a8d593ebf3629",
+    "hash": "6d4a8d593ebf36296c5e0f46836561c247f0e494c0d5c116ed93bc2c7fc092d4",
+    "domain": "frontend",
+    "date": "2026-10-22",
+    "published_at": "2026-10-22T16:43:59Z",
+    "category": "auth-cors-csrf",
+    "title": "Electron: openExternal permission requests can be attributed to the wrong origin",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-997q-gvvc-jwmx",
+    "tags": [
+      "CVE-2026-114121",
+      "medium",
+      "CWE-346",
+      "electron"
+    ],
+    "summary": "Impact Requests to open external protocol URLs could be attributed to a document other than the one that asked for them, so the `requestingUrl` passed to `session.setPermissionRequestHandler` was a trusted origin for a launch untrusted content had requested. An origin-based handler could therefore let untrusted conten…"
+  }
+]

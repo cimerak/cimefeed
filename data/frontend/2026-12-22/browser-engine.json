@@ -1,0 +1,40 @@
+[
+  {
+    "id": "7e2b37c665ee673f",
+    "hash": "7e2b37c665ee673f0c1fe807643d7f488e93a15ba5e2746c59a3cbc1f68eb78f",
+    "domain": "frontend",
+    "date": "2026-12-22",
+    "published_at": "2026-12-22T18:36:08Z",
+    "category": "browser-engine",
+    "title": "vm2 host Promise species handling allows sandbox escape",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-6454-5x88-m6jw",
+    "tags": [
+      "CVE-2026-93606",
+      "critical",
+      "CWE-693",
+      "CWE-913",
+      "vm2"
+    ],
+    "summary": "Summary When the embedder hands the sandbox a **host-realm `Promise`** (the return value of any exposed async host API), vm2 relies on its bridge to sanitize rejection reasons before they reach sandbox code. Two facts combine to bypass that: 1. The sandbox-side `.then/.catch/.finally` species neutralization is install…"
+  },
+  {
+    "id": "55fa8cd45d78a6c6",
+    "hash": "55fa8cd45d78a6c6b9d0d7d33542de44318b13405fb5b1c1b87bcba1c8ec9ffe",
+    "domain": "frontend",
+    "date": "2026-12-22",
+    "published_at": "2026-12-22T18:36:06Z",
+    "category": "browser-engine",
+    "title": "vm2: Sandbox escape to host RCE via nullish this-receiver on non-strict host function",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-j89j-5m6r-cr2q",
+    "tags": [
+      "CVE-2026-93603",
+      "critical",
+      "CWE-94",
+      "CWE-913",
+      "vm2"
+    ],
+    "summary": "**Affected:** vm2 3.11.8 (fork), Node.js 26 **Impact:** Full host code execution from sandboxed script **Requires:** the embedder exposes a non-strict (sloppy-mode) host function to the sandbox Summary If the host exposes an ordinary function into the sandbox and sandboxed code calls it without a receiver, V8 binds `t…"
+  }
+]

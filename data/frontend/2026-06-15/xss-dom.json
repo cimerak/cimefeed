@@ -1,0 +1,207 @@
+[
+  {
+    "id": "bf60c1c1d5d0ea77",
+    "hash": "bf60c1c1d5d0ea778238a7318b4aa4e318cec1d9379701d436e0a977beb0bf87",
+    "domain": "frontend",
+    "date": "2026-06-15",
+    "published_at": "2026-06-15T20:12:53Z",
+    "category": "xss-dom",
+    "title": "DOMPurify: Trusted Types policy survives `clearConfig()` and can poison later `RETURN_TRUSTED_TYPE` output",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-vxr8-fq34-vvx9",
+    "tags": [
+      "CVE-2026-65899",
+      "low",
+      "CWE-693",
+      "dompurify"
+    ],
+    "summary": "Impact A DOMPurify instance that is reused across trust boundaries can stay bound to a previously supplied `TRUSTED_TYPES_POLICY` even after `clearConfig()` is called. A later caller that requests `RETURN_TRUSTED_TYPE` receives a `TrustedHTML` object created by the old policy, not by a clean default configuration. If…"
+  },
+  {
+    "id": "fdbd5a6dccf5d578",
+    "hash": "fdbd5a6dccf5d578af87c88ac8ec60a2e6d4682bfe8452e63a1060b6aa71f30d",
+    "domain": "frontend",
+    "date": "2026-06-15",
+    "published_at": "2026-06-15T20:02:40Z",
+    "category": "xss-dom",
+    "title": "DOMPurify: SAFE_FOR_TEMPLATES bypass - template expressions survive sanitization inside <template> content when using DOM output modes",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-gvmj-g25r-r7wr",
+    "tags": [
+      "CVE-2026-65900",
+      "low",
+      "CWE-79",
+      "dompurify"
+    ],
+    "summary": "Summary When DOMPurify is configured with both `SAFE_FOR_TEMPLATES: true` and `RETURN_DOM: true` (or `IN_PLACE: true`), an attacker can inject template expressions, such as `${evil}`, `{{evil}}`, or `<%evil%>`, that survive the sanitization pass inside ` ` element content. This bypasses the explicit purpose of `SAFE_F…"
+  },
+  {
+    "id": "8b9600c620ea081d",
+    "hash": "8b9600c620ea081d400c4c7aa00e8f3e5c72dc9243d71f8ffc198c3ed1b9cdaf",
+    "domain": "frontend",
+    "date": "2026-06-15",
+    "published_at": "2026-06-15T20:01:45Z",
+    "category": "xss-dom",
+    "title": "DOMPurify IN_PLACE Sanitization Bypass via Attached Shadow Root Inside <template>.content",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-rp9w-3fw7-7cwq",
+    "tags": [
+      "CVE-2026-49978",
+      "medium",
+      "CWE-79",
+      "dompurify"
+    ],
+    "summary": "If the HTML you give it contains a element, and inside that template there's an element with a shadow DOM attached to it, DOMPurify quietly skips over the shadow contents. Whatever the attacker put in there - an image with an onerror handler, a link with a javascript: URL, even a full script - survives untouched. The…"
+  },
+  {
+    "id": "226c18fa4bd1e1bd",
+    "hash": "226c18fa4bd1e1bd2c1475b71f6747f754537949f10cc79feb5d215f7fd681e3",
+    "domain": "frontend",
+    "date": "2026-06-15",
+    "published_at": "2026-06-15T20:00:02Z",
+    "category": "xss-dom",
+    "title": "DOMPurify: `IN_PLACE` mode trusts attacker-controlled `nodeName` on live non-form nodes, allowing script retention and XSS via attacker-supplied DOM objects",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-x4vx-rjvf-j5p4",
+    "tags": [
+      "CVE-2026-65901",
+      "low",
+      "CWE-79",
+      "dompurify"
+    ],
+    "summary": "Summary When `DOMPurify.sanitize(root, { IN_PLACE: true })` is called on an attacker-supplied live DOM node, `DOMPurify` still trusts `currentNode.nodeName` for non-`form` nodes in the main `_sanitizeElements` pipeline. A real ` window.__pwned = 0; document.body.appendChild(host); console.log('handler fired:', window.…"
+  },
+  {
+    "id": "bf90e61c94fc43b9",
+    "hash": "bf90e61c94fc43b9dad7f9f8a5a6a814ca99985895d166642313445def00e8c5",
+    "domain": "frontend",
+    "date": "2026-06-15",
+    "published_at": "2026-06-15T19:59:09Z",
+    "category": "xss-dom",
+    "title": "DOMPurify: Hook mutation of `data.allowedTags` / `data.allowedAttributes` permanently pollutes `DEFAULT_ALLOWED_TAGS` / `DEFAULT_ALLOWED_ATTR`",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-76mc-f452-cxcm",
+    "tags": [
+      "CVE-2026-65902",
+      "medium",
+      "CWE-501",
+      "CWE-693",
+      "dompurify"
+    ],
+    "summary": "Hook mutation of `data.allowedTags` / `data.allowedAttributes` permanently pollutes `DEFAULT_ALLOWED_TAGS` / `DEFAULT_ALLOWED_ATTR` **CWE**: CWE-501 (Trust Boundary Violation — hook-scoped mutation leaks to global default sets) via CWE-693 (Protection Mechanism Failure — the default allow-list is silently widened for…"
+  },
+  {
+    "id": "8a38694537242ad0",
+    "hash": "8a38694537242ad0db3c684fd1bdd57c8f6c209ca0b694541af8c978db440b4f",
+    "domain": "frontend",
+    "date": "2026-06-15",
+    "published_at": "2026-06-15T19:56:35Z",
+    "category": "xss-dom",
+    "title": "DOMPurify: Cross-realm IN_PLACE sanitization leaves executable markup intact via realm-bound `instanceof` checks",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-hpcv-96wg-7vj8",
+    "tags": [
+      "CVE-2026-49458",
+      "medium",
+      "CWE-79",
+      "CWE-501",
+      "CWE-693",
+      "dompurify"
+    ],
+    "summary": "Cross-realm IN_PLACE sanitization leaves executable markup intact via realm-bound `instanceof` checks **CWE**: CWE-79 (XSS — Improper Neutralization of Input During Web Page Generation) via CWE-693 (Protection Mechanism Failure — realm-bound `instanceof` checks fail-open on foreign-realm DOM nodes) and CWE-501 (Trust…"
+  },
+  {
+    "id": "c2419245c288537c",
+    "hash": "c2419245c288537cf1868d3a01cbe8bc7a16597d2f0834b8d04627127355cef1",
+    "domain": "frontend",
+    "date": "2026-06-15",
+    "published_at": "2026-06-15T19:53:05Z",
+    "category": "xss-dom",
+    "title": "DOMPurify: IN_PLACE mode preserves attributes of a clobbered root element, allowing XSS via attacker-controlled root DOM",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-r47g-fvhr-h676",
+    "tags": [
+      "CVE-2026-49459",
+      "medium",
+      "CWE-79",
+      "CWE-693",
+      "CWE-1321",
+      "dompurify"
+    ],
+    "summary": "IN_PLACE mode preserves attributes of a clobbered root element, allowing XSS via attacker-controlled root DOM **CWE**: CWE-79 (XSS — Improper Neutralization of Input During Web Page Generation) via CWE-693 (Protection Mechanism Failure — silent no-op when `_forceRemove` is called on a parent-less node) Summary When `D…"
+  },
+  {
+    "id": "38991d93351e9c35",
+    "hash": "38991d93351e9c3564d6cc74c08a1723347f09daeb6f6d8a230d72fc7afee60c",
+    "domain": "frontend",
+    "date": "2026-06-15",
+    "published_at": "2026-06-15T17:21:58Z",
+    "category": "xss-dom",
+    "title": "Angular: Template and Attribute Namespace Sanitization Bypass (XSS)",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-f3m7-gqxr-g87x",
+    "tags": [
+      "CVE-2026-50557",
+      "medium",
+      "CWE-79",
+      "@angular/core",
+      "@angular/compiler"
+    ],
+    "summary": "An issue in the `@angular/compiler` and `@angular/core` packages allows bypassing element and attribute sanitization/validation through specific namespace workarounds. Specifically, namespaced script elements (e.g., ` ` or `<:svg:script>`) were not properly identified as script elements by the Angular template prepars…"
+  },
+  {
+    "id": "e3b8c14a2f5ec24a",
+    "hash": "e3b8c14a2f5ec24a9002ecb10acd9d0d30d8c2478f872bc9cd987e1677deccfc",
+    "domain": "frontend",
+    "date": "2026-06-15",
+    "published_at": "2026-06-15T16:51:35Z",
+    "category": "xss-dom",
+    "title": "@angular/core: Angular Template and Dynamic Component Namespace Bypass leading to Cross-Site Scripting (XSS)",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-692r-grfm-v8x7",
+    "tags": [
+      "CVE-2026-52725",
+      "medium",
+      "CWE-79",
+      "@angular/core"
+    ],
+    "summary": "An issue in the `@angular/core` package allows bypassing script-execution restrictions during dynamic component creation. Specifically, the dynamic component instantiation mechanism (`createComponent`) failed to reject mounting components directly onto a `"
+  },
+  {
+    "id": "6ad2ec9a754a631a",
+    "hash": "6ad2ec9a754a631a3788b560b3f8e2f9022e5beb2047b3ad263f0c087075921c",
+    "domain": "frontend",
+    "date": "2026-06-15",
+    "published_at": "2026-06-15T15:16:18Z",
+    "category": "xss-dom",
+    "title": "Angular Client Hydration DOM Clobbering & Response-Cache Poisoning",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-rgjc-h3x7-9mwg",
+    "tags": [
+      "CVE-2026-54267",
+      "high",
+      "CWE-79",
+      "CWE-471",
+      "@angular/core"
+    ],
+    "summary": "To optimize client-side bootstrap in Server-Side Rendered (SSR) environments, Angular supports **Hydration** via `provideClientHydration()`. During SSR, Angular serializes the application's runtime state (such as cached `HttpClient` responses) and outputs it into the HTML stream as a ` During client bootstrap, Angular…"
+  },
+  {
+    "id": "08c2c367373553b9",
+    "hash": "08c2c367373553b9d240c773f9e3f138b291801d162ebdf7c2c356a4b7172afa",
+    "domain": "frontend",
+    "date": "2026-06-15",
+    "published_at": "2026-06-15T03:30:32Z",
+    "category": "xss-dom",
+    "title": "jsonata: Function Binding Prototype Pollution via hasOwnProperty Override",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-663r-x48j-fg8p",
+    "tags": [
+      "CVE-2026-12208",
+      "medium",
+      "CWE-94",
+      "jsonata"
+    ],
+    "summary": "A weakness has been identified in jsonata-js jsonata up to 2.2.0. The affected element is the function createFrame of the file src/jsonata.js of the component Function Binding Frame System. This manipulation causes improperly controlled modification of object prototype attributes. It is possible to initiate the attack…"
+  }
+]

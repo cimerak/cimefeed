@@ -1,0 +1,39 @@
+[
+  {
+    "id": "330b239af1fa5e76",
+    "hash": "330b239af1fa5e767a7d2fcc6f050a9526c91d19678277ef81cd13b885410b0b",
+    "domain": "frontend",
+    "date": "2026-06-15",
+    "published_at": "2026-06-15T20:56:22Z",
+    "category": "browser-engine",
+    "title": "Nuxt: Dev server discloses project absolute path and persistent workspace UUID via `/.well-known/appspecific/com.chrome.devtools.json`",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-rq7w-g337-39qq",
+    "tags": [
+      "low",
+      "CWE-200",
+      "nuxt"
+    ],
+    "summary": "Summary When running `nuxt dev`, Nuxt registers an unauthenticated route at `/.well-known/appspecific/com.chrome.devtools.json` that returns the absolute filesystem path of the project root and a per-project UUID persisted to `node_modules/.cache/nuxt/chrome-workspace.json`. The route is enabled by default via `experi…"
+  },
+  {
+    "id": "77bdfae441deb75b",
+    "hash": "77bdfae441deb75b71c4998f773b0d799f114888fdd638f3ce8275f4c814a9df",
+    "domain": "frontend",
+    "date": "2026-06-15",
+    "published_at": "2026-06-15T20:05:15Z",
+    "category": "browser-engine",
+    "title": "Vitest Browser: Exposed Browser Mode API Can Proxy CDP and Overwrite Config Files, Leading to RCE",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-g8mr-85jm-7xhm",
+    "tags": [
+      "CVE-2026-53633",
+      "critical",
+      "CWE-749",
+      "CWE-862",
+      "@vitest/browser",
+      "vite-plus"
+    ],
+    "summary": "Summary Vitest Browser Mode exposes a `cdp()` API that forwards raw Chrome DevTools Protocol (CDP) methods over the Vitest browser WebSocket RPC. CDP is not gated by `browser.api.allowWrite`, `browser.api.allowExec`, `api.allowWrite`, or `api.allowExec`. As a result, disabling Browser Mode write and exec operations do…"
+  }
+]

@@ -1,0 +1,69 @@
+[
+  {
+    "id": "c876588e03e1b9da",
+    "hash": "c876588e03e1b9dae753a699f18b06611668e300386d700d6fc552b5fe0bd978",
+    "domain": "frontend",
+    "date": "2026-12-17",
+    "published_at": "2026-12-17T21:34:47Z",
+    "category": "browser-engine",
+    "title": "Node.js: V8's JSON parser has a use-after-free",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-x786-6gw9-p85p",
+    "tags": [
+      "CVE-2026-143945",
+      "critical",
+      "CWE-416",
+      "node"
+    ],
+    "summary": "A use-after-free in the JSON parser of V8, the JavaScript engine bundled with Node.js, lets malformed input corrupt process memory. When JSON.parse() rejects certain deeply nested, malformed documents, the iterative parser in JsonParser::ParseJsonValue() returns early from several syntax error paths without unwinding…"
+  },
+  {
+    "id": "97cb115e8d09eee0",
+    "hash": "97cb115e8d09eee09c7df5871cc6a70496538d8508f4731cafe8ad38ccb9a8b6",
+    "domain": "frontend",
+    "date": "2026-12-17",
+    "published_at": "2026-12-17T19:39:45Z",
+    "category": "browser-engine",
+    "title": "Extended Stable Update for Desktop",
+    "source": "Chrome Releases",
+    "url": "http://chromereleases.googleblog.com/2026/12/extended-stable-update-for-desktop_01884818848.html",
+    "tags": [
+      "Desktop Update",
+      "Extended Stable updates"
+    ],
+    "summary": "The Extended Stable channel has been updated to 156.0.8078.159 for Windows and Mac, which will roll out over the coming days/weeks. A full list of changes in this build is available in the Log . Security Fixes Note: Access to bug details and links may be kept restricted until a majority of users are updated with a fix…"
+  },
+  {
+    "id": "b40d0eca2d72c700",
+    "hash": "b40d0eca2d72c7009e808564a0ba5830a493c94781826940479f57ce4fcb07be",
+    "domain": "frontend",
+    "date": "2026-12-17",
+    "published_at": "2026-12-17T19:38:19Z",
+    "category": "browser-engine",
+    "title": "Stable Channel Update for Desktop",
+    "source": "Chrome Releases",
+    "url": "http://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01147941507.html",
+    "tags": [
+      "Desktop Update",
+      "Stable updates"
+    ],
+    "summary": "The Stable channel has been updated to 159.0.8154.112/.113 for Windows and Mac and 159.0.8154.112 to Linux which will roll out over the coming days/weeks. A full list of changes in this build is available in the Log Security Fixes and Rewards Note: Access to bug details and links may be kept restricted until a majorit…"
+  },
+  {
+    "id": "4bb95a5b88b35c5f",
+    "hash": "4bb95a5b88b35c5f29e02659e1ade1268575ed652ededf4c87ea2d0e2048128d",
+    "domain": "frontend",
+    "date": "2026-12-17",
+    "published_at": "2026-12-17T19:23:17Z",
+    "category": "browser-engine",
+    "title": "Long Term Support Channel Update for ChromeOS",
+    "source": "Chrome Releases",
+    "url": "http://chromereleases.googleblog.com/2026/12/long-term-support-channel-update-for.html",
+    "tags": [
+      "ChromeOS",
+      "ChromeOS Flex",
+      "LTS"
+    ],
+    "summary": "A new LTS-150 version 150.0.7871.323 (Platform Version: 16700.74.0), is being rolled out for most ChromeOS devices. This version includes selected security fixes including: 496008447 High CVE-2026-121174 Missing authorization in BackgroundFetch 495903812 Medium CVE-2026-121161 Information leak in BackgroundFetch 48585…"
+  }
+]

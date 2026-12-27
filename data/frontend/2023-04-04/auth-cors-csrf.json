@@ -1,0 +1,21 @@
+[
+  {
+    "id": "7d55c2ee1f41aba0",
+    "hash": "7d55c2ee1f41aba09ddd65bdffb62dc1de422aeaab9e101258c2f891a24be3b3",
+    "domain": "frontend",
+    "date": "2023-04-04",
+    "published_at": "2023-04-04T21:20:47Z",
+    "category": "auth-cors-csrf",
+    "title": "SvelteKit vulnerable to Cross-Site Request Forgery",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-5p75-vc5g-8rv2",
+    "tags": [
+      "CVE-2023-29003",
+      "high",
+      "CWE-184",
+      "CWE-352",
+      "@sveltejs/kit"
+    ],
+    "summary": "Summary The SvelteKit framework offers developers an option to create simple REST APIs. This is done by defining a `+server.js` file, containing endpoint handlers for different HTTP methods. SvelteKit provides out-of-the-box cross-site request forgery (CSRF) protection to it’s users. The protection is implemented at `…"
+  }
+]

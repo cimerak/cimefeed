@@ -1,0 +1,20 @@
+[
+  {
+    "id": "463cd6b202e1b8c1",
+    "hash": "463cd6b202e1b8c167e0f59e80e4de9f1c5ce582e0986c799a35e3de3acf1bed",
+    "domain": "frontend",
+    "date": "2026-07-15",
+    "published_at": "2026-07-15T22:07:24Z",
+    "category": "framework-npm",
+    "title": "websocket-driver: Message corruption via abuse of protocol length headers",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-xv26-6w52-cph6",
+    "tags": [
+      "CVE-2026-54466",
+      "critical",
+      "CWE-130",
+      "websocket-driver"
+    ],
+    "summary": "Impact The frame format in draft versions of the WebSocket protocol includes a length header that allows an arbitrarily large integer to be encoded as a sequence of bytes with the high bit set. By sending an indefinite sequence of bytes with values `0x80` or above, a client can make the server parse these bytes into a…"
+  }
+]

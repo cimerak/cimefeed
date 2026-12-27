@@ -1,0 +1,91 @@
+[
+  {
+    "id": "c0a5289957526384",
+    "hash": "c0a52899575263844b291d91e2781a67fb9b1a57b2ab4b09ccfbcc9e815236a5",
+    "domain": "frontend",
+    "date": "2026-02-25",
+    "published_at": "2026-02-25T22:05:09Z",
+    "category": "framework-npm",
+    "title": "n8n: Expression Sandbox Escape Leads to RCE",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-vpcf-gvg4-6qwr",
+    "tags": [
+      "CVE-2026-27577",
+      "critical",
+      "CWE-94",
+      "n8n",
+      "n8n-workflow"
+    ],
+    "summary": "Impact Additional exploits in the expression evaluation of n8n have been identified and patched following [CVE-2025-68613](https://github.com/n8n-io/n8n/security/advisories/GHSA-v98v-ff95-f3cp). An authenticated user with permission to create or modify workflows could abuse crafted expressions in workflow parameters t…"
+  },
+  {
+    "id": "803927a23759cd11",
+    "hash": "803927a23759cd1173d294799489ffc82bf07184c9509e9d9a73b687b6eddd26",
+    "domain": "frontend",
+    "date": "2026-02-25",
+    "published_at": "2026-02-25T21:23:30Z",
+    "category": "framework-npm",
+    "title": "n8n has Potential Remote Code Execution via Merge Node",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-wxx7-mcgf-j869",
+    "tags": [
+      "CVE-2026-27497",
+      "critical",
+      "CWE-89",
+      "CWE-94",
+      "n8n",
+      "n8n-nodes-base"
+    ],
+    "summary": "Impact An authenticated user with permission to create or modify workflows could leverage the Merge node's SQL query mode to execute arbitrary code and write arbitrary files on the n8n server. Patches The issues have been fixed in n8n versions 2.10.1, 2.9.3, and 1.123.22. Users should upgrade to one of these versions…"
+  },
+  {
+    "id": "021f60286f35715c",
+    "hash": "021f60286f35715c0ecfaa327fd5b871d6b8c40721cb1ac5986fd71b71925d9a",
+    "domain": "frontend",
+    "date": "2026-02-25",
+    "published_at": "2026-02-25T21:23:15Z",
+    "category": "framework-npm",
+    "title": "n8n has a Sandbox Escape in its JavaScript Task Runner",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-jjpj-p2wh-qf23",
+    "tags": [
+      "CVE-2026-27495",
+      "critical",
+      "CWE-94",
+      "n8n",
+      "@n8n/task-runner"
+    ],
+    "summary": "Impact An authenticated user with permission to create or modify workflows could exploit a vulnerability in the JavaScript Task Runner sandbox to execute arbitrary code outside the sandbox boundary. On instances using internal Task Runners (default runner mode), this could result in full compromise of the n8n host. On…"
+  },
+  {
+    "id": "bc39dff922055052",
+    "hash": "bc39dff922055052284151f772f3b727e5abc02b2b1f7c312ff5231a448f17a3",
+    "domain": "frontend",
+    "date": "2026-02-25",
+    "published_at": "2026-02-25T19:14:41Z",
+    "category": "framework-npm",
+    "title": "Astro Full-Read SSRF via Host Header Injection",
+    "source": "Jorian Woltjer",
+    "url": "https://www.aikido.dev/blog/astro-full-read-ssrf-via-host-header-injection",
+    "tags": [],
+    "summary": "A framework-level vulnerability in Astro found by AI. Directly accessible servers could be used to fetch any internal resources with SSRF by a malicious Host header and some redirects."
+  },
+  {
+    "id": "cf9a3e2792dd4c92",
+    "hash": "cf9a3e2792dd4c920bd0dd901330b4f86e4c8f09bc991a73677e5c4729e58472",
+    "domain": "frontend",
+    "date": "2026-02-25",
+    "published_at": "2026-02-25T17:26:23Z",
+    "category": "framework-npm",
+    "title": "@enclave-vm/core is vulnerable to Sandbox Escape",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-f229-3862-4942",
+    "tags": [
+      "CVE-2026-27597",
+      "critical",
+      "CWE-94",
+      "@enclave-vm/core"
+    ],
+    "summary": "Summary It is possible to escape the security boundraries set by `@enclave-vm/core`, which can be used to achieve remote code execution (RCE). The issue has been fixed in version **2.11.1**. --- Details It is possible to obtain the native `Object` constructor (instead of the `SafeObject` wrapper). This can be used to…"
+  }
+]

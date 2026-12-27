@@ -1,0 +1,18 @@
+[
+  {
+    "id": "034c316e7b1e5e88",
+    "hash": "034c316e7b1e5e88176eceb80dd65937fe94dab48dffcc984c50637db63b321e",
+    "domain": "frontend",
+    "date": "2025-12-05",
+    "published_at": "2025-12-05T00:00:00Z",
+    "category": "framework-npm",
+    "title": "CVE-2025-55182: Meta React Server Components Remote Code Execution Vulnerability",
+    "source": "CISA KEV",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-55182",
+    "tags": [
+      "actively-exploited",
+      "CVE-2025-55182"
+    ],
+    "summary": "Meta React Server Components contains a remote code execution vulnerability that could allow unauthenticated remote code execution by exploiting a flaw in how React decodes payloads sent to React Server Function endpoints. Please note CVE-2025-66478 has been rejected, but it is associated with CVE-2025- 55182."
+  }
+]

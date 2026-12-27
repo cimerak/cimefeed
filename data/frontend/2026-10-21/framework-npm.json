@@ -1,0 +1,79 @@
+[
+  {
+    "id": "9ddf702a2817218e",
+    "hash": "9ddf702a2817218eebce5e28194b2286c3729f1e4e15e46d40fe04d62720a8a1",
+    "domain": "frontend",
+    "date": "2026-10-21",
+    "published_at": "2026-10-21T19:54:26Z",
+    "category": "framework-npm",
+    "title": "Vitest: Code injection via unauthenticated manual mock registration",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-qxg6-89mg-rqv8",
+    "tags": [
+      "CVE-2026-112949",
+      "medium",
+      "CWE-94",
+      "CWE-116",
+      "CWE-306",
+      "@vitest/mocker"
+    ],
+    "summary": "Summary `@vitest/mocker`'s `interceptorPlugin` accepts mock registrations on Vite's dev-server WebSocket with no authentication, and interpolates the mock's `url` into generated module source without escaping. A client that can reach the dev server can make it serve arbitrary JavaScript in place of any project module,…"
+  },
+  {
+    "id": "6b8e18f3ced2edd0",
+    "hash": "6b8e18f3ced2edd0df275cb4ff103a7ff5012ae259faf2c675e3a3b92d5e0081",
+    "domain": "frontend",
+    "date": "2026-10-21",
+    "published_at": "2026-10-21T17:05:01Z",
+    "category": "framework-npm",
+    "title": "ApostropheCMS sanitize-html: unbounded recursion when re-sanitizing the fallback of a discarded iframe (stack overflow, nestingLimit not enforced)",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-c9rx-x947-fp3h",
+    "tags": [
+      "CVE-2026-113650",
+      "medium",
+      "CWE-674",
+      "sanitize-html"
+    ],
+    "summary": "Summary Since 2.18.0, when an ` ` is not allowed and `disallowedTagsMode` is `'discard'` (the defaults), its raw-text content is re-sanitized by a recursive call to `sanitizeHtml(text, options)` (the change from #5564, fixing #5550). The recursion has no bound and starts each nested call with a fresh state. Two conseq…"
+  },
+  {
+    "id": "78d77f2ef50b2e45",
+    "hash": "78d77f2ef50b2e45cbd2b33c15c024a513025ebf03345ff4c589def74de31df3",
+    "domain": "frontend",
+    "date": "2026-10-21",
+    "published_at": "2026-10-21T16:48:14Z",
+    "category": "framework-npm",
+    "title": "Vite: Cross origin script execution through Vite custom middleware",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-9jrq-w75r-8gcw",
+    "tags": [
+      "CVE-2026-112945",
+      "low",
+      "CWE-80",
+      "vite",
+      "vite-plus"
+    ],
+    "summary": "Summary When accessing a malicious site while a dev server using Vite is running, that site was able to load scripts in a page served by the dev server. Impact Only apps that match the following conditions are affected: - the dev server passes an unchanged browser request URL to `server.transformIndexHtml`: this is no…"
+  },
+  {
+    "id": "341c5df464e73395",
+    "hash": "341c5df464e73395220331cd2be537ace245d2b2f8ad20d2e98e5333df05415d",
+    "domain": "frontend",
+    "date": "2026-10-21",
+    "published_at": "2026-10-21T16:47:42Z",
+    "category": "framework-npm",
+    "title": "Vite: Files outside `server.fs.allow` could be served when project paths match system paths on non-Windows machine",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-rq7h-c2jc-7f22",
+    "tags": [
+      "CVE-2026-112946",
+      "medium",
+      "CWE-22",
+      "CWE-284",
+      "vite",
+      "vite-plus"
+    ],
+    "summary": "Summary The content of files outside `server.fs` setting can be returned to the browser if the project imports a file path concatenated with the `root`. For example, if the project references ` /etc/hosts`, the content of `/etc/hosts` was possible to be returned. The content of files outside the `server.fs.allow` opti…"
+  }
+]

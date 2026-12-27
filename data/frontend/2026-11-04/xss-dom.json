@@ -1,0 +1,20 @@
+[
+  {
+    "id": "0cf136fa5904f575",
+    "hash": "0cf136fa5904f5754fb57003263344f24291846463d299a63ead2be72925bc55",
+    "domain": "frontend",
+    "date": "2026-11-04",
+    "published_at": "2026-11-04T16:14:34Z",
+    "category": "xss-dom",
+    "title": "odf-kit: HTML injection leading to XSS in odtToHtml() and odsToHtml() via unescaped style attribute values",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-3cgg-c5pp-57h6",
+    "tags": [
+      "CVE-2026-113787",
+      "medium",
+      "CWE-79",
+      "odf-kit"
+    ],
+    "summary": "Summary ODF style attribute values are interpolated into `style=\"...\"` attributes without HTML-escaping in **both** of odf-kit's to-HTML renderers (`odtToHtml` and `odsToHtml`). A double-quote character inside an attacker-controlled style value breaks out of the attribute, allowing arbitrary HTML/attribute injection —…"
+  }
+]

@@ -1,0 +1,19 @@
+[
+  {
+    "id": "538ebca1cc7ef94c",
+    "hash": "538ebca1cc7ef94c86593fa2838a463efd883f05c8a847e43e3eb40412d49c13",
+    "domain": "frontend",
+    "date": "2026-01-16",
+    "published_at": "2026-01-16T21:02:56Z",
+    "category": "xss-dom",
+    "title": "svelte is vulnerable to XSS with textarea bind:value",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-gw32-9rmw-qwww",
+    "tags": [
+      "high",
+      "CWE-79",
+      "svelte"
+    ],
+    "summary": "Summary A server-side rendered ` ` with two-way bound value does not have its value correctly escaped in the rendered HTML. Details In SSR, `<textarea bind:value={...}>` does not have its value escaped when it is rendered into the HTML as `<textarea>... `. PoC Put this in a server-side-rendered Svelte component: Impac…"
+  }
+]

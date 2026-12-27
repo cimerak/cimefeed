@@ -1,0 +1,20 @@
+[
+  {
+    "id": "58d9a16f691eda63",
+    "hash": "58d9a16f691eda6331ae576503077e08953290956d031b6d11cab89b47da2c62",
+    "domain": "frontend",
+    "date": "2026-10-06",
+    "published_at": "2026-10-06T16:09:23Z",
+    "category": "xss-dom",
+    "title": "Payload: Prototype pollution in Payload Import Export plugin",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-qf28-8hc6-vwrp",
+    "tags": [
+      "CVE-2026-105844",
+      "critical",
+      "CWE-1321",
+      "@payloadcms/plugin-import-export"
+    ],
+    "summary": "Impact An unauthenticated user could cause unintended application behavior when the Import Export plugin is enabled, allowing an attacker to submit and execute remote code (RCE). Applications that do not use `@payloadcms/plugin-import-export` are not affected. Patches Users should upgrade Payload packages to `>= 3.88.…"
+  }
+]

@@ -1,0 +1,19 @@
+[
+  {
+    "id": "6dbde995f63eb1f6",
+    "hash": "6dbde995f63eb1f615d2a1d0e578850df32c781d2ff3b4e96031d689377ee579",
+    "domain": "frontend",
+    "date": "2026-09-09",
+    "published_at": "2026-09-09T00:00:00Z",
+    "category": "browser-engine",
+    "title": "CVE-2026-87491: Google Chromium V8 Out of Bounds Write Vulnerability",
+    "source": "CISA KEV",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-87491",
+    "tags": [
+      "actively-exploited",
+      "CVE-2026-87491",
+      "CWE-787"
+    ],
+    "summary": "Google Chromium V8 contains an out of bounds write vulnerability that allows a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. This vulnerability could affect multiple web browsers that utilize Chromium, including, but not limited to, Google Chrome, Microsoft Edge, and Opera."
+  }
+]

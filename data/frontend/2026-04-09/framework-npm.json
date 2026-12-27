@@ -1,0 +1,21 @@
+[
+  {
+    "id": "e7e5d607272c26d8",
+    "hash": "e7e5d607272c26d843c080f3feb1baf805ec22a0590e763e5c7b362fc5401ea7",
+    "domain": "frontend",
+    "date": "2026-04-09",
+    "published_at": "2026-04-09T17:32:19Z",
+    "category": "framework-npm",
+    "title": "Axios has a NO_PROXY Hostname Normalization Bypass that Leads to SSRF",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-3p68-rc4w-qgx5",
+    "tags": [
+      "CVE-2025-62718",
+      "medium",
+      "CWE-441",
+      "CWE-918",
+      "axios"
+    ],
+    "summary": "Axios does not correctly handle hostname normalization when checking `NO_PROXY` rules. Requests to loopback addresses like `localhost.` (with a trailing dot) or `[::1]` (IPv6 literal) skip `NO_PROXY` matching and go through the configured proxy. This goes against what developers expect and lets attackers force request…"
+  }
+]

@@ -1,0 +1,19 @@
+[
+  {
+    "id": "1da78f6c3ebd0816",
+    "hash": "1da78f6c3ebd0816e3d275fdc20716d2c42555b92bf9d13c8cea13d7fbc5292f",
+    "domain": "frontend",
+    "date": "2024-05-20",
+    "published_at": "2024-05-20T00:00:00Z",
+    "category": "browser-engine",
+    "title": "CVE-2024-4947: Google Chromium V8 Type Confusion Vulnerability",
+    "source": "CISA KEV",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-4947",
+    "tags": [
+      "actively-exploited",
+      "CVE-2024-4947",
+      "CWE-843"
+    ],
+    "summary": "Google Chromium V8 contains a type confusion vulnerability that allows a remote attacker to execute code via a crafted HTML page."
+  }
+]

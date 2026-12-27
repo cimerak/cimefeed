@@ -1,0 +1,20 @@
+[
+  {
+    "id": "e314bbac2b41f75a",
+    "hash": "e314bbac2b41f75a9d16ef6854d0bc5f1a4b8aace6b728f2caf5464568aad307",
+    "domain": "frontend",
+    "date": "2026-09-28",
+    "published_at": "2026-09-28T21:24:39Z",
+    "category": "framework-npm",
+    "title": "fast-uri vulnerable to authority injection via an unvalidated port in serialize",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-qw65-cvwx-89v3",
+    "tags": [
+      "CVE-2026-84292",
+      "high",
+      "CWE-116",
+      "fast-uri"
+    ],
+    "summary": "Impact `fast-uri` serializes the `port` component of a URI without validating it. When recomposing the authority, `fast-uri` escapes the userinfo and host components but concatenates the port verbatim, so a `port` value that is not a sequence of digits can inject authority delimiters. For example, serializing a compon…"
+  }
+]

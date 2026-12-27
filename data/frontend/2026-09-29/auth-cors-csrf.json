@@ -1,0 +1,57 @@
+[
+  {
+    "id": "dd7bad4b4507d9c0",
+    "hash": "dd7bad4b4507d9c0eee1dbe2551fe8c5506c40b55773f95b5e40c837ab38db6b",
+    "domain": "frontend",
+    "date": "2026-09-29",
+    "published_at": "2026-09-29T18:15:13Z",
+    "category": "auth-cors-csrf",
+    "title": "undici vulnerable to cross-origin cache poisoning via missing origin isolation in interceptors",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-vp8m-p9jh-q5pm",
+    "tags": [
+      "CVE-2026-85152",
+      "high",
+      "CWE-346",
+      "undici"
+    ],
+    "summary": "Impact When `interceptors.cache()` or `interceptors.deduplicate()` is used with a dispatcher that does not carry a single authoritative origin, or when a request supplies its own `origin`, undici builds the cache and deduplication keys without the actual destination origin. If a cache store or interceptor instance is…"
+  },
+  {
+    "id": "a60004bffcf54a3c",
+    "hash": "a60004bffcf54a3cc201e1eda2148b1df7cd73a44980e634dd2aefdfa71dd2ef",
+    "domain": "frontend",
+    "date": "2026-09-29",
+    "published_at": "2026-09-29T18:05:34Z",
+    "category": "auth-cors-csrf",
+    "title": "Electron drops inherited HTML sandbox restrictions for popups opened through OpenURLFromTab",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-hq2x-r82h-9wj4",
+    "tags": [
+      "CVE-2026-102673",
+      "high",
+      "CWE-346",
+      "CWE-693",
+      "electron"
+    ],
+    "summary": "Impact Popups opened from a sandboxed iframe through a link (for example `target=\"_blank\"` or a middle-click) did not inherit the iframe's HTML `sandbox` restrictions. Content that was meant to run sandboxed could open a popup with the embedding app's full origin, gaining access to that origin's cookies, storage, and…"
+  },
+  {
+    "id": "d2d63db4b64d56a4",
+    "hash": "d2d63db4b64d56a46228bf9ac57c2b75445662b2020c14fa3f53e22348a4550d",
+    "domain": "frontend",
+    "date": "2026-09-29",
+    "published_at": "2026-09-29T18:04:24Z",
+    "category": "auth-cors-csrf",
+    "title": "Electron: File and HTTP protocol handlers allow cross-origin reads without corsEnabled",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-j84w-jfhq-vhvj",
+    "tags": [
+      "CVE-2026-102675",
+      "high",
+      "CWE-346",
+      "electron"
+    ],
+    "summary": "Impact Responses served through `protocol.registerFileProtocol` or `protocol.registerHttpProtocol` for a custom scheme registered with `supportFetchAPI: true` but without `corsEnabled: true` could be read cross-origin by web content. This completes the fix for CVE-2026-70604. Apps are only affected if they register su…"
+  }
+]

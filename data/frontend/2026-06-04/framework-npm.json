@@ -1,0 +1,111 @@
+[
+  {
+    "id": "91f2824b20e79562",
+    "hash": "91f2824b20e795629e2129bc9e5cd7fca5fb9c3a12dc7e60c085b78263f41ccc",
+    "domain": "frontend",
+    "date": "2026-06-04",
+    "published_at": "2026-06-04T19:37:04Z",
+    "category": "framework-npm",
+    "title": "Supply chain compromise via malicious @cap-js/openapi",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-jpvj-wpmj-h7rv",
+    "tags": [
+      "critical",
+      "CWE-506",
+      "@cap-js/openapi"
+    ],
+    "summary": "Impact On May 19, 2026, a compromised version of @cap-js/openapi@1.4.1 was published. The malicious packages harvested credentials and attempted self-propagation. If a compromised version was installed, all credentials accessible on that machine (npm tokens, cloud provider credentials, SSH keys, GitHub PATs) should be…"
+  },
+  {
+    "id": "1a8d3599799e7be6",
+    "hash": "1a8d3599799e7be6fbcb979a164512d6a6c0ffde3cbdf2e7b7f13984299c3956",
+    "domain": "frontend",
+    "date": "2026-06-04",
+    "published_at": "2026-06-04T15:23:51Z",
+    "category": "framework-npm",
+    "title": "React Router vulnerable to Denial of Service via reflected user input in single-fetch",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-rxv8-25v2-qmq8",
+    "tags": [
+      "CVE-2026-34077",
+      "high",
+      "CWE-770",
+      "react-router",
+      "turbo-stream"
+    ],
+    "summary": "A DoS vulnerability exists in the React Router v7 [Framework Mode](https://reactrouter.com/start/modes#framework), as well as Remix v2.9.0+ with [Single Fetch](https://v2.remix.run/docs/guides/single-fetch) enabled. In some scenarios the underlying serialization algorithm can become a bottleneck when encoding specific…"
+  },
+  {
+    "id": "85d8afceb74a0ec6",
+    "hash": "85d8afceb74a0ec6a9eb6b656aca0e393ff42084c2f5b5c78f0e70d0014aad6f",
+    "domain": "frontend",
+    "date": "2026-06-04",
+    "published_at": "2026-06-04T14:24:06Z",
+    "category": "framework-npm",
+    "title": "Axios: Regular Expression Denial of Service (ReDoS) via Cookie Name Injection",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-hfxv-24rg-xrqf",
+    "tags": [
+      "CVE-2026-44496",
+      "high",
+      "CWE-400",
+      "CWE-1333",
+      "axios"
+    ],
+    "summary": "Summary Axios versions before `0.32.0` on the `0.x` line and before `1.16.0` on the `1.x` line build a regular expression from the configured XSRF cookie name without escaping regex metacharacters. In standard browser environments, an attacker who can influence the cookie name passed to axios can cause expensive regex…"
+  },
+  {
+    "id": "ae1d513070d8a306",
+    "hash": "ae1d513070d8a3062c5591f23fe6b27472cea0c5f23dd82e5190b475c640014b",
+    "domain": "frontend",
+    "date": "2026-06-04",
+    "published_at": "2026-06-04T14:21:37Z",
+    "category": "framework-npm",
+    "title": "Allocation of Resources Without Limits or Throttling in Axios",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-777c-7fjr-54vf",
+    "tags": [
+      "CVE-2026-44488",
+      "high",
+      "CWE-770",
+      "axios"
+    ],
+    "summary": "Summary Axios versions `1.7.0` through `1.15.x` did not enforce configured request and response size limits when requests were sent with the `fetch` adapter. Applications that selected `adapter: 'fetch'`, or ran in environments where axios resolved to the fetch adapter, could receive or send bodies larger than `maxCon…"
+  },
+  {
+    "id": "e65149afb66777b0",
+    "hash": "e65149afb66777b0221038a6194dafd5f5bc675dea6defd7d38c08e59acb9694",
+    "domain": "frontend",
+    "date": "2026-06-04",
+    "published_at": "2026-06-04T14:19:53Z",
+    "category": "framework-npm",
+    "title": "Axios: Proxy-Authorization Credential Leak to Origin Server Across HTTP-to-HTTPS Redirect in Axios Node.js HTTP Adapter",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-p92q-9vqr-4j8v",
+    "tags": [
+      "CVE-2026-44487",
+      "high",
+      "CWE-201",
+      "axios"
+    ],
+    "summary": "Summary Axios’s Node.js HTTP adapter may forward a `Proxy-Authorization` header to a redirected origin during specific proxy-to-direct redirect flows. This affects Node.js usage, where an initial HTTP request is sent through an authenticated HTTP proxy, redirects are followed, and the redirected URL is no longer proxi…"
+  },
+  {
+    "id": "dc1fa096dab86c86",
+    "hash": "dc1fa096dab86c86485acd9c57866febdc02c8aea9fb1a4f24b0ba844158a232",
+    "domain": "frontend",
+    "date": "2026-06-04",
+    "published_at": "2026-06-04T14:15:01Z",
+    "category": "framework-npm",
+    "title": "Axios: Proxy-Authorization header leaks to redirect target when proxy is re-evaluated to direct connection",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-j5f8-grm9-p9fc",
+    "tags": [
+      "CVE-2026-44486",
+      "high",
+      "CWE-200",
+      "axios"
+    ],
+    "summary": "Summary Axios’ Node.js HTTP adapter can leak proxy credentials to a redirect target in affected versions. When a request is sent through an authenticated proxy, Axios may add a `Proxy-Authorization` header. If Axios then follows a redirect and the redirected request is no longer sent through that proxy, the stale `Pro…"
+  }
+]

@@ -1,0 +1,20 @@
+[
+  {
+    "id": "27c8d3f9692ffe42",
+    "hash": "27c8d3f9692ffe42e10e36133583b927174ed24e246814f4cd384b553bcc258a",
+    "domain": "frontend",
+    "date": "2025-10-13",
+    "published_at": "2025-10-13T12:31:10Z",
+    "category": "xss-dom",
+    "title": "QGIS QWC2 Cross-Site Scripting vulnerability",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-gxp8-m5rq-3m38",
+    "tags": [
+      "CVE-2025-11183",
+      "medium",
+      "CWE-79",
+      "qwc2"
+    ],
+    "summary": "Cross-Site Scripting vulnerability in attribute table in QGIS QWC2 < 2025.08.14 allows an authorized attacker to plant arbitrary JavaScript code in the page."
+  }
+]

@@ -1,0 +1,20 @@
+[
+  {
+    "id": "dd71eb623c92f01c",
+    "hash": "dd71eb623c92f01ccfbbd773db165314b4c408a06dcb0e06894de9d1e9c8ce9e",
+    "domain": "frontend",
+    "date": "2026-06-08",
+    "published_at": "2026-06-08T12:30:29Z",
+    "category": "auth-cors-csrf",
+    "title": "Cordova Plugin InAppBrowser: iOS: Arbitrary Cordova callback IDs can be dispatched without validation from InAppBrowser WebViews.",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-q42j-x8rq-pjg6",
+    "tags": [
+      "CVE-2026-47430",
+      "critical",
+      "CWE-20",
+      "cordova-plugin-inappbrowser"
+    ],
+    "summary": "Summary The iOS implementation of `cordova-plugin-inappbrowser` passes the `id` field from a `WKScriptMessage` body to `commandDelegate sendPluginResult:callbackId:` with no format validation (`CDVWKInAppBrowser.m:560–574`). Any web content loaded inside the InAppBrowser can fire any pending Cordova callback in the ho…"
+  }
+]

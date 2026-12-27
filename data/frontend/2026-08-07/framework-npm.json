@@ -1,0 +1,40 @@
+[
+  {
+    "id": "510679d1bf8aee9e",
+    "hash": "510679d1bf8aee9e6dc2311ded2611e1142d9dcb6d4f4736d33e1a907e0bc017",
+    "domain": "frontend",
+    "date": "2026-08-07",
+    "published_at": "2026-08-07T18:48:59Z",
+    "category": "framework-npm",
+    "title": "crypto-js: Insufficient Entropy in Cryptographic Secret Generation via Vulnerable CryptoJS Dependency Chain",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-rg76-677x-56q9",
+    "tags": [
+      "CVE-2026-71851",
+      "critical",
+      "CWE-331",
+      "CWE-334",
+      "CWE-338",
+      "crypto-js"
+    ],
+    "summary": "Summary `CryptoJS.lib.WordArray.random()` in affected versions is not a cryptographically secure random number generator. Nominal requests for 128 or 256 bits of entropy produce effective search spaces of approximately 2^39 and 2^47 possibilities — small enough to enumerate on commodity hardware. Coinspect's [Ill Bloo…"
+  },
+  {
+    "id": "ab70b9bf9d5bc451",
+    "hash": "ab70b9bf9d5bc4513353dcfcbff119c6b9506f9ef895466091bce4b35b93df1c",
+    "domain": "frontend",
+    "date": "2026-08-07",
+    "published_at": "2026-08-07T16:50:02Z",
+    "category": "framework-npm",
+    "title": "SvelteKit: ReDoS (O(n^2)) in content negotiation — unauthenticated DoS via the Accept header",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-29g2-3rmr-qm68",
+    "tags": [
+      "CVE-2026-66062",
+      "medium",
+      "CWE-1333",
+      "@sveltejs/kit"
+    ],
+    "summary": "Impact SvelteKit is vulnerable to remote CPU-exhaustion DoS attacks via specifically-crafted `Accept` headers. The impact is mitigated by default header length limits on most platforms, but in the case of raised or absent limits a denial of service is possible. Patches The vulnerability is patched in `@sveltejs/kit` v…"
+  }
+]

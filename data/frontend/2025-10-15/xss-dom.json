@@ -1,0 +1,15 @@
+[
+  {
+    "id": "f3f4bae9720738f2",
+    "hash": "f3f4bae9720738f264ef33a0293fa3287113433bb2611e53c2f0a24c9b9c3bb3",
+    "domain": "frontend",
+    "date": "2025-10-15",
+    "published_at": "2025-10-15T00:00:00Z",
+    "category": "xss-dom",
+    "title": "CRLF Injection Nested Response Splitting CSP Gadget",
+    "source": "CTBB Lab",
+    "url": "https://lab.ctbb.show/research/crlf-injection-nested-response-splitting-csp-gadget",
+    "tags": [],
+    "summary": "If you can do CRLF injection in the response header, most likely you can also inject 2 CRLF (Carriage Return \\r , Line Feed \\n ) characters. If so, it is very likely that you can achieve reflected XSS by injecting HTML code into the response body data. Even if a strict CSP (Content Security Policy) is in place and scr…"
+  }
+]

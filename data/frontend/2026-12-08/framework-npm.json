@@ -1,0 +1,20 @@
+[
+  {
+    "id": "a74ca4556bf14311",
+    "hash": "a74ca4556bf14311f253a443efaac93a38dc223c95ab75d95ac22ef56d939617",
+    "domain": "frontend",
+    "date": "2026-12-08",
+    "published_at": "2026-12-08T23:20:41Z",
+    "category": "framework-npm",
+    "title": "MongoDB Node.js driver SRV validation can redirect database traffic outside the expected domain",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-qmhq-mh7j-xr7c",
+    "tags": [
+      "CVE-2026-126837",
+      "critical",
+      "CWE-180",
+      "mongodb"
+    ],
+    "summary": "Impact Users of `mongodb+srv://` are susceptible to a crafted SRV record (specifically its `target`) that would redirect their traffic through an attacker-controlled host. TLS does not mitigate this: the driver verifies the certificate against the host it was redirected to, which the attacker owns. Applications using…"
+  }
+]

@@ -1,0 +1,40 @@
+[
+  {
+    "id": "6d64fa3da6fa3ec0",
+    "hash": "6d64fa3da6fa3ec06018938880a477ac20f43d2b7cc3ea384ffa08788fba1b75",
+    "domain": "frontend",
+    "date": "2026-07-21",
+    "published_at": "2026-07-21T19:36:12Z",
+    "category": "framework-npm",
+    "title": "@vitest/browser: Browser Mode provider commands bypass the file-access permission gate",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-p63j-vcc4-9vmv",
+    "tags": [
+      "CVE-2026-73653",
+      "critical",
+      "CWE-22",
+      "CWE-552",
+      "CWE-862",
+      "@vitest/browser"
+    ],
+    "summary": "Summary Browser Mode exposes a set of built-in \"commands\" that run on the Node.js side of the test runner and can touch the local filesystem (taking screenshots, managing Playwright traces, uploading files for ` `, comparing screenshots). Several of these commands accept a file path from the browser and act on it with…"
+  },
+  {
+    "id": "7dd3c873fc14e9ec",
+    "hash": "7dd3c873fc14e9ec357bf6b2716b5f582b446ea1dad0b7f7ae8251addd081bd4",
+    "domain": "frontend",
+    "date": "2026-07-21",
+    "published_at": "2026-07-21T19:34:05Z",
+    "category": "framework-npm",
+    "title": "Credential confusion in @sigstore/oci can leak registry credentials to an attacker-controlled registry",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-pf56-329r-95rw",
+    "tags": [
+      "CVE-2026-59891",
+      "critical",
+      "CWE-522",
+      "@sigstore/oci"
+    ],
+    "summary": "Impact This is a credential-exposure / credential-confusion issue. `getRegistryCredentials()` reads credentials from the Docker config file (`~/.docker/config.json`) and selects an entry by checking whether any configured auth key **contains** the target registry string: Object.keys(dockerConfig.auths || {}).find((key…"
+  }
+]

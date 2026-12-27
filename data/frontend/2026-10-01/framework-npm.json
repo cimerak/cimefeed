@@ -1,0 +1,168 @@
+[
+  {
+    "id": "c1dcbaf43249099e",
+    "hash": "c1dcbaf43249099e45765a78c56280160c4c017503c0899e27ad1922c5b5322b",
+    "domain": "frontend",
+    "date": "2026-10-01",
+    "published_at": "2026-10-01T15:41:31Z",
+    "category": "framework-npm",
+    "title": "vm2: NodeVM builtin allowlist bypass via node:test.run() execArgv allows sandbox escape",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-qhwx-74w5-xhxq",
+    "tags": [
+      "CVE-2026-92948",
+      "critical",
+      "CWE-693",
+      "vm2"
+    ],
+    "summary": "Summary On Node.js 24 and newer, `vm2` can expose the host `node:test` module to sandboxed `NodeVM` code when the embedder explicitly allows the `node:test` builtin. Sandbox code can reach that module through `require('node:node:test')` and call `run()` with attacker-controlled `execArgv`. `node:test.run()` starts a s…"
+  },
+  {
+    "id": "716e76e10f637f1a",
+    "hash": "716e76e10f637f1aa9c87fdf0bf695f8de046c16cad3108841be17094874bda2",
+    "domain": "frontend",
+    "date": "2026-10-01",
+    "published_at": "2026-10-01T15:38:26Z",
+    "category": "framework-npm",
+    "title": "vm2 exposes host HTTPS credentials and TLS traffic through globalAgent",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-h85j-hv3c-qfgq",
+    "tags": [
+      "CVE-2026-92940",
+      "critical",
+      "CWE-668",
+      "vm2"
+    ],
+    "summary": "Summary vm2 3.11.6 exposes the host process's real `https.globalAgent` when a `NodeVM` is explicitly allowed to require `https`. The module is wrapped as read-only, but calls to methods on the shared agent still mutate the host object. Sandbox code can register a `free` listener and receive host request options and th…"
+  },
+  {
+    "id": "be9107a6e5462f27",
+    "hash": "be9107a6e5462f272899358574928eb761351350578a5b1d0324ba06bffc1a86",
+    "domain": "frontend",
+    "date": "2026-10-01",
+    "published_at": "2026-10-01T15:37:19Z",
+    "category": "framework-npm",
+    "title": "vm2 Custom Module Resolver Can Bypass the External Package Allowlist by Loading a Colliding Host Package",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-c48m-32m9-vx93",
+    "tags": [
+      "CVE-2026-92951",
+      "critical",
+      "CWE-706",
+      "CWE-829",
+      "CWE-863",
+      "vm2"
+    ],
+    "summary": "Summary vm2 is a sandbox library for isolating and executing untrusted JavaScript code inside a Node.js process. It can restrict access to built-in modules and external packages. When `NodeVM` enables an `external` allowlist together with a custom `resolve` callback, vm2 checks the requested package name with a non-ex…"
+  },
+  {
+    "id": "88ce6291a13bee33",
+    "hash": "88ce6291a13bee33831aa5cc5b78972b61f6c50d34ed9337542de6908843bdef",
+    "domain": "frontend",
+    "date": "2026-10-01",
+    "published_at": "2026-10-01T15:36:01Z",
+    "category": "framework-npm",
+    "title": "vm2: NodeVM node:-prefixed negative builtin deny bypass exposes child_process",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-8686-vhfx-7r3j",
+    "tags": [
+      "CVE-2026-92957",
+      "critical",
+      "CWE-269",
+      "CWE-284",
+      "vm2"
+    ],
+    "summary": "Summary NodeVM normalizes `node:`-prefixed builtin specifiers during `require()` resolution, but it does not normalize user-provided negative builtin entries in wildcard policy. As a result, this configuration: new NodeVM({ require: { builtin: ['*', '-node:child_process'] } }); does not deny the canonical `child_proce…"
+  },
+  {
+    "id": "f9cca108bc62f45d",
+    "hash": "f9cca108bc62f45db4418c740c681fa014b49c7f7122e0b0bea89bff9e045ca0",
+    "domain": "frontend",
+    "date": "2026-10-01",
+    "published_at": "2026-10-01T15:34:58Z",
+    "category": "framework-npm",
+    "title": "vm2: NodeVM nesting guard accepts array-shaped require and permits host RCE",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-8hr7-r645-pc6w",
+    "tags": [
+      "CVE-2026-92935",
+      "critical",
+      "CWE-913",
+      "vm2"
+    ],
+    "summary": "Summary The `NodeVM` constructor computes `hasRealRequireConfig` using `typeof requireOpts === 'object' && requireOpts !== null`, so `require: []` bypasses the guard intended to reject `nesting` without an explicit require configuration. `makeResolverFromLegacyOptions()` then destructures the array to undefined option…"
+  },
+  {
+    "id": "89d32c78fbc32dac",
+    "hash": "89d32c78fbc32dace6d8784734d44fa6bc12789a1dc5a8e960af0b82bb50e2fb",
+    "domain": "frontend",
+    "date": "2026-10-01",
+    "published_at": "2026-10-01T15:32:10Z",
+    "category": "framework-npm",
+    "title": "vm2: GHSA-m283-3h24-438v fix bypass leads to host RCE via call/apply indirection",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-647f-g98j-qq25",
+    "tags": [
+      "CVE-2026-92937",
+      "critical",
+      "CWE-94",
+      "CWE-693",
+      "vm2"
+    ],
+    "summary": "Summary Untrusted JavaScript run by vm2 can escape the sandbox and execute arbitrary commands in the host Node.js process when an embedder-exposed host Promise rejects. This is an incomplete fix for GHSA-m283-3h24-438v: the advisory's capability-bearing rejection rebuild runs only through this direct Promise-handler p…"
+  },
+  {
+    "id": "b5dec281304da07c",
+    "hash": "b5dec281304da07c36bcc8dc3bfb934e59d754ff6177f2719611e505f78b09fd",
+    "domain": "frontend",
+    "date": "2026-10-01",
+    "published_at": "2026-10-01T15:29:04Z",
+    "category": "framework-npm",
+    "title": "vm2 allows a sandboxed plugin to execute native code through `node:sqlite`",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-6w8r-xxw2-g3hx",
+    "tags": [
+      "CVE-2026-92938",
+      "critical",
+      "CWE-693",
+      "vm2"
+    ],
+    "summary": "Summary vm2 3.11.6 exposes Node.js's host `node:sqlite` module to `NodeVM` code when that builtin is allowed explicitly or through `builtin: ['*']`. The module is wrapped as read-only, but callable methods retain host-process authority. A sandboxed plugin can construct an in-memory database with extension loading enab…"
+  },
+  {
+    "id": "9d896aa59eee720a",
+    "hash": "9d896aa59eee720a54d00730a32af09e58e1a056a3c5b340ef00d9352d5521b0",
+    "domain": "frontend",
+    "date": "2026-10-01",
+    "published_at": "2026-10-01T15:28:36Z",
+    "category": "framework-npm",
+    "title": "vm2 crypto builtin loads attacker native code through setEngine",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-46pr-c5wc-xffx",
+    "tags": [
+      "CVE-2026-92939",
+      "critical",
+      "CWE-114",
+      "vm2"
+    ],
+    "summary": "Summary vm2 3.11.6 exposes the host `crypto` module to a `NodeVM` when that single builtin is allowed. The module is presented through a read-only bridge, but its functions still execute with host-process authority. `crypto.setEngine()` accepts a filesystem path and asks OpenSSL to dynamically load the referenced nati…"
+  },
+  {
+    "id": "75bd221a64d1761b",
+    "hash": "75bd221a64d1761bd860ce337835a349cfae4484a775bcdfa4f6b05c03625f47",
+    "domain": "frontend",
+    "date": "2026-10-01",
+    "published_at": "2026-10-01T15:27:28Z",
+    "category": "framework-npm",
+    "title": "vm2 NodeVM can replace the host process TLS trust store",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-98xx-8mx4-x7cm",
+    "tags": [
+      "CVE-2026-92941",
+      "critical",
+      "CWE-732",
+      "vm2"
+    ],
+    "summary": "Summary vm2 3.11.6 exposes the host `tls` module to a `NodeVM` when that builtin is explicitly allowed. Although the module object is wrapped as read-only, its functions still execute against process-wide host state. On Node.js versions that provide `tls.setDefaultCACertificates()`, sandbox code can replace the certif…"
+  }
+]

@@ -1,0 +1,19 @@
+[
+  {
+    "id": "cc24a42d143c667f",
+    "hash": "cc24a42d143c667fdf90c001845f5deffa41f51c0e10293006faf7c31301d0bc",
+    "domain": "frontend",
+    "date": "2026-09-04",
+    "published_at": "2026-09-04T00:00:00Z",
+    "category": "browser-engine",
+    "title": "CVE-2026-85046: Google Chromium V8 Type Confusion Vulnerability",
+    "source": "CISA KEV",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-85046",
+    "tags": [
+      "actively-exploited",
+      "CVE-2026-85046",
+      "CWE-843"
+    ],
+    "summary": "Google Chromium V8 contains a type confusion vulnerability that allows a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. This vulnerability could affect multiple web browsers that utilize Chromium, including, but not limited to, Google Chrome, Microsoft Edge, and Opera."
+  }
+]

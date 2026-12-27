@@ -1,0 +1,91 @@
+[
+  {
+    "id": "9af7af1299e37fe3",
+    "hash": "9af7af1299e37fe39ef7400302ec9862cae2f0b359e7ac197187891ce317887c",
+    "domain": "frontend",
+    "date": "2026-10-06",
+    "published_at": "2026-10-06T18:58:38Z",
+    "category": "framework-npm",
+    "title": "knowns OS Command Injection via Insecure LSP Binary Path Config in .knowns/config.json",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-mc52-mwq4-vfx3",
+    "tags": [
+      "CVE-2026-86540",
+      "high",
+      "CWE-78",
+      "CWE-94",
+      "CWE-427",
+      "CWE-829",
+      "knowns"
+    ],
+    "summary": "Overview A critical **Arbitrary Code Execution (ACE)** vulnerability exists in the Knowns Language Server Protocol (LSP) detection and startup pipeline. The system blindly trusts the `settings.lsp.languages. .binary` field defined in the project-level `.knowns/config.json` file. Because this field is **never validated…"
+  },
+  {
+    "id": "62f8a1aac6cb81da",
+    "hash": "62f8a1aac6cb81da3267efd4acf27283294e63f5dd0893094161e267391ac0ad",
+    "domain": "frontend",
+    "date": "2026-10-06",
+    "published_at": "2026-10-06T17:14:53Z",
+    "category": "framework-npm",
+    "title": "The model isn't cooperating",
+    "source": "PortSwigger Research",
+    "url": "https://portswigger.net/research/the-model-isnt-cooperating",
+    "tags": [],
+    "summary": "Have you ever felt like a model isn't actually trying to do what you asked? Did you just ask it wrong, or is there something else at play here? In this post, I'll briefly explore this phenomenon, the"
+  },
+  {
+    "id": "49ebf667b2a2dcd7",
+    "hash": "49ebf667b2a2dcd7d354a314a7e084ed81344e335d432cc5b567d5ce20abfba4",
+    "domain": "frontend",
+    "date": "2026-10-06",
+    "published_at": "2026-10-06T16:17:23Z",
+    "category": "framework-npm",
+    "title": "Payload: Field access control bypass on auth collections",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-vc4h-q48j-5hcx",
+    "tags": [
+      "CVE-2026-105851",
+      "critical",
+      "CWE-284",
+      "CWE-863",
+      "payload"
+    ],
+    "summary": "Impact Payload's duplicate operation copies field values from the source document even when a field is hidden, or its `access.read` or `access.create` rule would reject the value for that caller. The `disableDuplicate` collection setting, enabled by default on auth collections, did not stop this. Patches Users should…"
+  },
+  {
+    "id": "c141735e35248783",
+    "hash": "c141735e35248783245a3f425d74131479944833b4272ff370ce17237a80e1f9",
+    "domain": "frontend",
+    "date": "2026-10-06",
+    "published_at": "2026-10-06T16:09:17Z",
+    "category": "framework-npm",
+    "title": "Payload: SQL Injection in SQLite and Postgres",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-v49j-62m6-pgrr",
+    "tags": [
+      "CVE-2026-105845",
+      "critical",
+      "CWE-89",
+      "payload"
+    ],
+    "summary": "Impact A user can submit a request that exploits a SQL Injection vulnerability in Payload. You are affected if: - You use an affected Payload version. - Untrusted users can query readable collections using dynamic filters or joins. You are not affected if you use MongoDB (`@payloadcms/mongodb`). Patches Users should u…"
+  },
+  {
+    "id": "e669219081fd2665",
+    "hash": "e669219081fd266534b47537af191b25b4dde6925c30abebecb91d5e323f46a7",
+    "domain": "frontend",
+    "date": "2026-10-06",
+    "published_at": "2026-10-06T13:40:36Z",
+    "category": "framework-npm",
+    "title": "shell-quote: `quote()` command injection via a line terminator in a token after a `{ comment }` token",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-pqg4-j6r4-53mv",
+    "tags": [
+      "CVE-2026-102422",
+      "critical",
+      "CWE-78",
+      "shell-quote"
+    ],
+    "summary": "Impact `quote()` emits a `{ comment }` token as `#` followed by its text, which comments out the rest of the shell line, including the opening quote of any later string token. A line terminator in that later string ends the comment, and the rest of the string is parsed as shell input: quote(['echo', 'ok', { comment: '…"
+  }
+]

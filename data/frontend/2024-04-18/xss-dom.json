@@ -1,0 +1,20 @@
+[
+  {
+    "id": "ea74cb0106220b3a",
+    "hash": "ea74cb0106220b3a41879aa2f5a2cf471b650eb41559017beb44aedbcd450fe1",
+    "domain": "frontend",
+    "date": "2024-04-18",
+    "published_at": "2024-04-18T15:30:49Z",
+    "category": "xss-dom",
+    "title": "@andrei-tatar/nora-firebase-common Prototype Pollution vulnerability",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-jjff-q3q4-5hh8",
+    "tags": [
+      "CVE-2024-30564",
+      "critical",
+      "CWE-1321",
+      "@andrei-tatar/nora-firebase-common"
+    ],
+    "summary": "An issue inandrei-tatar nora-firebase-common between v.1.0.41 and v.1.12.2 allows a remote attacker to execute arbitrary code via a crafted script to the updateState parameter of the updateStateInternal method."
+  }
+]

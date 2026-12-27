@@ -1,0 +1,21 @@
+[
+  {
+    "id": "102a72c68faea4ec",
+    "hash": "102a72c68faea4ecc52143478e26f9bc7e1c5ebe9ef6bcd02d246bd135b55034",
+    "domain": "frontend",
+    "date": "2026-06-22",
+    "published_at": "2026-06-22T23:33:35Z",
+    "category": "framework-npm",
+    "title": "Budibase has arbitrary file read by workspace-builder via PWA-zip symlink upload",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-w7mq-r738-x278",
+    "tags": [
+      "CVE-2026-54352",
+      "critical",
+      "CWE-22",
+      "CWE-59",
+      "@budibase/server"
+    ],
+    "summary": "Summary `POST /api/pwa/process-zip` at `packages/server/src/api/routes/static.ts:24` accepts a builder-uploaded `.zip`, extracts it with `extract-zip@2.0.1` into a temp directory, then for each entry listed in `icons.json` validates the icon path, opens it, and streams the bytes into MinIO. The resulting object is ser…"
+  }
+]

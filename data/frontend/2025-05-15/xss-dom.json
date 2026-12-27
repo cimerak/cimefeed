@@ -1,0 +1,20 @@
+[
+  {
+    "id": "7043a76168d91d47",
+    "hash": "7043a76168d91d477de406e896fa4ba240ee5d293595399aeeabdab2e4290457",
+    "domain": "frontend",
+    "date": "2025-05-15",
+    "published_at": "2025-05-15T18:31:47Z",
+    "category": "xss-dom",
+    "title": "Bootstrap Vulnerable to Cross-Site Scripting in its Popover and Tooltip Components",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-q58r-hwc8-rm9j",
+    "tags": [
+      "CVE-2025-1647",
+      "medium",
+      "CWE-79",
+      "bootstrap"
+    ],
+    "summary": "Improper Neutralization of Input During Web Page Generation (XSS or 'Cross-site Scripting') vulnerability in Bootstrap allows Cross-Site Scripting (XSS). This issue affects Bootstrap version 3.4.1. At time of publication, there is no publicly available patched version."
+  }
+]

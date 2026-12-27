@@ -1,0 +1,19 @@
+[
+  {
+    "id": "c56af878762e7a44",
+    "hash": "c56af878762e7a44d9d56532c2994e4bb73d7f3bf1db7ead2e5e263dcc4c170c",
+    "domain": "frontend",
+    "date": "2024-10-11",
+    "published_at": "2024-10-11T12:14:24Z",
+    "category": "browser-engine",
+    "title": "Behind the Scenes: Fixing an In-the-Wild Firefox Exploit",
+    "source": "Mozilla Security",
+    "url": "https://blog.mozilla.org/security/2024/10/11/behind-the-scenes-fixing-an-in-the-wild-firefox-exploit/",
+    "tags": [
+      "Firefox",
+      "Security",
+      "Security Updates"
+    ],
+    "summary": "At Mozilla, browser security is a critical mission, and part of that mission involves responding swiftly to new threats. Tuesday, around 8 AM Eastern time, we received a heads-up from the Anti-Virus company ESET, who alerted us to a Firefox exploit that had been spotted in the wild. We want to give a huge thank you to…"
+  }
+]

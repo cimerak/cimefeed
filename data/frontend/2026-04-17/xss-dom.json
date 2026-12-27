@@ -1,0 +1,15 @@
+[
+  {
+    "id": "8216384603d5d0ab",
+    "hash": "8216384603d5d0ab4d2cb120b6849584e187b467b62cf2a6b50d2480c15e9d84",
+    "domain": "frontend",
+    "date": "2026-04-17",
+    "published_at": "2026-04-17T19:15:05Z",
+    "category": "xss-dom",
+    "title": "Multiple XSS Vulnerabilities in Mailcow",
+    "source": "Jorian Woltjer",
+    "url": "https://www.aikido.dev/blog/xss-vulnerabilities-in-mailcow",
+    "tags": [],
+    "summary": "A critical unauthenticated XSS, and another interesting Self-XSS escalation involving a Login CSRF with a leftover tab"
+  }
+]

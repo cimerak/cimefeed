@@ -1,0 +1,21 @@
+[
+  {
+    "id": "9d7a4009bf9f0f7a",
+    "hash": "9d7a4009bf9f0f7ac80e31893b1e3bc6a428e1509c24a4897aed63061a7dbc16",
+    "domain": "frontend",
+    "date": "2026-06-23",
+    "published_at": "2026-06-23T06:30:41Z",
+    "category": "framework-npm",
+    "title": "expr-eval vulnerable to Code Execution",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-q9v2-7m5w-4693",
+    "tags": [
+      "CVE-2026-12866",
+      "critical",
+      "CWE-94",
+      "expr-eval",
+      "org.webjars.npm:expr-eval"
+    ],
+    "summary": "All versions of the package expr-eval are vulnerable to Code Execution via the toJSFunction() API. An attacker can execute arbitrary JavaScript by supplying crafted expressions that are compiled into native code using new Function(). Because user-controlled expressions are transformed directly into executable JavaScri…"
+  }
+]

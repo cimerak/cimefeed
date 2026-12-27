@@ -1,0 +1,59 @@
+[
+  {
+    "id": "46b899fd55ff2779",
+    "hash": "46b899fd55ff2779c8ef138b36fc011736af5ffe8f207dc35fd94f303c57517c",
+    "domain": "frontend",
+    "date": "2026-06-05",
+    "published_at": "2026-06-05T16:30:59Z",
+    "category": "framework-npm",
+    "title": "Authenticated Remote Code Execution via loadReader functionName code injection in DbGate",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-wm5r-5qp3-5vxf",
+    "tags": [
+      "CVE-2026-47670",
+      "critical",
+      "CWE-77",
+      "CWE-78",
+      "dbgate-api"
+    ],
+    "summary": "Summary DbGate is vulnerable to authenticated Remote Code Execution (RCE). Any user with valid DbGate credentials can execute arbitrary OS commands as root by exploiting an unsanitized `functionName` parameter in the `/runners/load-reader` endpoint. The `require = null` mitigation is trivially bypassed via dynamic `im…"
+  },
+  {
+    "id": "4eb6898b8bf1e385",
+    "hash": "4eb6898b8bf1e3853fb246bd415b38ad3bc409a02e331aed3cb324777b4f1021",
+    "domain": "frontend",
+    "date": "2026-06-05",
+    "published_at": "2026-06-05T16:26:01Z",
+    "category": "framework-npm",
+    "title": "DbGate: Zip Slip in archive/unzip allows arbitrary file write leading to RCE",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-h535-j5hr-mv56",
+    "tags": [
+      "CVE-2026-47669",
+      "critical",
+      "CWE-22",
+      "dbgate"
+    ],
+    "summary": "The `unzipDirectory()` function in `packages/api/src/shell/unzipDirectory.js` (line 27) does not validate that extracted file paths stay within the output directory. A malicious ZIP with `../` entries writes files anywhere on the filesystem. In the default Docker deployment, DbGate runs as root and the `none` auth pro…"
+  },
+  {
+    "id": "9f68886551606836",
+    "hash": "9f688865516068366a68dc9b8b89118b87b446fa2de2c4903c1c81d2fcf7b218",
+    "domain": "frontend",
+    "date": "2026-06-05",
+    "published_at": "2026-06-05T16:25:23Z",
+    "category": "framework-npm",
+    "title": "DbGate: Unauthenticated Remote Code Execution via JSON Script Runner",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-8v3q-9vmx-36vc",
+    "tags": [
+      "CVE-2026-47668",
+      "critical",
+      "CWE-20",
+      "CWE-94",
+      "CWE-1188",
+      "dbgate-serve"
+    ],
+    "summary": "Summary DbGate's JSON script runner (`POST /runners/start`) allows remote code execution via code injection in the `functionName` parameter of JSON script `assign` commands. The `functionName` value is interpolated directly into dynamically generated JavaScript source code via string concatenation. The generated code…"
+  }
+]

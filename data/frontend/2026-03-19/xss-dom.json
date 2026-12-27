@@ -1,0 +1,21 @@
+[
+  {
+    "id": "eab8e9d20ac1a8b1",
+    "hash": "eab8e9d20ac1a8b130136815970481be2e91f18d308a516afca024d282b15692",
+    "domain": "frontend",
+    "date": "2026-03-19",
+    "published_at": "2026-03-19T17:43:54Z",
+    "category": "xss-dom",
+    "title": "Prototype Pollution via parse() in NodeJS flatted",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-rf6f-7fwh-wjgh",
+    "tags": [
+      "CVE-2026-33228",
+      "high",
+      "CWE-915",
+      "CWE-1321",
+      "flatted"
+    ],
+    "summary": "--- **Summary** The parse() function in flatted can use attacker-controlled string values from the parsed JSON as direct array index keys, without validating that they are numeric. Since the internal input buffer is a JavaScript Array, accessing it with the key \"\\_\\_proto\\_\\_\" returns Array.prototype via the inherited…"
+  }
+]

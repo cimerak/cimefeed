@@ -1,0 +1,38 @@
+[
+  {
+    "id": "720b916eb85523be",
+    "hash": "720b916eb85523bec6d05a1e2e8e22f717675e57c5e9745ac2d56bc42c4157db",
+    "domain": "frontend",
+    "date": "2026-06-01",
+    "published_at": "2026-06-01T14:12:18Z",
+    "category": "xss-dom",
+    "title": "Vitest browser mode serves unsanitized otelCarrier query parameter as inline script",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-2h32-95rg-cppp",
+    "tags": [
+      "CVE-2026-47428",
+      "critical",
+      "CWE-79",
+      "@vitest/browser"
+    ],
+    "summary": "Summary Vitest browser mode served `/__vitest_test__/` with the `otelCarrier` query parameter inserted directly into an inline module script. Because this value was treated as JavaScript source rather than data, an attacker could craft a browser-runner URL that executes arbitrary JavaScript in the Vitest server origin…"
+  },
+  {
+    "id": "63b0b8af3b4aab7a",
+    "hash": "63b0b8af3b4aab7a0a995460b80730e8c270acb6efb26f9ceba8f504e1fee7ac",
+    "domain": "frontend",
+    "date": "2026-06-01",
+    "published_at": "2026-06-01T14:07:29Z",
+    "category": "xss-dom",
+    "title": "DOMPurify XSS via selectedcontent re-clone",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-87xg-pxx2-7hvx",
+    "tags": [
+      "CVE-2026-47423",
+      "high",
+      "CWE-79",
+      "dompurify"
+    ],
+    "summary": "Summary DOMPurify 3.4.4 allows `selectedcontent` by default, allowing a chain in which browsers \"re-clone\" an XSS payload after sanitization, effectively bypassing DOMPurify. Details The chain is as follows: 1. The browser parses the input and creates a ` ` clone from the selected ` ` 2. DOMPurify walks and sanitizes…"
+  }
+]

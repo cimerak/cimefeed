@@ -1,0 +1,38 @@
+[
+  {
+    "id": "6f8cc923dc66e416",
+    "hash": "6f8cc923dc66e4164216c0a91599471afe9d61c2168a73945480d42bfac5a966",
+    "domain": "frontend",
+    "date": "2026-09-15",
+    "published_at": "2026-09-15T20:57:28Z",
+    "category": "framework-npm",
+    "title": "@zereight/mcp-gitlab Vulnerable to Server-Side Request Forgery",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-2h44-8472-frjj",
+    "tags": [
+      "CVE-2026-61559",
+      "critical",
+      "CWE-918",
+      "@zereight/mcp-gitlab"
+    ],
+    "summary": "Server-Side Request Forgery via X-GitLab-API-URL Header Allows Credential Theft Affected - **Repository:** `zereight/gitlab-mcp` - **Affected versions:** All versions through commit `74a8c83` - **Patched versions:** None at time of report Severity High. CVSS v3.1 8.5 (`AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:N`) Description…"
+  },
+  {
+    "id": "ca16f0f66446571b",
+    "hash": "ca16f0f66446571b4449c5fe959c2c9de8f7abb7868d917dcc25c6094a75756a",
+    "domain": "frontend",
+    "date": "2026-09-15",
+    "published_at": "2026-09-15T20:54:55Z",
+    "category": "framework-npm",
+    "title": "@zereight/mcp-gitlab: DNS rebinding reaches local Streamable HTTP MCP transport",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-vmp7-252j-cwp7",
+    "tags": [
+      "CVE-2026-61568",
+      "critical",
+      "CWE-350",
+      "@zereight/mcp-gitlab"
+    ],
+    "summary": "`@zereight/mcp-gitlab` exposes its Streamable HTTP MCP endpoint without an effective Host or Origin allowlist. A malicious web page can use DNS rebinding to route browser requests to a victim's local MCP listener while preserving an attacker-controlled `Host` and `Origin`. The server accepts those headers and reaches…"
+  }
+]

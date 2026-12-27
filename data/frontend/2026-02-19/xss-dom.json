@@ -1,0 +1,56 @@
+[
+  {
+    "id": "791a4d9c97e50151",
+    "hash": "791a4d9c97e501514893ef61cc5b03dfcaf3e2c31f6c8dcf8cfe8c717cc17bdb",
+    "domain": "frontend",
+    "date": "2026-02-19",
+    "published_at": "2026-02-19T15:18:42Z",
+    "category": "xss-dom",
+    "title": "Svelte SSR does not validate dynamic element tag names in `<svelte:element>`",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-m56q-vw4c-c2cp",
+    "tags": [
+      "CVE-2026-27122",
+      "medium",
+      "CWE-79",
+      "svelte"
+    ],
+    "summary": "When using ` ` in server-side rendering, the provided tag name is not validated or sanitized before being emitted into the HTML output. If the tag string contains unexpected characters, it can result in HTML injection in the SSR output. Client-side rendering is not affected."
+  },
+  {
+    "id": "a197ea9dcf46a900",
+    "hash": "a197ea9dcf46a9001881d0b3d408420814a2b5bfbc33c5b2a851c610103689d2",
+    "domain": "frontend",
+    "date": "2026-02-19",
+    "published_at": "2026-02-19T15:18:33Z",
+    "category": "xss-dom",
+    "title": "Svelte affected by cross-site scripting via spread attributes in Svelte SSR",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-f7gr-6p89-r883",
+    "tags": [
+      "CVE-2026-27121",
+      "medium",
+      "CWE-79",
+      "svelte"
+    ],
+    "summary": "Versions of svelte prior to 5.51.5 are vulnerable to cross-site scripting (XSS) during server-side rendering. When using spread syntax to render attributes from untrusted data, event handler properties are included in the rendered HTML output. If an application spreads user-controlled or external data as element attri…"
+  },
+  {
+    "id": "b2ccaa6d94c4d2a1",
+    "hash": "b2ccaa6d94c4d2a1022731f4407d83676d9ae8d0bd08ed401a964b9b8fe02f4b",
+    "domain": "frontend",
+    "date": "2026-02-19",
+    "published_at": "2026-02-19T15:18:19Z",
+    "category": "xss-dom",
+    "title": "Svelte affected by XSS in SSR `<option>` element",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-h7h7-mm68-gmrc",
+    "tags": [
+      "CVE-2026-27119",
+      "medium",
+      "CWE-79",
+      "svelte"
+    ],
+    "summary": "In certain circumstances, the server-side rendering output of an ` ` element does not properly escape its content, potentially allowing HTML injection in the SSR output. Client-side rendering is not affected."
+  }
+]

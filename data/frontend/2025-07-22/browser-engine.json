@@ -1,0 +1,19 @@
+[
+  {
+    "id": "43672ac8ed1ca998",
+    "hash": "43672ac8ed1ca998b295f9229f8425ff185b1a063774905683e72b3b8fe9a0ce",
+    "domain": "frontend",
+    "date": "2025-07-22",
+    "published_at": "2025-07-22T00:00:00Z",
+    "category": "browser-engine",
+    "title": "CVE-2025-6558: Google Chromium ANGLE and GPU Improper Input Validation Vulnerability",
+    "source": "CISA KEV",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-6558",
+    "tags": [
+      "actively-exploited",
+      "CVE-2025-6558",
+      "CWE-20"
+    ],
+    "summary": "Google Chromium contains an improper input validation vulnerability in ANGLE and GPU. This vulnerability could allow a remote attacker to potentially perform a sandbox escape via a crafted HTML page. This vulnerability could affect multiple web browsers that utilize Chromium, including, but not limited to, Google Chro…"
+  }
+]

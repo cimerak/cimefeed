@@ -1,0 +1,15 @@
+[
+  {
+    "id": "910644f89b069982",
+    "hash": "910644f89b0699824a5731609d096b05c869231f34df602109d3963b1eb1e240",
+    "domain": "frontend",
+    "date": "2026-05-28",
+    "published_at": "2026-05-28T07:07:24Z",
+    "category": "xss-dom",
+    "title": "Finding XSS on Shazzer (literally)",
+    "source": "Jorian Woltjer",
+    "url": "https://jorianwoltjer.com/blog/p/stories/finding-xss-on-shazzer",
+    "tags": [],
+    "summary": "If you already follow the client-side world closely, there's a good chance you've heard of Shazzer , a tool by security researcher Gareth Heyes . It's a great resource for finding browser quirks that aid in vulnerabilities like Cross-Site Scripting (XSS), among others. But what if I told you that I didn't find XSS usi…"
+  }
+]

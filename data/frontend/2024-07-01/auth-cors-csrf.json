@@ -1,0 +1,15 @@
+[
+  {
+    "id": "c2586a4045f662d8",
+    "hash": "c2586a4045f662d87dab3f4daff98b5c156d3d2a89b3e5c61aa01c4251e4e0da",
+    "domain": "frontend",
+    "date": "2024-07-01",
+    "published_at": "2024-07-01T22:00:00Z",
+    "category": "auth-cors-csrf",
+    "title": "Exploiting Client-Side Path Traversal to Perform Cross-Site Request Forgery - Introducing CSPT2CSRF",
+    "source": "Doyensec",
+    "url": "https://blog.doyensec.com/2024/07/02/cspt2csrf.html",
+    "tags": [],
+    "summary": "To provide users with a safer browsing experience, the IETF proposal named “Incrementally Better Cookies” set in motion a few important changes to address Cross-Site Request Forgery (CSRF) and other client-side issues. Soon after, Chrome and other major browsers implemented the recommended changes and introduced the S…"
+  }
+]

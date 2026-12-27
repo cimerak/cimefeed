@@ -1,0 +1,38 @@
+[
+  {
+    "id": "1230f4ffbfa05980",
+    "hash": "1230f4ffbfa05980138c4a3bb1ffb603ff842bd214a930b7e682c12fc9a3f9fa",
+    "domain": "frontend",
+    "date": "2026-06-03",
+    "published_at": "2026-06-03T20:33:32Z",
+    "category": "xss-dom",
+    "title": "React Router vulnerable to XSS in unstable RSC redirect handling via javascript: redirect targets",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-8646-j5j9-6r62",
+    "tags": [
+      "CVE-2026-33245",
+      "high",
+      "CWE-79",
+      "react-router"
+    ],
+    "summary": "When using React Router v7's unstable RSC APIs, there exists a potential client-side XSS issue in the RSC redirect handling if redirects are coming from untrusted sources > [!NOTE] > This only impacts your application if you are using the unstable RSC APIs in React Router."
+  },
+  {
+    "id": "4c669d8efe2c2254",
+    "hash": "4c669d8efe2c2254ff34004b9a5d455d9587d39207c6040b0b1e6dfaa27f0511",
+    "domain": "frontend",
+    "date": "2026-06-03",
+    "published_at": "2026-06-03T20:33:01Z",
+    "category": "xss-dom",
+    "title": "React Router has stored XSS via unescaped Location header in prerendered redirect HTML",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-f22v-gfqf-p8f3",
+    "tags": [
+      "CVE-2026-33244",
+      "medium",
+      "CWE-79",
+      "react-router"
+    ],
+    "summary": "When using React Router v7 [Framework Mode](https://reactrouter.com/start/modes#framework) with [Pre-rendering](https://reactrouter.com/how-to/pre-rendering) enabled, an improper neutralization of the HTTP `Location` header value can permit Cross-Site Scripting (XSS) in statically generated HTML files if the redirect…"
+  }
+]

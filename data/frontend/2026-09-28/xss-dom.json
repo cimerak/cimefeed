@@ -1,0 +1,40 @@
+[
+  {
+    "id": "b7d945b6dbda57a8",
+    "hash": "b7d945b6dbda57a8378a4d6c8879ad7024c4c627507202336246656383747725",
+    "domain": "frontend",
+    "date": "2026-09-28",
+    "published_at": "2026-09-28T20:39:26Z",
+    "category": "xss-dom",
+    "title": "Angular SSR: XSS via Unescaped Processing Instruction (<?...?>) Nodes in Fallback Raw-Content Elements",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-j3r3-mxqp-r2p4",
+    "tags": [
+      "CVE-2026-88058",
+      "high",
+      "CWE-79",
+      "CWE-116",
+      "@angular/platform-server"
+    ],
+    "summary": "Summary An XSS vulnerability exists in `@angular/platform-server` during server-side rendering (SSR) HTML serialization of `ProcessingInstruction` DOM nodes (``, `nodeType === 7`) when nested inside fallback raw-content elements (` `, ` `, `<noembed>`, `<noframes>`). While processing instruction data escaped `>` to `&…"
+  },
+  {
+    "id": "1f3c297f91178191",
+    "hash": "1f3c297f9117819102c9eb3ac74432803e691aa026318122034d1fc5230823b9",
+    "domain": "frontend",
+    "date": "2026-09-28",
+    "published_at": "2026-09-28T14:01:15Z",
+    "category": "xss-dom",
+    "title": "scim-patch: Mutation of Inherited Built-in Method Objects",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-2mhw-wcx5-v3xj",
+    "tags": [
+      "CVE-2026-61834",
+      "medium",
+      "CWE-915",
+      "CWE-1321",
+      "scim-patch"
+    ],
+    "summary": "Summary Incomplete Prototype Pollution Fix Allows Mutation of Inherited Built-in Method Objects `scim-patch` blocks direct dangerous path segments such as `__proto__`, `constructor`, and `prototype`, but still traverses inherited properties when applying SCIM patch paths. An attacker who controls a SCIM PATCH operatio…"
+  }
+]

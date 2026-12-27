@@ -1,0 +1,15 @@
+[
+  {
+    "id": "3b30f3ff6b70641a",
+    "hash": "3b30f3ff6b70641a105e652385d2a6f65fb5d93647468c040909e513adedb0a6",
+    "domain": "frontend",
+    "date": "2025-09-03",
+    "published_at": "2025-09-03T14:46:23Z",
+    "category": "framework-npm",
+    "title": "Cookie Chaos: How to bypass __Host and __Secure cookie prefixes",
+    "source": "PortSwigger Research",
+    "url": "https://portswigger.net/research/cookie-chaos-how-to-bypass-host-and-secure-cookie-prefixes",
+    "tags": [],
+    "summary": "Browsers added cookie prefixes to protect your sessions and stop attackers from setting harmful cookies. In this post, you’ll see how to bypass cookie defenses using discrepancies in browser and serve"
+  }
+]

@@ -1,0 +1,52 @@
+[
+  {
+    "id": "75a6fa3b1eec5660",
+    "hash": "75a6fa3b1eec566067f5fd6222fd39cbe80d998b5b45783a107f9a9413be77f7",
+    "domain": "frontend",
+    "date": "2026-07-06",
+    "published_at": "2026-07-06T21:37:49Z",
+    "category": "auth-cors-csrf",
+    "title": "9routers has Exposure of Sensitive Information and Unprotected Database Import/Export, Allowing Complete Credential Theft and Database Takeover",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-qvfm-67h2-2qfx",
+    "tags": [
+      "CVE-2026-55500",
+      "critical",
+      "CWE-200",
+      "9router"
+    ],
+    "summary": "Summary The `/api/settings/database` endpoint allows full database export (containing all credentials, API keys, OAuth tokens, and settings) and full database import (complete overwrite) without any authentication requirement beyond the `ALWAYS_PROTECTED` middleware check, which only validates JWT or CLI token. Combin…"
+  },
+  {
+    "id": "9d9560ee8dfe7c25",
+    "hash": "9d9560ee8dfe7c25cecefb56182bde28135d9bd48df68120437c80498b961d39",
+    "domain": "frontend",
+    "date": "2026-07-06",
+    "published_at": "2026-07-06T21:22:10Z",
+    "category": "auth-cors-csrf",
+    "title": "9router has unauthenticated CRUD on /api/providers and Full API Key Leak via /api/usage/stats",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-vjc7-jrh9-9j86",
+    "tags": [
+      "critical",
+      "CWE-200",
+      "CWE-306",
+      "CWE-862",
+      "9router"
+    ],
+    "summary": "--- title: Unauthenticated CRUD on /api/providers and Full API Key Leak via /api/usage/stats product: 9Router version: <= 0.4.41 severity: critical cve_request: true --- Summary Multiple critical API security vulnerabilities were discovered in 9Router's Next.js dashboard. The `/api/providers` endpoints lack authentica…"
+  },
+  {
+    "id": "4fddcd84daff969e",
+    "hash": "4fddcd84daff969e6d131f7f2b9b586f5fab156b7e0069779fdcc24adde082b8",
+    "domain": "frontend",
+    "date": "2026-07-06",
+    "published_at": "2026-07-06T00:00:00Z",
+    "category": "auth-cors-csrf",
+    "title": "postMessage targetOrigin bypass via IP normalization",
+    "source": "CTBB Lab",
+    "url": "https://lab.ctbb.show/research/postmessage-targetorigin-bypass-via-ip-normalization",
+    "tags": [],
+    "summary": "The second argument to postMessage controls which origin is allowed to receive the data, the browser runs that value through its URL parser before comparing anything and the parser rewrites some hosts. A host that’s a plain number gets read as an IPv4 address and written back in dotted form, so 2130706433 becomes 127.…"
+  }
+]

@@ -1,0 +1,227 @@
+[
+  {
+    "id": "91c8a67886995b1c",
+    "hash": "91c8a67886995b1c6d152c5834a374de5ce31e8aeb7b1060bbfd481487d944a1",
+    "domain": "frontend",
+    "date": "2026-10-07",
+    "published_at": "2026-10-07T20:43:08Z",
+    "category": "framework-npm",
+    "title": "Ghost: Remote Code Execution via Bookmark Card Images",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-788w-68h3-cvxp",
+    "tags": [
+      "CVE-2026-105642",
+      "high",
+      "CWE-94",
+      "CWE-1395",
+      "ghost"
+    ],
+    "summary": "Impact An image processing library bundled with Ghost contained a vulnerability in its SVG handling. Any staff user, including Contributors, could create a bookmark card for an attacker-controlled website, resulting in arbitrary commands being run on the Ghost server. Vulnerable versions This vulnerability is present…"
+  },
+  {
+    "id": "1f412d0513f855e7",
+    "hash": "1f412d0513f855e71781d46c87ce10c96492d2dab4cfd71425cc5db322d3fa0e",
+    "domain": "frontend",
+    "date": "2026-10-07",
+    "published_at": "2026-10-07T20:32:13Z",
+    "category": "framework-npm",
+    "title": "Next.js: Pending `use cache` fill can leak Draft Mode content into regular responses and persisted pages",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-3w37-wq28-93x7",
+    "tags": [
+      "CVE-2026-94544",
+      "medium",
+      "CWE-524",
+      "next"
+    ],
+    "summary": "Pending `use cache` fills are shared across requests for the same key without distinguishing Draft Mode requests from regular requests. When two such requests overlap, the second request receives the first request's fill: - A regular request that overlaps an editor's Draft Mode request receives unpublished content, wi…"
+  },
+  {
+    "id": "b3273821723c5cf1",
+    "hash": "b3273821723c5cf1ccaa9a8264967d35fcfa5de1ef16b9ab777fec86c11a1021",
+    "domain": "frontend",
+    "date": "2026-10-07",
+    "published_at": "2026-10-07T20:32:06Z",
+    "category": "framework-npm",
+    "title": "Next.js has cache poisoning of SSG and ISR pages in self-hosted applications",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-4jqv-mc3x-m676",
+    "tags": [
+      "CVE-2026-94543",
+      "medium",
+      "CWE-524",
+      "next"
+    ],
+    "summary": "Self-hosted Next.js applications that use the Pages Router with statically generated (SSG) or incrementally regenerated (ISR) pages can have a page's cache entry replaced with content from a different route, causing the affected page to serve wrong content to every visitor until the entry is revalidated. Applications…"
+  },
+  {
+    "id": "a188a666459b0ac8",
+    "hash": "a188a666459b0ac835c47c0922693107beaec8b98314a5f4007a55905148093e",
+    "domain": "frontend",
+    "date": "2026-10-07",
+    "published_at": "2026-10-07T20:31:13Z",
+    "category": "framework-npm",
+    "title": "Next.js has cache poisoning in SSG/ISR rendering that leads to cross-user content substitution and persistent denial of service",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-mcj8-r9mp-w47p",
+    "tags": [
+      "CVE-2026-94484",
+      "medium",
+      "CWE-524",
+      "next"
+    ],
+    "summary": "Next.js applications that use a root-level catch-all page together with statically generated or Incremental Static Regeneration routes can have their shared response cache poisoned by a single unauthenticated crafted request."
+  },
+  {
+    "id": "997846b89c0cd160",
+    "hash": "997846b89c0cd160d09e2ee02e3fd240ada62e7103937dfeaab7933d260cdc18",
+    "domain": "frontend",
+    "date": "2026-10-07",
+    "published_at": "2026-10-07T20:30:55Z",
+    "category": "framework-npm",
+    "title": "Next.js has Server-Side Request Forgery in Image Optimization",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-cjq9-62q9-8jv4",
+    "tags": [
+      "CVE-2026-94483",
+      "high",
+      "CWE-918",
+      "next"
+    ],
+    "summary": "Impact An attacker-controlled, allow-listed remote URL can lead to server-side request forgery (e.g. to private IPs) during Image Optimization. Workaround Audit allow-listed remote URLs in `images.remotePatterns` (see https://nextjs.org/docs/app/getting-started/images#remote-images) for hosts that may not be trusted w…"
+  },
+  {
+    "id": "19c054a22b8b18bb",
+    "hash": "19c054a22b8b18bbf5a847300b6f801b0d3f8ff827de6a8ea2c103c58b0d9f8c",
+    "domain": "frontend",
+    "date": "2026-10-07",
+    "published_at": "2026-10-07T20:28:27Z",
+    "category": "framework-npm",
+    "title": "Payload: Unauthorized update to collection documents",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-f7hx-52q9-hcrf",
+    "tags": [
+      "CVE-2026-105859",
+      "critical",
+      "CWE-639",
+      "CWE-862",
+      "payload"
+    ],
+    "summary": "Impact An attacker can submit a request to a specific endpoint that permits collection documents to be updated regardless of access control and field level access control. **You are affected if:** - You are configuring `orderable: true` with any collection or join field. Patches In the patched version access control i…"
+  },
+  {
+    "id": "f9a103868615a722",
+    "hash": "f9a103868615a7228a44afd55d37d32ca46c037ca131b14ad9da8c84337414c1",
+    "domain": "frontend",
+    "date": "2026-10-07",
+    "published_at": "2026-10-07T20:28:18Z",
+    "category": "framework-npm",
+    "title": "Payload authentication token field handling issue",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-66wr-7vmr-p5jq",
+    "tags": [
+      "CVE-2026-105863",
+      "critical",
+      "CWE-290",
+      "CWE-915",
+      "payload"
+    ],
+    "summary": "Impact Under certain field configurations, Payload could include unintended values in the authentication token issued at login. You are affected if: - You use an affected Payload version and have configured a custom field option that maps a field to a reserved authentication claim name. Patches Payload now restricts w…"
+  },
+  {
+    "id": "7ad14c3a47466d5e",
+    "hash": "7ad14c3a47466d5e9792d09068017dff93656140ffd59114c0d24f52f2a9be15",
+    "domain": "frontend",
+    "date": "2026-10-07",
+    "published_at": "2026-10-07T20:26:08Z",
+    "category": "framework-npm",
+    "title": "Ghost: Remote Code Execution via Theme Translation Files",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-jj74-hc2q-xrvm",
+    "tags": [
+      "CVE-2026-105677",
+      "high",
+      "CWE-22",
+      "CWE-94",
+      "CWE-829",
+      "ghost"
+    ],
+    "summary": "Impact A vulnerability in how Ghost loads theme translation files allowed an authenticated Administrator to execute arbitrary code on the server via a crafted theme. Vulnerable versions This vulnerability is present in Ghost from v6.10.3 up to v6.64.0. Patches v6.64.0 contains a fix for this issue. How to update For s…"
+  },
+  {
+    "id": "1a2fea86521fbb71",
+    "hash": "1a2fea86521fbb71098852c7040a18ca4af8b1df2591cc5a4e689cefb9a4d526",
+    "domain": "frontend",
+    "date": "2026-10-07",
+    "published_at": "2026-10-07T17:59:19Z",
+    "category": "framework-npm",
+    "title": "Backstage: Sensitive information exposure in Scaffolder",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-g2v8-7jhw-pp8p",
+    "tags": [
+      "CVE-2026-106501",
+      "critical",
+      "CWE-200",
+      "CWE-201",
+      "@backstage/plugin-scaffolder-backend"
+    ],
+    "summary": "Impact An authenticated Backstage user who can read another user's Scaffolder task may receive internal execution data. In deployments where that data contains credentials for an external service, this may permit disclosure and unauthorized changes in that external service. Patches Patched in `@backstage/plugin-scaffo…"
+  },
+  {
+    "id": "8a2bc3b89c4721ca",
+    "hash": "8a2bc3b89c4721ca626d0fdea940fb46683119f96e707c63c7758eeb1a0d265e",
+    "domain": "frontend",
+    "date": "2026-10-07",
+    "published_at": "2026-10-07T16:23:30Z",
+    "category": "framework-npm",
+    "title": "Backstage: Improper validation of MkDocs theme configuration in TechDocs",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-8w7q-29mw-gf5c",
+    "tags": [
+      "CVE-2026-106509",
+      "high",
+      "CWE-94",
+      "CWE-1336",
+      "@backstage/plugin-techdocs-node"
+    ],
+    "summary": "Impact When TechDocs is configured to build documentation locally or in a container, a user with write access to a registered repository can include configuration values in `mkdocs.yml` that cause arbitrary code execution during the documentation build process. Patches Patched in `@backstage/plugin-techdocs-node` vers…"
+  },
+  {
+    "id": "3d4ae02b6bc56caa",
+    "hash": "3d4ae02b6bc56caab807ec2df04db44fff52ba357b2576b42d8e79703c0ab9fb",
+    "domain": "frontend",
+    "date": "2026-10-07",
+    "published_at": "2026-10-07T16:19:57Z",
+    "category": "framework-npm",
+    "title": "Payload: Field-level write access bypass in Payload on MongoDB",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-4ww4-68q3-h7g5",
+    "tags": [
+      "CVE-2026-106100",
+      "high",
+      "CWE-639",
+      "CWE-915",
+      "@payloadcms/db-mongodb"
+    ],
+    "summary": "Impact A vulnerability in field-level access control could allow an authenticated user to modify fields they are not permitted to change on documents they can otherwise update. You are affected if: Payload version < `3.87.0` (or a `4.0.0-canary` release before `4.0.0-canary.20`) using the MongoDB adapter (`@payloadcms…"
+  },
+  {
+    "id": "8a4ed4e6300245b9",
+    "hash": "8a4ed4e6300245b99165957af4beaf015eaf90f73c0e1d3b92a24f470e603ad9",
+    "domain": "frontend",
+    "date": "2026-10-07",
+    "published_at": "2026-10-07T16:17:21Z",
+    "category": "framework-npm",
+    "title": "Flowise Prompt Injection to RCE and SSRF via CSV/Airtable Agent Python Validator Bypass",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-w7x8-q2gp-5cgg",
+    "tags": [
+      "CVE-2026-73487",
+      "critical",
+      "CWE-94",
+      "flowise",
+      "flowise-components"
+    ],
+    "summary": "Summary Flowise <= 3.1.2 CSV Agent and Airtable Agent nodes use a regex-based blocklist (`validatePythonCodeForDataFrame()`) to sanitize LLM-generated Python code before execution in Pyodide. The validator has multiple structural bypasses that allow an attacker to exfiltrate all loaded data to an external server, perf…"
+  }
+]

@@ -1,0 +1,60 @@
+[
+  {
+    "id": "54ad809b5972ff06",
+    "hash": "54ad809b5972ff060113dd3d9b33580f1cf7df98fb0705887dae93592d67e43d",
+    "domain": "frontend",
+    "date": "2026-12-22",
+    "published_at": "2026-12-22T22:43:47Z",
+    "category": "framework-npm",
+    "title": "OpenClaw: Workspace Cloud SDK arguments could execute code during Gmail setup",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-5mrc-77hj-xjxv",
+    "tags": [
+      "CVE-2026-100570",
+      "high",
+      "CWE-88",
+      "CWE-94",
+      "openclaw"
+    ],
+    "summary": "Summary Workspace Cloud SDK arguments could execute code during Gmail setup. In affected versions, an untrusted workspace `.env` could set `CLOUDSDK_PYTHON_ARGS`. Gmail setup inherited that value when starting `gcloud`, whose launcher passed it as arguments to Python. This advisory is scoped to operators who started O…"
+  },
+  {
+    "id": "cfdd96f0dc9265ab",
+    "hash": "cfdd96f0dc9265abd55f44f5bfcccbab67f7a8a7857fb42436d4428626df83d7",
+    "domain": "frontend",
+    "date": "2026-12-22",
+    "published_at": "2026-12-22T18:44:10Z",
+    "category": "framework-npm",
+    "title": "pnpm v12 global-virtual-store escape: dependency manifest version path traversal writes files outside the store",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-jg5c-8mvg-5wph",
+    "tags": [
+      "CVE-2026-145650",
+      "critical",
+      "CWE-22",
+      "CWE-73",
+      "pnpm"
+    ],
+    "summary": "Summary On the Rust pnpm v12 install path, a dependency's `package.json` `version` string is copied verbatim into the global-virtual-store slot directory and never checked for path traversal. When a project runs with `enable-global-virtual-store=true`, a fresh or resolving install (`pnpm install` with no or a stale lo…"
+  },
+  {
+    "id": "4335a2d421205e1f",
+    "hash": "4335a2d421205e1f5e49a60de576cc99e598b89309f42fa384d2663e2b3e49ec",
+    "domain": "frontend",
+    "date": "2026-12-22",
+    "published_at": "2026-12-22T18:43:31Z",
+    "category": "framework-npm",
+    "title": "es-toolkit `compat` `template` compiles attacker-controlled options into executable source (three injection sites)",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-mc5p-3gj7-h877",
+    "tags": [
+      "CVE-2026-144776",
+      "high",
+      "CWE-94",
+      "CWE-95",
+      "CWE-1336",
+      "es-toolkit"
+    ],
+    "summary": "Summary `template` in `es-toolkit/compat` assembles the body of a JavaScript function as a string and compiles it with `new Function`. Three separate values taken from the caller's `options` object are spliced into that source with no validation: 1. **`options.variable`** — spliced into the generated function's parame…"
+  }
+]

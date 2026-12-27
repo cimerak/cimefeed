@@ -1,0 +1,36 @@
+[
+  {
+    "id": "b73d56eebb11d988",
+    "hash": "b73d56eebb11d9885522942bfdb0000b25c1c5a60b03ccc83de1a6b1bd0d1f59",
+    "domain": "frontend",
+    "date": "2023-06-23",
+    "published_at": "2023-06-23T00:00:00Z",
+    "category": "browser-engine",
+    "title": "CVE-2023-32439: Apple Multiple Products WebKit Type Confusion Vulnerability",
+    "source": "CISA KEV",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-32439",
+    "tags": [
+      "actively-exploited",
+      "CVE-2023-32439",
+      "CWE-843"
+    ],
+    "summary": "Apple iOS, iPadOS, macOS, and Safari WebKit contain a type confusion vulnerability that leads to code execution when processing maliciously crafted web content. This vulnerability could impact HTML parsers that use WebKit, including but not limited to Apple Safari and non-Apple products which rely on WebKit for HTML p…"
+  },
+  {
+    "id": "a0f1b4899df44aaa",
+    "hash": "a0f1b4899df44aaa233c0b42b5e5047071ae41fd64f09cfa87e9e2fa096c4856",
+    "domain": "frontend",
+    "date": "2023-06-23",
+    "published_at": "2023-06-23T00:00:00Z",
+    "category": "browser-engine",
+    "title": "CVE-2023-32435: Apple Multiple Products WebKit Memory Corruption Vulnerability",
+    "source": "CISA KEV",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-32435",
+    "tags": [
+      "actively-exploited",
+      "CVE-2023-32435",
+      "CWE-787"
+    ],
+    "summary": "Apple iOS, iPadOS, macOS, and Safari WebKit contain a memory corruption vulnerability that leads to code execution when processing maliciously crafted web content. This vulnerability could impact HTML parsers that use WebKit, including but not limited to Apple Safari and non-Apple products which rely on WebKit for HTM…"
+  }
+]

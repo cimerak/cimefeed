@@ -1,0 +1,85 @@
+[
+  {
+    "id": "5eedcc8b738fa383",
+    "hash": "5eedcc8b738fa3833a78db242d17562ef8d48a121e791aefafa30b31e9b62c76",
+    "domain": "frontend",
+    "date": "2026-12-02",
+    "published_at": "2026-12-02T22:34:40Z",
+    "category": "xss-dom",
+    "title": "Waline: UserList stored XSS via unescaped commenter fields",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-7w94-hxwm-gg99",
+    "tags": [
+      "CVE-2026-64671",
+      "high",
+      "CWE-79",
+      "CWE-116",
+      "@waline/client"
+    ],
+    "summary": "Summary The `@waline/client` `UserList` widget builds its DOM by concatenating server-returned commenter fields directly into `root.innerHTML` with no HTML escaping. The commenter `nick` and `link` are stored and returned verbatim by the server (only the comment body is sanitized), and the `link` field is never sent t…"
+  },
+  {
+    "id": "8c1700e5b042e9dc",
+    "hash": "8c1700e5b042e9dc9644dc634799073559d1fd907fc8a79e6ee5040f222f8cd1",
+    "domain": "frontend",
+    "date": "2026-12-02",
+    "published_at": "2026-12-02T14:30:00Z",
+    "category": "xss-dom",
+    "title": "HyperText Mischief Language",
+    "source": "PortSwigger Research",
+    "url": "https://portswigger.net/research/hypertext-mischief-language",
+    "tags": [],
+    "summary": "Hacking HTML sanitizers In this post, I'll show you how I attacked fifteen popular HTML sanitizers. We'll start by clobbering native DOM functions, then overflow HTML entities until a sanitizer falls"
+  },
+  {
+    "id": "93665952cd2641ce",
+    "hash": "93665952cd2641ceacdd29156284177e2ad4458e3dce055992a32dcacaf8236a",
+    "domain": "frontend",
+    "date": "2026-12-02",
+    "published_at": "2026-12-02T11:04:59Z",
+    "category": "xss-dom",
+    "title": "DOMPurify 3.5.1",
+    "source": "DOMPurify Releases",
+    "url": "https://github.com/cure53/DOMPurify/releases/tag/3.5.1",
+    "tags": [],
+    "summary": "Changelog Fixed an issue where WHOLE_DOCUMENT dropped a body holding only text and a comment, thanks @rvullriede Fixed sanitize() throwing for body and html DOM node input when root was forbidden or risky, thanks @rvullriede Fixed WHOLE_DOCUMENT throwing for string input when html is forbidden, thanks @rvullriede Fixe…"
+  },
+  {
+    "id": "7c90a8cba6422ba4",
+    "hash": "7c90a8cba6422ba466161ecad3ae74f423ca2c25212bd838b7b9142dba1a014d",
+    "domain": "frontend",
+    "date": "2026-12-02",
+    "published_at": "2026-12-02T00:48:17Z",
+    "category": "xss-dom",
+    "title": "Bootstrap: The Toggler plugin turns sanitizer-approved `data-*` attributes into an executable inline event handler",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-pj28-6c95-2682",
+    "tags": [
+      "CVE-2026-141468",
+      "medium",
+      "CWE-79",
+      "CWE-83",
+      "bootstrap"
+    ],
+    "summary": "Summary [Bootstrap](https://github.com/twbs/bootstrap)'s new Toggler plugin (Bootstrap 6) rejects only the attribute name `id` and then calls `setAttribute(attribute, value)` for any other attribute named by `data-bs-attribute`, with the value taken from `data-bs-value`. An application that renders sanitized untrusted…"
+  },
+  {
+    "id": "765e6ab5df4ce885",
+    "hash": "765e6ab5df4ce88579ec3a8dfdd3efddb88f677672fdcb49ed9ba84c726a6194",
+    "domain": "frontend",
+    "date": "2026-12-02",
+    "published_at": "2026-12-02T00:30:38Z",
+    "category": "xss-dom",
+    "title": "Bootstrap: Datepicker data API turns a sanitizer-preserved `data-bs-vcp-options` attribute into executable calendar HTML",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-hhp5-vh47-5858",
+    "tags": [
+      "CVE-2026-141416",
+      "medium",
+      "CWE-79",
+      "CWE-83",
+      "bootstrap"
+    ],
+    "summary": "Summary [Bootstrap](https://github.com/twbs/bootstrap)'s new Datepicker plugin (Bootstrap 6) is documented to take any Vanilla Calendar Pro setting through the data attribute `data-bs-vcp-options`, holding a JSON object. Bootstrap's data API JSON-decodes that attribute, and the Datepicker spreads the decoded object st…"
+  }
+]

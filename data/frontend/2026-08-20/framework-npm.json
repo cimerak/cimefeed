@@ -1,0 +1,33 @@
+[
+  {
+    "id": "2d5194bf3a212171",
+    "hash": "2d5194bf3a212171277b768fbf46eea44cf12f277084819a67ee995826a1cd1f",
+    "domain": "frontend",
+    "date": "2026-08-20",
+    "published_at": "2026-08-20T18:36:59Z",
+    "category": "framework-npm",
+    "title": "Qinglong has an incomplete fix for CVE-2026-3965: Improper Authentication",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-v667-gc2r-2xm7",
+    "tags": [
+      "CVE-2026-55445",
+      "critical",
+      "CWE-287",
+      "@whyour/qinglong"
+    ],
+    "summary": "Summary The init guard middleware in Qinglong only checks `/api/user/init` paths but not `/open/user/init`, which is whitelisted from JWT authentication and rewritten to `/api/user/init` after the guard has already passed, allowing unauthenticated admin credential reset on initialized instances. Affected Package - **E…"
+  },
+  {
+    "id": "e05e0244ddaf5db9",
+    "hash": "e05e0244ddaf5db90de573901f94a1683b308a6af16ad4142bd34f7f6a678300",
+    "domain": "frontend",
+    "date": "2026-08-20",
+    "published_at": "2026-08-20T18:00:00Z",
+    "category": "framework-npm",
+    "title": "Upcoming Next.js August Security Release",
+    "source": "Next.js Blog",
+    "url": "https://nextjs.org/blog/upcoming-nextjs-security-release-august-2026",
+    "tags": [],
+    "summary": "Next.js is preparing a scheduled August security release for August 26, 2026."
+  }
+]

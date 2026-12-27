@@ -1,0 +1,19 @@
+[
+  {
+    "id": "17731d9dcd3d641c",
+    "hash": "17731d9dcd3d641c33abd73ca6d6891ffe9cf2c1b24dd309bb9db490d578c40f",
+    "domain": "frontend",
+    "date": "2025-03-13",
+    "published_at": "2025-03-13T00:00:00Z",
+    "category": "browser-engine",
+    "title": "CVE-2025-24201: Apple Multiple Products WebKit Out-of-Bounds Write Vulnerability",
+    "source": "CISA KEV",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-24201",
+    "tags": [
+      "actively-exploited",
+      "CVE-2025-24201",
+      "CWE-787"
+    ],
+    "summary": "Apple iOS, iPadOS, macOS, and other Apple products contain an out-of-bounds write vulnerability in WebKit that may allow maliciously crafted web content to break out of Web Content sandbox. This vulnerability could impact HTML parsers that use WebKit, including but not limited to Apple Safari and non-Apple products wh…"
+  }
+]

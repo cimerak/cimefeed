@@ -1,0 +1,40 @@
+[
+  {
+    "id": "e70e800e50b1234f",
+    "hash": "e70e800e50b1234f2595a30d9744c8c3fe5bf5e7f482085747515c185cb33cfa",
+    "domain": "frontend",
+    "date": "2026-01-08",
+    "published_at": "2026-01-08T20:50:05Z",
+    "category": "xss-dom",
+    "title": "React Router SSR XSS in ScrollRestoration",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-8v8x-cx79-35w7",
+    "tags": [
+      "CVE-2026-21884",
+      "high",
+      "CWE-79",
+      "react-router",
+      "@remix-run/react"
+    ],
+    "summary": "A XSS vulnerability exists in in React Router's ` ` API in [Framework Mode](https://reactrouter.com/start/modes#framework) when using the `getKey`/`storageKey` props during Server-Side Rendering which could allow arbitrary JavaScript execution during SSR if untrusted content is used to generate the keys. > [!NOTE] > T…"
+  },
+  {
+    "id": "1006e70f484655cd",
+    "hash": "1006e70f484655cd79f192ecb6eefb3ee2e6497e1a03c09ea34bfc9caf3e6152",
+    "domain": "frontend",
+    "date": "2026-01-08",
+    "published_at": "2026-01-08T20:42:20Z",
+    "category": "xss-dom",
+    "title": "React Router has XSS Vulnerability",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-3cgp-3xvw-98x8",
+    "tags": [
+      "CVE-2025-59057",
+      "high",
+      "CWE-79",
+      "react-router",
+      "@remix-run/react"
+    ],
+    "summary": "A XSS vulnerability exists in in React Router's `meta()`/` ` APIs in [Framework Mode](https://reactrouter.com/start/modes#framework) when generating `script:ld+json` tags which could allow arbitrary JavaScript execution during SSR if untrusted content is used to generate the tag. > [!NOTE] > This does not impact appli…"
+  }
+]

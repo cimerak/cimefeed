@@ -1,0 +1,20 @@
+[
+  {
+    "id": "3c4d5666fa3af5c5",
+    "hash": "3c4d5666fa3af5c5279c332cb72cea130f899234fadc64692ca2e0d4478ab5ad",
+    "domain": "frontend",
+    "date": "2026-05-27",
+    "published_at": "2026-05-27T18:24:14Z",
+    "category": "framework-npm",
+    "title": "LiquidJS is Vulnerable to Remote Code Execution",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-gf2q-c269-pqgc",
+    "tags": [
+      "CVE-2026-45618",
+      "critical",
+      "CWE-94",
+      "liquidjs"
+    ],
+    "summary": "Summary It is possible to execute arbitrary code with crafted templates Details `1|valueOf` -> `this` when evaluating the filter {%assign r=1|valueOf%} {{r|inspect}} {\"context\":{\"scopes\":[{\"r\":\"[Circular]\"}],\"registers\":{},\"breakCalled\":false,\"continueCalled\":false,\"sync\":false,\"opts\":{\"root\":[\".\"],\"layouts\":[\".\"],\"pa…"
+  }
+]

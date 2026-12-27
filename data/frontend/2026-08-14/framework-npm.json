@@ -1,0 +1,15 @@
+[
+  {
+    "id": "6ecdce0fea71163b",
+    "hash": "6ecdce0fea71163ba3b2cc5ccda92f073a52550873b132e34a121bb1576eef81",
+    "domain": "frontend",
+    "date": "2026-08-14",
+    "published_at": "2026-08-14T00:00:00Z",
+    "category": "framework-npm",
+    "title": "MathJax macro redefinition allows overriding built-in operators",
+    "source": "CTBB Lab",
+    "url": "https://lab.ctbb.show/writeups/mathjax-macro-redefinition-overrides-builtin-operators",
+    "tags": [],
+    "summary": "MathJax macro redefinition allows overriding built-in operators Introduction GitHub extended Markdown functionality through the MathJax library (see blog post here ). GitHub gave users the ability to render mathematical equations in GitHub README files, Wiki pages, comments, etc. This is a fairly harmless feature unti…"
+  }
+]

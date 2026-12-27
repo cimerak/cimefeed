@@ -1,0 +1,20 @@
+[
+  {
+    "id": "61f164dcadd794f9",
+    "hash": "61f164dcadd794f97b46b6d19c0ac09354f5df6993b515f1dd833ac344a2dac5",
+    "domain": "frontend",
+    "date": "2026-06-12",
+    "published_at": "2026-06-12T18:28:26Z",
+    "category": "framework-npm",
+    "title": "Budibase: Workspace-scoped builder escalates to global admin via /api/public/v1/roles/assign",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-6xp4-cf37-ppjh",
+    "tags": [
+      "CVE-2026-48150",
+      "critical",
+      "CWE-915",
+      "@budibase/server"
+    ],
+    "summary": "Summary `/api/public/v1/roles/assign` is guarded by the `builderOrAdmin` middleware, which passes any user who is a builder for the app id in the `x-budibase-app-id` header. That check admits both global builders and workspace-scoped builders (`builder.apps` set but `builder.global` unset). The controller then spreads…"
+  }
+]

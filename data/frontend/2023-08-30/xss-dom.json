@@ -1,0 +1,15 @@
+[
+  {
+    "id": "278e717fc2598a15",
+    "hash": "278e717fc2598a151efa80725af29a087028648a65ede51faa391ceccd6fc2fd",
+    "domain": "frontend",
+    "date": "2023-08-30",
+    "published_at": "2023-08-30T22:00:00Z",
+    "category": "xss-dom",
+    "title": "Introducing Session Hijacking Visual Exploitation (SHVE): An Innovative Open-Source Tool for XSS Exploitation",
+    "source": "Doyensec",
+    "url": "https://blog.doyensec.com/2023/08/31/introducing-session-hijacking-visual-exploitation.html",
+    "tags": [],
+    "summary": "Greetings, folks! Today, we’re thrilled to introduce you to our latest tool: Session Hijacking Visual Exploitation , or SHVE . This open-source tool, now available on our GitHub , offers a novel way to hijack a victim’s browser sessions, utilizing them as a visual proxy after hooking via an XSS or a malicious webpage.…"
+  }
+]

@@ -1,0 +1,380 @@
+[
+  {
+    "id": "6281dc4dafb691b3",
+    "hash": "6281dc4dafb691b37e89544c45ad7bfb93c7ce0ed8e8caccec31db71fa8c595a",
+    "domain": "frontend",
+    "date": "2026-10-28",
+    "published_at": "2026-10-28T21:17:36Z",
+    "category": "xss-dom",
+    "title": "Seroval: Code injection through a typed array's own constructor property",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-f86p-h4j2-7qgj",
+    "tags": [
+      "CVE-2026-116583",
+      "medium",
+      "CWE-79",
+      "CWE-94",
+      "seroval"
+    ],
+    "summary": "Summary seroval writes a typed array as a call to its constructor. In affected versions, the constructor name in the output is read from a property that data on the value can replace, and it is written without checks. A typed array that received properties from untrusted data can then put arbitrary code into the seria…"
+  },
+  {
+    "id": "ab48ee086ddd143c",
+    "hash": "ab48ee086ddd143ce0540c4c62f406dd4d9db7e6a974fab85f5349515875e96c",
+    "domain": "frontend",
+    "date": "2026-10-28",
+    "published_at": "2026-10-28T21:17:31Z",
+    "category": "xss-dom",
+    "title": "Seroval: Script injection through RegExp sources in serialized output",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-9wx9-5pv9-3349",
+    "tags": [
+      "CVE-2026-116582",
+      "medium",
+      "CWE-79",
+      "CWE-116",
+      "seroval"
+    ],
+    "summary": "Summary seroval writes a `RegExp` as a regular expression literal. In affected versions, the `<` character in a `RegExp` source is written without escaping. A source built from untrusted input can then end the HTML `"
+  },
+  {
+    "id": "1a40e095a969b41b",
+    "hash": "1a40e095a969b41b5b1166dfbee9313d608a68f1916474d7ae7735fdae268d9a",
+    "domain": "frontend",
+    "date": "2026-10-28",
+    "published_at": "2026-10-28T21:13:32Z",
+    "category": "xss-dom",
+    "title": "systeminformation has prototype pollution in `networkStats()` via the interface name",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-7648-jmwf-vw7j",
+    "tags": [
+      "CVE-2026-116674",
+      "medium",
+      "CWE-1321",
+      "systeminformation"
+    ],
+    "summary": "Summary `networkStats()` keeps a per interface cache for computing `rx_sec` / `tx_sec` between calls. The cache is a plain JavaScript object and is indexed with the interface name the caller supplied. Passing the name `__proto__` makes every cache write land on `Object.prototype` instead of the cache, polluting every…"
+  },
+  {
+    "id": "d66e40c69ca27156",
+    "hash": "d66e40c69ca271562f1d994a1e79fe7f45442f3971308facdd483409efac7aba",
+    "domain": "frontend",
+    "date": "2026-10-28",
+    "published_at": "2026-10-28T21:06:34Z",
+    "category": "xss-dom",
+    "title": "Vue I18n: `escapeParameter` does not escape named values when the same call also passes a list",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-8rc2-428q-7ww3",
+    "tags": [
+      "CVE-2026-118256",
+      "low",
+      "CWE-79",
+      "CWE-116",
+      "vue-i18n",
+      "@intlify/core",
+      "@intlify/core-base",
+      "petite-vue-i18n",
+      "@intlify/vue-i18n-core"
+    ],
+    "summary": "Summary When `escapeParameter` is enabled (`escapeParameterHtml` in the Legacy API), Vue I18n escapes the interpolation parameters before formatting a message. `escapeParams()` escapes either the list values or the named values, but not both: the two branches are joined by `else`. When a single call passes both, for e…"
+  },
+  {
+    "id": "27cd39715efecc65",
+    "hash": "27cd39715efecc65696ff7e285cca8bb8ead2a37c9b7a6a96cf783067dd2f572",
+    "domain": "frontend",
+    "date": "2026-10-28",
+    "published_at": "2026-10-28T21:06:24Z",
+    "category": "xss-dom",
+    "title": "Vue I18n: escapeParameter does not prevent XSS through srcdoc in translation messages",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-83rm-6c8r-g728",
+    "tags": [
+      "CVE-2026-118257",
+      "high",
+      "CWE-79",
+      "CWE-116",
+      "vue-i18n",
+      "petite-vue-i18n",
+      "@intlify/core-base",
+      "@intlify/core",
+      "@intlify/vue-i18n-core",
+      "@intlify/shared"
+    ],
+    "summary": "Summary When `escapeParameter` is enabled (`escapeParameterHtml` in the Legacy API), Vue I18n passes the translated string through `sanitizeTranslatedHtml()`. The sanitizer escapes `<` and `>` in attribute values and neutralizes event handler attributes such as `onerror`, but it does not handle the `srcdoc` attribute…"
+  },
+  {
+    "id": "f40ac16e9008474e",
+    "hash": "f40ac16e9008474e8e079abe4d2f3ff2cf964218ca0b17cde896796134655a31",
+    "domain": "frontend",
+    "date": "2026-10-28",
+    "published_at": "2026-10-28T19:57:48Z",
+    "category": "xss-dom",
+    "title": "Highcharts Grid: `javascript:` URL in credits.href runs script on click",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-6hgp-fmhr-mrg4",
+    "tags": [
+      "CVE-2026-118255",
+      "high",
+      "CWE-79",
+      "@highcharts/dashboards",
+      "@highcharts/grid-pro"
+    ],
+    "summary": "Impact An attacker who controls the Grid configuration can set `credits.href` to a `javascript:` URL. The value is not validated against an allowed-scheme list before it is applied to the credits link, so activating that link runs attacker-supplied script in the origin of the page hosting the Grid. Exploitation requir…"
+  },
+  {
+    "id": "511f43b2cfc855d6",
+    "hash": "511f43b2cfc855d64ad51e9c46360eafa7e24952c5947696f91df5b7f4fa2597",
+    "domain": "frontend",
+    "date": "2026-10-28",
+    "published_at": "2026-10-28T19:57:34Z",
+    "category": "xss-dom",
+    "title": "Highcharts Grid parses pagination language options as HTML",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-r5wg-q8fc-p6w2",
+    "tags": [
+      "CVE-2026-118254",
+      "high",
+      "CWE-79",
+      "@highcharts/grid-lite",
+      "@highcharts/grid-pro"
+    ],
+    "summary": "Impact The pagination language strings are written into the DOM as markup rather than as text. An attacker who controls those language options can supply elements carrying event handlers, and those handlers execute in the origin of the page hosting the Grid when the pagination controls render. Exploitation requires th…"
+  },
+  {
+    "id": "08076bfbba7bef41",
+    "hash": "08076bfbba7bef410713a50bfc71e17d17e40076f16c22c13778a2367041473b",
+    "domain": "frontend",
+    "date": "2026-10-28",
+    "published_at": "2026-10-28T19:57:19Z",
+    "category": "xss-dom",
+    "title": "Highcharts Dashboards parses fullscreen labels as HTML",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-58g7-7f52-h92c",
+    "tags": [
+      "CVE-2026-118253",
+      "high",
+      "CWE-79",
+      "@highcharts/dashboards"
+    ],
+    "summary": "Impact The edit mode fullscreen labels are parsed as HTML when the corresponding control is rendered. An attacker who controls the Dashboards language options can supply markup carrying event handlers, which then execute in the origin of the page hosting the dashboard. Exploitation requires that untrusted data reach t…"
+  },
+  {
+    "id": "f3f45a92195a4aee",
+    "hash": "f3f45a92195a4aee1fcc7b80e6bae13e45aad36065cdeff8e3dbd4ef6e0fb0fd",
+    "domain": "frontend",
+    "date": "2026-10-28",
+    "published_at": "2026-10-28T19:56:57Z",
+    "category": "xss-dom",
+    "title": "Highcharts Dashboards parses sidebar component labels as HTML",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-rcqf-f6h2-ccg9",
+    "tags": [
+      "CVE-2026-118252",
+      "high",
+      "CWE-79",
+      "@highcharts/dashboards"
+    ],
+    "summary": "Impact The component language strings shown in the edit mode sidebar are parsed as HTML rather than inserted as text. An attacker who controls those language options can supply markup carrying event handlers, which execute in the origin of the page hosting the dashboard once the sidebar renders the affected labels. Ex…"
+  },
+  {
+    "id": "a2daea8a6989a951",
+    "hash": "a2daea8a6989a9511697495357a4b23d35e421d90bd147ea0dc58cd1bdb1559b",
+    "domain": "frontend",
+    "date": "2026-10-28",
+    "published_at": "2026-10-28T19:56:23Z",
+    "category": "xss-dom",
+    "title": "Highcharts: `javascript:` URL in credits.href runs script on click",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-5793-x2q3-c3q7",
+    "tags": [
+      "CVE-2026-118251",
+      "high",
+      "CWE-79",
+      "highcharts"
+    ],
+    "summary": "Impact A `credits.href` value beginning with `javascript:` is assigned to the window location when the credits label is clicked, without being checked against an allowed-scheme list. An attacker who controls the chart configuration can therefore run script in the origin of the page hosting the chart. Exploitation requ…"
+  },
+  {
+    "id": "f1b07636063ce3a4",
+    "hash": "f1b07636063ce3a4c4f3e368baf0607de326d75d33f34ca15c45bf50a2e7671f",
+    "domain": "frontend",
+    "date": "2026-10-28",
+    "published_at": "2026-10-28T19:56:18Z",
+    "category": "xss-dom",
+    "title": "Highcharts: dotted series.keys paths write to Object.prototype",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-rmqc-xvr3-v46c",
+    "tags": [
+      "CVE-2026-118250",
+      "high",
+      "CWE-1321",
+      "highcharts"
+    ],
+    "summary": "Impact A dot-separated key path taken from `series.keys` is followed without filtering the individual segments. An attacker who controls `series.keys` and the matching point data can use a path such as `__proto__.polluted` to set arbitrary properties on `Object.prototype`. The resulting properties are visible to all J…"
+  },
+  {
+    "id": "8e1b7c594911316e",
+    "hash": "8e1b7c594911316ed21cd096f54b46905d86db8fbf528f41810d8a29d2a0c0ae",
+    "domain": "frontend",
+    "date": "2026-10-28",
+    "published_at": "2026-10-28T19:56:13Z",
+    "category": "xss-dom",
+    "title": "Highcharts: series column construction writes to Object.prototype",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-gfvx-2c2g-38wq",
+    "tags": [
+      "CVE-2026-118249",
+      "high",
+      "CWE-1321",
+      "highcharts"
+    ],
+    "summary": "Impact When series columns are built from point objects, the point option keys are used directly as data column ids, so the write that populates a column reaches `Object.prototype` and the `Object` constructor. Keys named `__proto__` and `constructor` survive `JSON.parse` as own enumerable properties, so an attacker w…"
+  },
+  {
+    "id": "f6764fd3b66e1ea6",
+    "hash": "f6764fd3b66e1ea68cf48dd4e1966d580d95c3b9b5eef5c426d9207a3972adc2",
+    "domain": "frontend",
+    "date": "2026-10-28",
+    "published_at": "2026-10-28T19:56:07Z",
+    "category": "xss-dom",
+    "title": "Highcharts Core: `breadcrumbs.style` keys become SVG event-handler attributes",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-35rr-xwfh-x789",
+    "tags": [
+      "CVE-2026-118246",
+      "high",
+      "CWE-79",
+      "highcharts"
+    ],
+    "summary": "Impact The breadcrumbs `style` option is applied to the breadcrumb button as SVG attributes rather than as CSS, and the attribute names are not filtered. An attacker who controls the chart configuration can supply keys under `breadcrumbs.style` that name event handlers, and those keys become live handlers on the bread…"
+  },
+  {
+    "id": "6874a42e6dfdc3a2",
+    "hash": "6874a42e6dfdc3a2c8ff76b44697bdd068ed3e56dde9a2f37813bca3013a2d48",
+    "domain": "frontend",
+    "date": "2026-10-28",
+    "published_at": "2026-10-28T19:56:02Z",
+    "category": "xss-dom",
+    "title": "Highcharts Grid Pro: cell-renderer `attributes` map written with raw `setAttribute`",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-5ghw-9mgr-jvx2",
+    "tags": [
+      "CVE-2026-116797",
+      "high",
+      "CWE-79",
+      "@highcharts/grid-pro",
+      "@highcharts/dashboards"
+    ],
+    "summary": "Impact The input-type cell renderers copy every entry of the renderer's `attributes` option onto the input or select element they create, without checking the attribute names. An attacker who controls the Grid configuration can supply entries under a column's `cells.renderer.attributes` or `cells.editMode.renderer.att…"
+  },
+  {
+    "id": "3ce77e0bc6cb69c6",
+    "hash": "3ce77e0bc6cb69c613256e9dd737c91478d4598b09f5ad1e74b61b5014e85f37",
+    "domain": "frontend",
+    "date": "2026-10-28",
+    "published_at": "2026-10-28T19:55:46Z",
+    "category": "xss-dom",
+    "title": "Highcharts Grid: custom icon definition objects written with raw `setAttribute` on `<path>`",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-6g3c-p4fg-xv47",
+    "tags": [
+      "CVE-2026-118242",
+      "high",
+      "CWE-79",
+      "@highcharts/grid-lite",
+      "@highcharts/grid-pro"
+    ],
+    "summary": "Impact A custom icon supplied under `rendering.icons` as an icon definition object is built by creating an SVG path for each of its child entries and setting every key of that entry as an attribute of the path, without filtering the attribute names; only the string form of the option is passed through the markup allow…"
+  },
+  {
+    "id": "684b64d88fb29bf3",
+    "hash": "684b64d88fb29bf32d10aaa5ea7d09899cace21c1ba09d0d09809ae2df0f2242",
+    "domain": "frontend",
+    "date": "2026-10-28",
+    "published_at": "2026-10-28T19:55:41Z",
+    "category": "xss-dom",
+    "title": "Highcharts Dashboards: `chartConstructor` is an unchecked lookup into the Highcharts namespace",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-grj7-r4jv-pw9j",
+    "tags": [
+      "CVE-2026-118245",
+      "high",
+      "CWE-79",
+      "@highcharts/dashboards"
+    ],
+    "summary": "Impact The Highcharts component uses the value of `chartConstructor` to select a function from the Highcharts namespace and invokes it with the component's container element and its `chartOptions`, without checking the value against the supported chart constructors. An attacker who controls the dashboard configuration…"
+  },
+  {
+    "id": "02ba265471cfe9c4",
+    "hash": "02ba265471cfe9c4c1e1d92df9241f297fc10a354a200c8a28d572f9db1195de",
+    "domain": "frontend",
+    "date": "2026-10-28",
+    "published_at": "2026-10-28T19:55:37Z",
+    "category": "xss-dom",
+    "title": "Highcharts Dashboards / Grid Pro: `DataTable.setCell` and column writers treat `__proto__` as an existing column.",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-c75x-9x9h-28rm",
+    "tags": [
+      "CVE-2026-118247",
+      "medium",
+      "CWE-1321",
+      "@highcharts/dashboards",
+      "@highcharts/grid-pro"
+    ],
+    "summary": "Impact When a single cell value is written to a data table, the column id is used as a key on the table's column collection without filtering, so a column id of `__proto__` resolves to `Object.prototype`, is taken for an existing column, and the write lands at the row index on `Object.prototype`; a column id of `const…"
+  },
+  {
+    "id": "7e34d71ff7316c8f",
+    "hash": "7e34d71ff7316c8fe1640c7ecff38a495637c2448303ed159e00879e2c37d001",
+    "domain": "frontend",
+    "date": "2026-10-28",
+    "published_at": "2026-10-28T19:55:32Z",
+    "category": "xss-dom",
+    "title": "Highcharts Dashboards: `__proto__` data table id writes sync listeners to `Object.prototype`",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-jqgh-w3cc-7jqw",
+    "tags": [
+      "CVE-2026-118243",
+      "medium",
+      "CWE-1321",
+      "@highcharts/dashboards"
+    ],
+    "summary": "Impact The data cursor keeps its listener and state bookkeeping in plain objects keyed by data table id, so a table id of `__proto__` supplied in the `dataPool` connector configuration resolves to `Object.prototype` when a sync registers its listeners, and the registration creates a property on `Object.prototype` name…"
+  },
+  {
+    "id": "9ee1cd56223e8b5d",
+    "hash": "9ee1cd56223e8b5deb96e2fc9e20ddff546246fdaa862727ad8ed2591554107c",
+    "domain": "frontend",
+    "date": "2026-10-28",
+    "published_at": "2026-10-28T19:55:22Z",
+    "category": "xss-dom",
+    "title": "Highcharts Core: HTML text parsing falls back to unfiltered `innerHTML` during printing",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-65hg-cf3f-5m39",
+    "tags": [
+      "CVE-2026-118244",
+      "high",
+      "CWE-79",
+      "highcharts"
+    ],
+    "summary": "Impact When the HTML text parser cannot obtain a document from `DOMParser` because the call throws, it falls back to assigning the raw markup to the `innerHTML` of an element created in the hosting document, and the allow-list is applied only to the resulting DOM afterwards. In Chromium the Trusted Types policy callba…"
+  },
+  {
+    "id": "b3137a9071fd80cd",
+    "hash": "b3137a9071fd80cd5350325d9ec1e9c461afc7be984c2fe8200b6760802b4427",
+    "domain": "frontend",
+    "date": "2026-10-28",
+    "published_at": "2026-10-28T19:55:10Z",
+    "category": "xss-dom",
+    "title": "Highcharts Core: `javascript:` URL in an `xlink:href` attribute survives text filtering and reaches exported charts",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-mw4f-gj5x-6xr4",
+    "tags": [
+      "CVE-2026-116796",
+      "high",
+      "CWE-79",
+      "highcharts"
+    ],
+    "summary": "Impact The filter applied to markup in text options checks `href`, `src` and a few similar attributes against an allowed-scheme list, but accepts `xlink:href` without that check, so an SVG anchor whose `xlink:href` is a `javascript:` URL passes the filter, whether or not the option is rendered with `useHTML`. In the l…"
+  }
+]

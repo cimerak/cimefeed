@@ -1,0 +1,15 @@
+[
+  {
+    "id": "a5228ad3522f2a5c",
+    "hash": "a5228ad3522f2a5c2a601ba64101006c4c953f6276c82ecf44f88df9739e92a5",
+    "domain": "frontend",
+    "date": "2021-08-11",
+    "published_at": "2021-08-11T16:00:00Z",
+    "category": "framework-npm",
+    "title": "Next.js 11.1",
+    "source": "Next.js Blog",
+    "url": "https://nextjs.org/blog/next-11-1",
+    "tags": [],
+    "summary": "Next.js 11.1 introduces an important security patch, ES Modules support, performance improvements, Rust-based tooling, 2x faster data fetching when pre-rendering, and more!"
+  }
+]

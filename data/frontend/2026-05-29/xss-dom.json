@@ -1,0 +1,77 @@
+[
+  {
+    "id": "0c237423bfa69679",
+    "hash": "0c237423bfa69679a9a600a88b847eb061ba7a17b271b3c6b09d0c90cc17ef51",
+    "domain": "frontend",
+    "date": "2026-05-29",
+    "published_at": "2026-05-29T16:07:31Z",
+    "category": "xss-dom",
+    "title": "axios Vulnerable to Credential Theft and Response Hijacking via Prototype Pollution Gadget in Config Merge",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-3g43-6gmg-66jw",
+    "tags": [
+      "CVE-2026-44495",
+      "high",
+      "CWE-94",
+      "CWE-1321",
+      "axios"
+    ],
+    "summary": "Summary Axios versions before the fixed releases contain prototype-pollution gadgets in request config processing. If another vulnerability in the same JavaScript process has already polluted `Object.prototype.transformResponse`, affected Axios versions may treat that inherited value as request configuration or as an…"
+  },
+  {
+    "id": "2d43db7f493319ba",
+    "hash": "2d43db7f493319baa51e29d2a483697eda5e98fc8a865895828957abb1822551",
+    "domain": "frontend",
+    "date": "2026-05-29",
+    "published_at": "2026-05-29T16:04:00Z",
+    "category": "xss-dom",
+    "title": "axios Vulnerable to Full Man-in-the-Middle via Prototype Pollution Gadget in `config.proxy`",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-35jp-ww65-95wh",
+    "tags": [
+      "CVE-2026-44494",
+      "high",
+      "CWE-441",
+      "CWE-1321",
+      "axios"
+    ],
+    "summary": "Vulnerability Disclosure: Full Man-in-the-Middle via Prototype Pollution Gadget in `config.proxy` Summary The Axios library is vulnerable to a Prototype Pollution \"Gadget\" attack that allows any `Object.prototype` pollution in the application's dependency tree to be escalated into a **full Man-in-the-Middle (MITM) att…"
+  },
+  {
+    "id": "a071dbdd5565a02c",
+    "hash": "a071dbdd5565a02cbd8443ad41d3256d00ccb1673776123827e24e8462dc8988",
+    "domain": "frontend",
+    "date": "2026-05-29",
+    "published_at": "2026-05-29T15:54:57Z",
+    "category": "xss-dom",
+    "title": "axios has DoS & Header Injection via Prototype Pollution Read-Side Gadgets in axios merge functions",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-898c-q2cr-xwhg",
+    "tags": [
+      "CVE-2026-44490",
+      "medium",
+      "CWE-1321",
+      "axios"
+    ],
+    "summary": "Summary axios `1.15.2` exposes two read-side prototype-pollution gadgets. When `Object.prototype` is polluted by an upstream dependency in the same process (e.g. lodash `_.merge` / [CVE-2018-16487](https://nvd.nist.gov/vuln/detail/CVE-2018-16487)), axios silently picks up the polluted values: 1. **Header injection** -…"
+  },
+  {
+    "id": "73dcb279ac733704",
+    "hash": "73dcb279ac7337049d932feeb664d3e56e7ba87d94d00a9a8c4c44ff2b552fb7",
+    "domain": "frontend",
+    "date": "2026-05-29",
+    "published_at": "2026-05-29T15:51:02Z",
+    "category": "xss-dom",
+    "title": "Axios has a Patch Bypass: Proxy-Authorization Header Injection via Prototype Pollution — Incomplete Null-Prototype Fix",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-654m-c8p4-x5fp",
+    "tags": [
+      "CVE-2026-44489",
+      "low",
+      "CWE-113",
+      "CWE-1321",
+      "axios"
+    ],
+    "summary": "[Patch Bypass] Proxy-Authorization Header Injection via Prototype Pollution — Incomplete Null-Prototype Fix in Axios 1.15.2 Summary The `Object.create(null)` fix introduced in Axios 1.15.2 (GHSA-q8qp-cvcw-x6jj) protects the **top-level config object** from prototype pollution. However, **nested objects** created by `u…"
+  }
+]

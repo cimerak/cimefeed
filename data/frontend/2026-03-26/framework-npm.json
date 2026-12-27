@@ -1,0 +1,21 @@
+[
+  {
+    "id": "440410d3f0764c50",
+    "hash": "440410d3f0764c503cd25b6484b31b489170f514bdc5b3c28223dd954a06b3b1",
+    "domain": "frontend",
+    "date": "2026-03-26",
+    "published_at": "2026-03-26T18:45:17Z",
+    "category": "framework-npm",
+    "title": "Astro: Remote allowlist bypass via unanchored matchPathname wildcard",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-g735-7g2w-hh3f",
+    "tags": [
+      "CVE-2026-33769",
+      "low",
+      "CWE-20",
+      "CWE-183",
+      "astro"
+    ],
+    "summary": "Summary This issue concerns Astro's `remotePatterns` path enforcement for remote URLs used by server-side fetchers such as the image optimization endpoint. The path matching logic for `/*` wildcards is unanchored, so a pathname that contains the allowed prefix later in the path can still match. As a result, an attacke…"
+  }
+]

@@ -1,0 +1,19 @@
+[
+  {
+    "id": "ff60351cab2a6c4c",
+    "hash": "ff60351cab2a6c4cedc2fa563d9363bb6b486376d506706f0252a5b5e9b29a85",
+    "domain": "frontend",
+    "date": "2026-08-07",
+    "published_at": "2026-08-07T15:30:47Z",
+    "category": "xss-dom",
+    "title": "DOMPurify: IN_PLACE hook removal leaves a detached subtree executable, causing XSS",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-55q2-fjhq-7xh7",
+    "tags": [
+      "medium",
+      "CWE-79",
+      "dompurify"
+    ],
+    "summary": "Summary During `IN_PLACE` sanitization, a hook that removes an element can leave that element's detached descendants executable. A descendant image can retain its attacker-provided `onload` handler and fire after `sanitize()` returns, even though the returned root is clean and the image remains disconnected from the d…"
+  }
+]

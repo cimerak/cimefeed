@@ -1,0 +1,20 @@
+[
+  {
+    "id": "0771f66e07df9f35",
+    "hash": "0771f66e07df9f35ae99b29f43f0e8d4bdc5e4e839f9af7a9cbbb86962d92ff4",
+    "domain": "frontend",
+    "date": "2024-11-25",
+    "published_at": "2024-11-25T15:32:45Z",
+    "category": "xss-dom",
+    "title": "@sveltejs/kit has unescaped error message included on error page",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-mh2x-fcqh-fmqv",
+    "tags": [
+      "CVE-2024-53262",
+      "low",
+      "CWE-79",
+      "@sveltejs/kit"
+    ],
+    "summary": "Summary The static error.html template for errors contains placeholders that are replaced without escaping the content first. Details From https://kit.svelte.dev/docs/errors: > error.html is the page that is rendered when everything else fails. It can contain the following placeholders: %sveltekit.status% — the HTTP s…"
+  }
+]

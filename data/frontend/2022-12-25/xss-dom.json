@@ -1,0 +1,20 @@
+[
+  {
+    "id": "5f3c4f3f63143738",
+    "hash": "5f3c4f3f631437382789053f0272a4897d2cfe85725578f3bee6c61eddfa4770",
+    "domain": "frontend",
+    "date": "2022-12-25",
+    "published_at": "2022-12-25T21:30:22Z",
+    "category": "xss-dom",
+    "title": "flat vulnerable to Prototype Pollution",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-2j2x-2gpw-g8fm",
+    "tags": [
+      "CVE-2020-36632",
+      "critical",
+      "CWE-1321",
+      "flat"
+    ],
+    "summary": "flat helps flatten/unflatten nested Javascript objects. A vulnerability, which was classified as critical, was found in hughsk flat up to 5.0.0. This affects the function unflatten of the file index.js. The manipulation leads to improperly controlled modification of object prototype attributes ('prototype pollution').…"
+  }
+]

@@ -1,0 +1,21 @@
+[
+  {
+    "id": "b431e9bde01e156f",
+    "hash": "b431e9bde01e156f79ab0f6e21d89a7c80036c87a2f4b2510e956f3139c7ebc3",
+    "domain": "frontend",
+    "date": "2026-05-13",
+    "published_at": "2026-05-13T01:36:39Z",
+    "category": "xss-dom",
+    "title": "Astro: Server island encrypted parameters vulnerable to cross-component replay",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-xr5h-phrj-8vxv",
+    "tags": [
+      "CVE-2026-45028",
+      "low",
+      "CWE-79",
+      "CWE-323",
+      "astro"
+    ],
+    "summary": "Impact Astro versions prior to 6.1.10 used AES-GCM encryption to protect the confidentiality and integrity of server island props and slots parameters, but did not bind the ciphertext to its intended component or parameter type. An attacker could replay one component's encrypted props (`p`) value as another component'…"
+  }
+]

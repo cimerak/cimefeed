@@ -1,0 +1,21 @@
+[
+  {
+    "id": "7731a8e55223e363",
+    "hash": "7731a8e55223e363437b5d3df5ec0ffc77beb9415a79d0c19b45fc1ebd748d2a",
+    "domain": "frontend",
+    "date": "2026-10-09",
+    "published_at": "2026-10-09T20:56:45Z",
+    "category": "xss-dom",
+    "title": "@tinacms/web-components: `tina-markdown` writes rich-text link URLs into `href` without scheme validation, allowing stored XSS",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-c42q-qvc3-j6vg",
+    "tags": [
+      "CVE-2026-108260",
+      "high",
+      "CWE-79",
+      "CWE-83",
+      "@tinacms/web-components"
+    ],
+    "summary": "Summary ` ` renders a rich-text AST into the DOM and, for `a` nodes, assigns the node's URL straight to the anchor's `href` with no scheme check. A link authored in the CMS as `javascript:…` renders as a live `javascript:` anchor, so a visitor who clicks it executes attacker-supplied script in the site's origin. Every…"
+  }
+]

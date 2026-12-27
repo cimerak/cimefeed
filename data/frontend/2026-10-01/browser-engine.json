@@ -1,0 +1,21 @@
+[
+  {
+    "id": "a1bad15d5c41125a",
+    "hash": "a1bad15d5c41125a3b599a7d2dd51dc4c7755691c068563381395b5440abaa4c",
+    "domain": "frontend",
+    "date": "2026-10-01",
+    "published_at": "2026-10-01T15:28:07Z",
+    "category": "browser-engine",
+    "title": "vm2 sandbox escape on Node.js 26 through a stale PromiseThenLookupChain protector",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-27g9-p43v-cw3v",
+    "tags": [
+      "CVE-2026-92944",
+      "critical",
+      "CWE-693",
+      "CWE-913",
+      "vm2"
+    ],
+    "summary": "Reporter - Name or handle: `[YMsora]` - Report date: 2026-08-14 Summary The latest published vm2 release, **3.11.5**, and the current `main` branch are vulnerable to a sandbox escape when used on Node.js 26. An ordinary fulfilled Promise created by an async function can retain an attacker-controlled `constructor[Symbo…"
+  }
+]

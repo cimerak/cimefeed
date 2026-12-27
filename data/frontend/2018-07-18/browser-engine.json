@@ -1,0 +1,15 @@
+[
+  {
+    "id": "4e69c333d369fa2a",
+    "hash": "4e69c333d369fa2a4874120dffcb33d88100b6b2e16c86e44d35376a7fd9c5f1",
+    "domain": "frontend",
+    "date": "2018-07-18",
+    "published_at": "2018-07-18T22:00:00Z",
+    "category": "browser-engine",
+    "title": "Instrumenting Electron Apps for Security Testing",
+    "source": "Doyensec",
+    "url": "https://blog.doyensec.com/2018/07/19/instrumenting-electron-app.html",
+    "tags": [],
+    "summary": "Instrumenting Electron-based applications With the increasing popularity of the Electron Framework, we have created this post to summarize a few techniques which can be used to instrument an Electron-based application, change its behavior, and perform in-depth security assessments. Electron and processes The Electron…"
+  }
+]

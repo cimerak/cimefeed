@@ -1,0 +1,40 @@
+[
+  {
+    "id": "e46f723a8057903e",
+    "hash": "e46f723a8057903e168b61f1815e568b0416d25384b5c09b988808e2649b78a3",
+    "domain": "frontend",
+    "date": "2026-10-23",
+    "published_at": "2026-10-23T17:29:17Z",
+    "category": "framework-npm",
+    "title": "obsidian-tc tokens can access arbitrary configured vaults",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-84c9-qqpq-2pq5",
+    "tags": [
+      "CVE-2026-77366",
+      "critical",
+      "CWE-639",
+      "CWE-863",
+      "obsidian-tc"
+    ],
+    "summary": "Impact Tool dispatch did not check the caller-supplied `input.vault` against the caller's bound vault (`ctx.vaultId`); the folder ACL was a single global instance and the JWT carried no vault claim. As a result, **any valid token could read, write, or delete any configured vault** by passing `input.vault`, defeating m…"
+  },
+  {
+    "id": "111838907503a2ad",
+    "hash": "111838907503a2ad5373c924647f89b5dd559ac76e955d4236e7eb2d62abea57",
+    "domain": "frontend",
+    "date": "2026-10-23",
+    "published_at": "2026-10-23T15:31:39Z",
+    "category": "framework-npm",
+    "title": "@rog0x/mcp-git-tools executes arbitrary code via the resolveBaseBranch function",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-jwc4-922r-f2rw",
+    "tags": [
+      "CVE-2026-106764",
+      "high",
+      "CWE-77",
+      "CWE-94",
+      "@rog0x/mcp-git-tools"
+    ],
+    "summary": "An issue in @rog0x/mcp-git-tools 1.0.1 allows a remote attacker to execute arbitrary code via the resolveBaseBranch function."
+  }
+]

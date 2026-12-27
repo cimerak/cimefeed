@@ -1,0 +1,15 @@
+[
+  {
+    "id": "6e666e39d0c2d4fc",
+    "hash": "6e666e39d0c2d4fc20b4fec820a5a4a9218798f36b4590da57423cb323071ef1",
+    "domain": "frontend",
+    "date": "2026-11-11",
+    "published_at": "2026-11-11T14:26:01Z",
+    "category": "auth-cors-csrf",
+    "title": "Blind trust: stealing credentials through CSP",
+    "source": "PortSwigger Research",
+    "url": "https://portswigger.net/research/blind-trust-stealing-credentials-through-csp",
+    "tags": [],
+    "summary": "Content Security Policy is supposed to be the safety net that stops an HTML injection from turning into XSS. Usually it works. But sometimes it doesn't, because the policy allows-lists a domain that h"
+  }
+]

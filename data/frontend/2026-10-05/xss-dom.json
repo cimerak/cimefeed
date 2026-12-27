@@ -1,0 +1,192 @@
+[
+  {
+    "id": "01603f194db5e150",
+    "hash": "01603f194db5e150fe3017fdc3dad1d06e082a99663fee800e18d299989bb756",
+    "domain": "frontend",
+    "date": "2026-10-05",
+    "published_at": "2026-10-05T23:43:53Z",
+    "category": "xss-dom",
+    "title": "DOMPurify: IN_PLACE returns a force-removed rawtext root whose text carries attacker markup — pure HTML reparse executes",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-6688-9rhm-gjv2",
+    "tags": [
+      "low",
+      "CWE-79",
+      "dompurify"
+    ],
+    "summary": "Environment - dompurify 3.4.15 (current npm release); reproduced independently on jsdom 30.0.1 and 29.1.1 (Node.js 20.x / 26.x) - Config: `DOMPurify.sanitize(node, { IN_PLACE: true })` on a Node input; `SAFE_FOR_XML` at its default (`true`) Summary The 3.4.9 fix for the IN_PLACE detached-root class added two protectio…"
+  },
+  {
+    "id": "df65837bbbc81a7e",
+    "hash": "df65837bbbc81a7e827385714b3c7dd0da6651802ab92fe0acfabca5f06a1558",
+    "domain": "frontend",
+    "date": "2026-10-05",
+    "published_at": "2026-10-05T22:56:46Z",
+    "category": "xss-dom",
+    "title": "GraphQL Tools has prototype pollution in well-established utility function `mergeDeep`",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-7mx3-vvmw-hjmv",
+    "tags": [
+      "CVE-2026-104852",
+      "high",
+      "CWE-1321",
+      "@graphql-tools/utils"
+    ],
+    "summary": "Closed by https://github.com/ardatan/graphql-tools/pull/8423 Mitigated in Hive Gateway by https://github.com/graphql-hive/gateway/pull/2600 A client can alias fields to `constructor`, `__proto__` or `prototype` so that the response keys from two subgraphs collide on those names during result merging. Because `mergeDee…"
+  },
+  {
+    "id": "49d181c70f659f6f",
+    "hash": "49d181c70f659f6f8feb9e2ddeeb24254dcc92f22e8ba6d9a617912ba65fc21a",
+    "domain": "frontend",
+    "date": "2026-10-05",
+    "published_at": "2026-10-05T22:50:55Z",
+    "category": "xss-dom",
+    "title": "@vue/server-renderer: XSS via missing CR in attribute-name blacklist",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-g2v6-rqmx-r4w6",
+    "tags": [
+      "high",
+      "CWE-79",
+      "CWE-116",
+      "@vue/server-renderer"
+    ],
+    "summary": "Description `@vue/server-renderer` was investigated specifically because it's the one place in Vue where template rendering output becomes a real HTTP response body -- a genuine server-side trust boundary, unlike client-side rendering which only ever affects the same browser session that's already running the app's ow…"
+  },
+  {
+    "id": "addc2a323822f872",
+    "hash": "addc2a323822f872b87c74af854550b5a478a1c8f664ded37a3ba3b187b05a7a",
+    "domain": "frontend",
+    "date": "2026-10-05",
+    "published_at": "2026-10-05T22:50:01Z",
+    "category": "xss-dom",
+    "title": "Tinypool: Prototype Pollution gadget in worker options leads to Remote Code Execution",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-5gmw-xhrv-c9v3",
+    "tags": [
+      "CVE-2026-104848",
+      "critical",
+      "CWE-1321",
+      "tinypool"
+    ],
+    "summary": "`tinypool` passes worker options to `new Worker()` by reading them off a plain object whose prototype is `Object.prototype`. Options the application did not set are resolved through the prototype chain and then passed explicitly to `worker_threads.Worker`. Node core ignores `Worker` options inherited from `Object.prot…"
+  },
+  {
+    "id": "066cc531268aeb0d",
+    "hash": "066cc531268aeb0dd1b3b0e16a345ebc1749c0857fe192e3c9db4640e2837812",
+    "domain": "frontend",
+    "date": "2026-10-05",
+    "published_at": "2026-10-05T22:49:52Z",
+    "category": "xss-dom",
+    "title": "Tinypool: Prototype Pollution Gadget to RCE in run() options",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-85c8-ppgw-ccpr",
+    "tags": [
+      "CVE-2026-104849",
+      "critical",
+      "CWE-94",
+      "CWE-1321",
+      "tinypool"
+    ],
+    "summary": "`tinypool` is a fork of `piscina` and inherited the same prototype-pollution surface. When `pool.run(task, options)` is called, the `filename` option is read from the provided `options` object. If that object does not have an own `filename` property, the lookup falls through to `Object.prototype`. An attacker who can…"
+  },
+  {
+    "id": "ae6368cbdf2c02d4",
+    "hash": "ae6368cbdf2c02d4d836696578afe3451602ac16e31d74228e7a4b9247d37116",
+    "domain": "frontend",
+    "date": "2026-10-05",
+    "published_at": "2026-10-05T22:49:19Z",
+    "category": "xss-dom",
+    "title": "stream-json has a prototype pollution issue: Assembler writes this.current[this.key] on plain objects",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-mjw6-4jj6-33hc",
+    "tags": [
+      "CVE-2026-104183",
+      "medium",
+      "CWE-1321",
+      "stream-json"
+    ],
+    "summary": "Summary A prototype-pollution vulnerability in stream-json lets attacker-controlled JSON replace a parsed object's prototype. Details The streaming JSON parser (StreamValues/StreamObject/jsonc variants) writes keys via plain assignment, so a __proto__ key replaces the parsed object's prototype with attacker-controlled…"
+  },
+  {
+    "id": "31118d1c68b9a718",
+    "hash": "31118d1c68b9a71846c120ddd578021b5311a3dbcb9448936270a5114fff9f55",
+    "domain": "frontend",
+    "date": "2026-10-05",
+    "published_at": "2026-10-05T22:45:22Z",
+    "category": "xss-dom",
+    "title": "vm2: Default VM can mutate host TypedArray and ArrayBuffer intrinsics after the host-prototype pollution fix",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-3vgf-8m4q-q4qr",
+    "tags": [
+      "CVE-2026-92953",
+      "critical",
+      "CWE-913",
+      "CWE-1321",
+      "vm2"
+    ],
+    "summary": "Summary vm2's current host-intrinsic prototype protection is incomplete. The fix for `GHSA-vwrp-x96c-mhwq` blocks sandbox writes into classic host intrinsics such as `Object.prototype`, `Array.prototype`, and `Function.prototype`, but current head still lets sandbox code in a default `VM` reach and mutate host `Uint8A…"
+  },
+  {
+    "id": "8b0f447c605952ca",
+    "hash": "8b0f447c605952caaad63dd4c74fda3477dc901d111c721bf3e31adfda06908a",
+    "domain": "frontend",
+    "date": "2026-10-05",
+    "published_at": "2026-10-05T22:36:06Z",
+    "category": "xss-dom",
+    "title": "ProseMirror has a XSS vulnerability in prosemirror-view's paste handling",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-c8x8-7fp4-3x9w",
+    "tags": [
+      "CVE-2026-104847",
+      "high",
+      "CWE-79",
+      "prosemirror-view"
+    ],
+    "summary": "Impact When a user pastes attacker-provided HTML into a ProseMirror editor component, this can cause attacker-controlled JavaScript code to run in the browser window containing the editor. Patches Version 1.42.3 adds validation that prevents this attack. Workarounds No known workarounds."
+  },
+  {
+    "id": "c843a6eb54127552",
+    "hash": "c843a6eb5412755251d729eddaa077c3c92c485e86364d12d22dffa4f910ea9c",
+    "domain": "frontend",
+    "date": "2026-10-05",
+    "published_at": "2026-10-05T17:32:32Z",
+    "category": "xss-dom",
+    "title": "@orpc/zod: Prototype injection in smart coercion",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-gcgf-fh7c-8gf2",
+    "tags": [
+      "CVE-2026-103918",
+      "medium",
+      "CWE-915",
+      "CWE-1321",
+      "@orpc/zod"
+    ],
+    "summary": "Summary `ZodSmartCoercionPlugin` and `experimental_ZodSmartCoercionPlugin` mishandle object keys that name `Object.prototype` members. Both coerce request input before validation, so any client that can reach a procedure whose input schema contains an object or a record can: 1. replace the prototype of the coerced inp…"
+  },
+  {
+    "id": "5d816d3f8a919142",
+    "hash": "5d816d3f8a91914246fd941f8ebf31ffd3da6932669632f9977ced76d42a71c2",
+    "domain": "frontend",
+    "date": "2026-10-05",
+    "published_at": "2026-10-05T15:04:55Z",
+    "category": "xss-dom",
+    "title": "Smashing the token limit with overlapping fragments",
+    "source": "PortSwigger Research",
+    "url": "https://portswigger.net/research/smashing-the-token-limit",
+    "tags": [],
+    "summary": "I'm delighted to introduce Alex, my fellow swigger who I've collaborated with in the past with tools like DOM Invader. He showed me that it's possible to exfiltrate larger tokens than demonstrated in"
+  },
+  {
+    "id": "c8660f38802147fb",
+    "hash": "c8660f38802147fb4d8bc75a4d44e699c13550540fb79a74ccf4c4dc0e2f613c",
+    "domain": "frontend",
+    "date": "2026-10-05",
+    "published_at": "2026-10-05T00:00:00Z",
+    "category": "xss-dom",
+    "title": "Challenge - Not just another XSS (lab)",
+    "source": "CTBB Lab",
+    "url": "https://lab.ctbb.show/research/challenge-not-just-another-xss",
+    "tags": [],
+    "summary": "Content-Security-Policy: script-src 'none' URL : https://not-just-another-xss.chall.lab.ctbb.show/ Get Cross-Site Scripting (XSS) to pop an alert(origin) on this page, working on Chrome. That’s it, good luck. Oh, and before you go spin up your recon pipeline, please don’t because fuzzing is not needed. Try not to shar…"
+  }
+]

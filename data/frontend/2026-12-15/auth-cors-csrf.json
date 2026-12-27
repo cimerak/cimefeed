@@ -1,0 +1,20 @@
+[
+  {
+    "id": "840eefb19e45a11b",
+    "hash": "840eefb19e45a11ba3c01db964ae5afd6388b3b9cd4a67643d38be087dbede1f",
+    "domain": "frontend",
+    "date": "2026-12-15",
+    "published_at": "2026-12-15T16:28:57Z",
+    "category": "auth-cors-csrf",
+    "title": "Network AI: ApprovalInbox read endpoints expose queued action details despite configured authentication",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-m4jg-6w3q-gm86",
+    "tags": [
+      "medium",
+      "CWE-352",
+      "CWE-862",
+      "network-ai"
+    ],
+    "summary": "Summary The new `secret` / `checkAuth()` in v5.12.2 is sound, but it is wired into only the two POST mutating routes (`/approve`, `/deny`). The advisory's Recommended fix #1 (\"verify it … on the list/stats/SSE routes\") and #2 (\"Remove the hardcoded `Access-Control-Allow-Origin: *`\") were not implemented, so an operato…"
+  }
+]

@@ -1,0 +1,28 @@
+[
+  {
+    "id": "6af8be674919171a",
+    "hash": "6af8be674919171a2f43af2380e452918830ed08901ddd12c9c9f52e1977e1b0",
+    "domain": "frontend",
+    "date": "2026-10-27",
+    "published_at": "2026-10-27T14:29:26Z",
+    "category": "browser-engine",
+    "title": "Scalable Vector Grief",
+    "source": "PortSwigger Research",
+    "url": "https://portswigger.net/research/scalable-vector-grief",
+    "tags": [],
+    "summary": "I tested eight popular SVG sanitizers and bypassed six of them. In this post, I'll show you how a response header can run JavaScript in Firefox even when the response body is completely harmless XML."
+  },
+  {
+    "id": "4b134cedffabe49d",
+    "hash": "4b134cedffabe49d240ee681da3a506b8cd5c4ac96e1c0d275b5c44f280c5953",
+    "domain": "frontend",
+    "date": "2026-10-27",
+    "published_at": "2026-10-27T07:00:00Z",
+    "category": "browser-engine",
+    "title": "Fuzzers vs. AI: Comparing Fuzzilli and BigSleep on JavaScript Engines",
+    "source": "Project Zero",
+    "url": "https://projectzero.google/2026/10/fuzzing-v-AI.html",
+    "tags": [],
+    "summary": "Summary Project Zero compared two automated tools used by Google to find vulnerabilities in Chrome’s JavaScript engine, V8, on a regular basis. Fuzzilli is a generative JavaScript engine fuzzer and BigSleep is an LLM-based bug finding system. In the past six months, BigSleep found more vulnerabilities than Fuzzilli (4…"
+  }
+]

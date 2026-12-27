@@ -1,0 +1,15 @@
+[
+  {
+    "id": "cd53d5516bd93511",
+    "hash": "cd53d5516bd935113e9b28aa9382e5eb633a0299518038b8ebd5460af6d7f0ef",
+    "domain": "frontend",
+    "date": "2025-04-23",
+    "published_at": "2025-04-23T13:17:24Z",
+    "category": "framework-npm",
+    "title": "Document My Pentest: you hack, the AI writes it up!",
+    "source": "PortSwigger Research",
+    "url": "https://portswigger.net/research/document-my-pentest",
+    "tags": [],
+    "summary": "Tired of repeating yourself? Automate your web security audit trail. In this post I'll introduce a new Burp AI extension that takes the boring bits out of your pen test. Web security testing can be a"
+  }
+]

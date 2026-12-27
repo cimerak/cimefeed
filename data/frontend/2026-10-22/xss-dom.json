@@ -1,0 +1,162 @@
+[
+  {
+    "id": "1e4a0ff8f7fbc2c9",
+    "hash": "1e4a0ff8f7fbc2c9893ffb5e36105d2c3a87f8f597fdff7bf0370a70c825b851",
+    "domain": "frontend",
+    "date": "2026-10-22",
+    "published_at": "2026-10-22T16:58:00Z",
+    "category": "xss-dom",
+    "title": "Nuxt server islands render `useHeadSafe` input without sanitisation",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-xfq5-w38q-pc2x",
+    "tags": [
+      "CVE-2026-114133",
+      "medium",
+      "CWE-79",
+      "nuxt"
+    ],
+    "summary": "Impact `useHeadSafe` restricts head input to an allowlist of safe tags and attributes. For example, `bodyAttrs` is limited to `class` and `style`, event handler attributes are removed, and ` Mitigating factors - Server components are experimental. They are only active when the application defines a `.server.vue` compo…"
+  },
+  {
+    "id": "7562e9cc2d25d3f7",
+    "hash": "7562e9cc2d25d3f7fdd93ce49818451e9fc761a1b5f44fd5b7782ab1c6766d86",
+    "domain": "frontend",
+    "date": "2026-10-22",
+    "published_at": "2026-10-22T16:51:37Z",
+    "category": "xss-dom",
+    "title": "Nuxt: Incomplete fix for GHSA-934w-87qh-qr26: a `javascript:` URL prefixed with an ASCII control character executes from `<NuxtLink>` when `pages` is disabled",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-jjm6-p2m9-9w4x",
+    "tags": [
+      "CVE-2026-114130",
+      "low",
+      "CWE-79",
+      "nuxt"
+    ],
+    "summary": "Impact An application that renders ` ` with a value it does not control can be made to render an anchor whose `href` executes script in the application's origin when clicked. This is an incomplete fix for [GHSA-934w-87qh-qr26](https://github.com/nuxt/nuxt/security/advisories/GHSA-934w-87qh-qr26) (CVE-2026-53722). It o…"
+  },
+  {
+    "id": "9b168e9c9023469b",
+    "hash": "9b168e9c9023469bddd907d4f36d6aecd9d40e6703d66379894ab2930e5491c6",
+    "domain": "frontend",
+    "date": "2026-10-22",
+    "published_at": "2026-10-22T16:39:55Z",
+    "category": "xss-dom",
+    "title": "toml-node: Prototype pollution: parsing a TOML document can write to Object.prototype",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-h895-cgqg-jf52",
+    "tags": [
+      "CVE-2026-114142",
+      "high",
+      "CWE-1321",
+      "toml"
+    ],
+    "summary": "Summary CVE-2026-63376 described prototype pollution through __proto__ key-path desynchronization and was fixed in 4.1.2 by rewriting the path bookkeeping and adding an ownedContainers WeakSet. The desynchronization is still reachable, spelled with a quote character instead of a dot, and the owned-container check is n…"
+  },
+  {
+    "id": "a4804b071102a784",
+    "hash": "a4804b071102a7842ffc8bb4977ca7f894c05d4b9c2cdd6e6f8800ef23341036",
+    "domain": "frontend",
+    "date": "2026-10-22",
+    "published_at": "2026-10-22T16:30:26Z",
+    "category": "xss-dom",
+    "title": "Astro: Reflected/Stored XSS via unescaped <script>/<style> tag content in JSX/MDX rendering",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-98hj-9722-w3j8",
+    "tags": [
+      "CVE-2026-114128",
+      "medium",
+      "CWE-79",
+      "astro"
+    ],
+    "summary": "Summary Astro's JSX and MDX rendering pipeline treated string children of ` `, an attacker-controlled value containing ` ` or ` ` could terminate the element and inject arbitrary HTML and JavaScript. Other JSX expression contexts escaped dynamic strings automatically. This behavior was limited to ` ` passed to ` ` was…"
+  },
+  {
+    "id": "7216255393e9270e",
+    "hash": "7216255393e9270e7df7790ff7cf4c72821d9520c8f7d8c1ec0f0ce377a3eae9",
+    "domain": "frontend",
+    "date": "2026-10-22",
+    "published_at": "2026-10-22T16:29:28Z",
+    "category": "xss-dom",
+    "title": "Astro: Arbitrary CSS injection in Astro View Transitions",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-mpr7-6m5w-76rw",
+    "tags": [
+      "CVE-2026-114127",
+      "low",
+      "CWE-79",
+      "astro"
+    ],
+    "summary": "Summary Astro's server-side View Transition CSS generator did not keep string animation properties within their generated CSS declarations. In an application that passes attacker-controlled data into an animation property such as `duration`, a value containing CSS delimiters could terminate the declaration and rule, t…"
+  },
+  {
+    "id": "8a233db29b12e184",
+    "hash": "8a233db29b12e184b4becedbbe678dc028b323f60494f3e2aa48efe225f53853",
+    "domain": "frontend",
+    "date": "2026-10-22",
+    "published_at": "2026-10-22T16:28:31Z",
+    "category": "xss-dom",
+    "title": "GraphQL Tools: Prototype pollution in mergeIncrementalResult via non-primitive path segments",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-c4qx-w738-7hr3",
+    "tags": [
+      "CVE-2026-114604",
+      "high",
+      "CWE-1321",
+      "@graphql-tools/utils"
+    ],
+    "summary": "Report metadata | Field | Value | | --- | --- | | Package | `@graphql-tools/utils` (npm, `pkg:github/ardatan/graphql-tools`) | | Repository | https://github.com/ardatan/graphql-tools | | Component | `mergeIncrementalResult` / `setObjectKeyPath` (`packages/utils/src/mergeIncrementalResult.ts`) | | Vulnerability class |…"
+  },
+  {
+    "id": "2c344f460997a64e",
+    "hash": "2c344f460997a64e9c76ff94244854f36430090e152743b051727df199553867",
+    "domain": "frontend",
+    "date": "2026-10-22",
+    "published_at": "2026-10-22T16:25:31Z",
+    "category": "xss-dom",
+    "title": "DOMPurify SAFE_FOR_TEMPLATES bypass: split template expressions survive in attached shadow root content on DOM output modes",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-cg2g-xh64-v4q7",
+    "tags": [
+      "low",
+      "CWE-79",
+      "dompurify"
+    ],
+    "summary": "Summary When DOMPurify is configured with `SAFE_FOR_TEMPLATES: true` together with a DOM-returning mode (`RETURN_DOM: true`, `RETURN_DOM_FRAGMENT: true`, or `IN_PLACE: true`), template expressions such as `{{...}}`, `${...}`, and `<%...%>` survive sanitization inside the text content of an attached shadow root. The po…"
+  },
+  {
+    "id": "7d091de1ff262165",
+    "hash": "7d091de1ff2621650554ec49fc9e319d5bc5964bbd37ca1c94ac420077aa5a7a",
+    "domain": "frontend",
+    "date": "2026-10-22",
+    "published_at": "2026-10-22T16:24:52Z",
+    "category": "xss-dom",
+    "title": "DOMPurify IN_PLACE: hook that removes a parent or sibling leaves the detached subtree's event handlers armed (incomplete fix for GHSA-p98j-92pf-mc4p)",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-mrv2-3pqr-j5jr",
+    "tags": [
+      "low",
+      "CWE-79",
+      "CWE-693",
+      "dompurify"
+    ],
+    "summary": "Summary The 3.4.16 fix for GHSA-p98j-92pf-mc4p only covers a hook that removes the node it was called for. If an `IN_PLACE` hook removes a different node, like the current node's parent or a sibling that has not been visited yet, that subtree is never walked or neutralized. Event handlers in it stay on the elements, a…"
+  },
+  {
+    "id": "3aedc7eadeb84fe2",
+    "hash": "3aedc7eadeb84fe2d7d9cec9d7bb103dc254ba49d6f7785fa6b767c0f3121161",
+    "domain": "frontend",
+    "date": "2026-10-22",
+    "published_at": "2026-10-22T16:24:23Z",
+    "category": "xss-dom",
+    "title": "DOMPurify: SMIL attributeName=href guard is skipped when PARSER_MEDIA_TYPE is application/xhtml+xml",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-c6gr-qvv4-5v3f",
+    "tags": [
+      "low",
+      "CWE-79",
+      "dompurify"
+    ],
+    "summary": "Summary DOMPurify drops `attributeName` attributes whose value contains `href`, so an allowed ` ` or ` ` can't rewrite a link's href after sanitizing. The check compares the attribute name after `transformCaseFunc`, and that function doesn't lowercase in XHTML mode. In XHTML the attribute is spelled `attributeName`, s…"
+  }
+]

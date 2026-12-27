@@ -1,0 +1,15 @@
+[
+  {
+    "id": "18143a3724a15b53",
+    "hash": "18143a3724a15b53832b565852b7b504d9d44fb98427ac2188c5f90e79ef28fc",
+    "domain": "frontend",
+    "date": "2021-02-15",
+    "published_at": "2021-02-15T23:00:00Z",
+    "category": "browser-engine",
+    "title": "Electron APIs Misuse: An Attacker’s First Choice",
+    "source": "Doyensec",
+    "url": "https://blog.doyensec.com/2021/02/16/electron-apis-misuse.html",
+    "tags": [],
+    "summary": "ElectronJs is getting more secure every day. Context isolation and other security settings are planned to become enabled by default with the upcoming release of Electron 12 stable, seemingly ending the somewhat deserved reputation of a systemically insecure framework. Seeing such significant and tangible progress make…"
+  }
+]

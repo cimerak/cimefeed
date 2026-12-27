@@ -1,0 +1,116 @@
+[
+  {
+    "id": "f1fca211e6105203",
+    "hash": "f1fca211e61052039432b4501969c3349663b7425c2ba6f40e6ac344d1a4fe6a",
+    "domain": "frontend",
+    "date": "2026-05-14",
+    "published_at": "2026-05-14T20:29:59Z",
+    "category": "framework-npm",
+    "title": "Electerm Local code through electerm's single-instance socket",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-7p5m-v798-f8vv",
+    "tags": [
+      "CVE-2026-45353",
+      "critical",
+      "CWE-94",
+      "CWE-732",
+      "CWE-940",
+      "electerm"
+    ],
+    "summary": "Impact _Local code execution without UI interaction: any same-user process can send a JSON payload to electerm's single-instance socket/pipe, causing the app to create tabs and potentially spawn attacker-controlled local processes. Affects electerm single-instance installs on the machine._ Patches - https://github.com…"
+  },
+  {
+    "id": "9ca095c65e8fc7f6",
+    "hash": "9ca095c65e8fc7f6abdac507fa007650a23d85fdfb9e3f9410b87e3428ca8689",
+    "domain": "frontend",
+    "date": "2026-05-14",
+    "published_at": "2026-05-14T20:29:33Z",
+    "category": "framework-npm",
+    "title": "DeepSeek TUI: run_tests Tool Enables RCE via Malicious Repository Without Approval",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-wx44-2q6h-j6p8",
+    "tags": [
+      "CVE-2026-45311",
+      "critical",
+      "CWE-94",
+      "deepseek-tui",
+      "deepseek-tui-cli"
+    ],
+    "summary": "Summary The `run_tests` tool executes `cargo test` in the workspace with `ApprovalRequirement::Auto`, meaning it runs without any user approval prompt. The source code explicitly states this design choice: fn approval_requirement(&self) -> ApprovalRequirement { // Tests are encouraged, so avoid gating them behind appr…"
+  },
+  {
+    "id": "0bb349128a4223a3",
+    "hash": "0bb349128a4223a337202c27869134fa6320c4d49f5201af193633f52b6aaeac",
+    "domain": "frontend",
+    "date": "2026-05-14",
+    "published_at": "2026-05-14T20:29:05Z",
+    "category": "framework-npm",
+    "title": "Svelte: ReDoS in `<svelte:element>` Tag Validation",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-9rmh-mm8f-r9h6",
+    "tags": [
+      "CVE-2026-42567",
+      "medium",
+      "CWE-1333",
+      "svelte"
+    ],
+    "summary": "An internal regex in the Svelte runtime can take exponential time to test in ` `. You are only vulnerable to this if you allow tags of unconstrained length. If your application only allows a predetermined list of tags or trims their length before passing them to `svelte:element`, you are safe."
+  },
+  {
+    "id": "864e09e7384fcf79",
+    "hash": "864e09e7384fcf79aad91b2033342ad71e0566f2c01e041b5be522e583aee333",
+    "domain": "frontend",
+    "date": "2026-05-14",
+    "published_at": "2026-05-14T20:15:42Z",
+    "category": "framework-npm",
+    "title": "Electerm: Importing unsafe bookmark data could lead to unsafe operation when clicking local type bookmark",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-jgg9-rw32-44pj",
+    "tags": [
+      "CVE-2026-45058",
+      "critical",
+      "CWE-94",
+      "CWE-345",
+      "CWE-494",
+      "CWE-915",
+      "electerm"
+    ],
+    "summary": "Impact _Persistent local-pty code execution via imported bookmarks or compromised sync targets. Affects users who import bookmark JSON files or who have electerm sync configured (gist/WebDAV). The attacker can inject `exec*` fields or global config to cause remote code to run when a bookmark is opened or when sync is…"
+  },
+  {
+    "id": "fd7eb26decff34e3",
+    "hash": "fd7eb26decff34e32f8b6b5865ec6c0d427901fef27020993144446653293093",
+    "domain": "frontend",
+    "date": "2026-05-14",
+    "published_at": "2026-05-14T16:17:35Z",
+    "category": "framework-npm",
+    "title": "n8n Has an Arbitrary File Read via Git Node",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-57g9-58c2-xjg3",
+    "tags": [
+      "CVE-2026-44790",
+      "critical",
+      "CWE-88",
+      "n8n"
+    ],
+    "summary": "Impact An authenticated user with permission to create or modify workflows could inject CLI flags on the Git node's Push operation allowing an attacker to read arbitrary files from the n8n server potentially leading to full compromise. Patches The issue has been fixed in n8n versions 1.123.43, 2.20.7, and 2.22.1. User…"
+  },
+  {
+    "id": "e861762b76c6efee",
+    "hash": "e861762b76c6efee3dd87d602a026182877b487277fc813e98b38bc76e7797dc",
+    "domain": "frontend",
+    "date": "2026-05-14",
+    "published_at": "2026-05-14T14:57:53Z",
+    "category": "framework-npm",
+    "title": "FlowiseAI: Authenticated Host RCE via POST /api/v1/node-custom-function and NodeVM Sandbox Escape",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-9rvc-vf7m-pgm2",
+    "tags": [
+      "CVE-2026-46442",
+      "critical",
+      "CWE-94",
+      "flowise"
+    ],
+    "summary": "Summary `POST /api/v1/node-custom-function` lacks route-level authorization, allowing any authenticated user or API key to submit arbitrary JavaScript to the `Custom JS Function` node. When `E2B_APIKEY` is not configured — the common deployment case — Flowise executes this code inside a `NodeVM` sandbox. This sandbox…"
+  }
+]

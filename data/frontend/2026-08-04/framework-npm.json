@@ -1,0 +1,155 @@
+[
+  {
+    "id": "ae5f9c798b6e5a10",
+    "hash": "ae5f9c798b6e5a1083c719cbd66e7761a101598c5b19e8308a05c9a9eeaa6eb2",
+    "domain": "frontend",
+    "date": "2026-08-04",
+    "published_at": "2026-08-04T19:29:26Z",
+    "category": "framework-npm",
+    "title": "Flowise: CSV Agent Prompt Injection Remote Code Execution Vulnerability",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-5xvg-pmgg-3mxr",
+    "tags": [
+      "CVE-2026-70477",
+      "critical",
+      "CWE-94",
+      "flowise",
+      "flowise-components"
+    ],
+    "summary": "-- ABSTRACT ------------------------------------- Trend Micro's Zero Day Initiative has identified a vulnerability affecting the following products: Flowise - Flowise -- VULNERABILITY DETAILS ------------------------ * Version tested: 3.1.1 * Installer file: https://github.com/FlowiseAI/Flowise (npm install flowise@3.…"
+  },
+  {
+    "id": "33d73c405437cc61",
+    "hash": "33d73c405437cc61a0a6b5019cace20feac3c4ad47a51e31d182e73557d361b8",
+    "domain": "frontend",
+    "date": "2026-08-04",
+    "published_at": "2026-08-04T17:43:48Z",
+    "category": "framework-npm",
+    "title": "Flowise: RCE via CSVAgent csvFile data URI base64 segment is interpolated into Python source without validation",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-4j8x-x6v7-w9rq",
+    "tags": [
+      "CVE-2026-69264",
+      "critical",
+      "CWE-94",
+      "CWE-95",
+      "flowise",
+      "flowise-components"
+    ],
+    "summary": "Summary Flowise's `CSVAgent` interpolates an attacker-controlled segment of the `csvFile` data URI directly into a Python source-code template that is then executed by Pyodide. Because Pyodide is loaded with the default `js` bridge to `globalThis` (which on Node.js exposes `eval` and dynamic `import()`), the attacker…"
+  },
+  {
+    "id": "19740cde1d3ff351",
+    "hash": "19740cde1d3ff35133896f2c522c11cc05dfec7d8d063314471d82a94e5a6c59",
+    "domain": "frontend",
+    "date": "2026-08-04",
+    "published_at": "2026-08-04T17:31:09Z",
+    "category": "framework-npm",
+    "title": "Flowise: Pyodide validator Unicode homoglyph bypass leads to RCE",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-52fh-8v99-63c2",
+    "tags": [
+      "CVE-2026-70470",
+      "critical",
+      "CWE-184",
+      "flowise",
+      "flowise-components"
+    ],
+    "summary": "Summary The validatePythonCodeForDataFrame blacklist in packages/components/src/pythonCodeValidator.ts can be bypassed with Unicode homoglyph identifiers, allowing arbitrary Python execution inside Pyodide and full OS command execution on the Flowise host via Pyodide's js module interop. This reopens the RCE paths pat…"
+  },
+  {
+    "id": "0e05c246e6305b36",
+    "hash": "0e05c246e6305b36e1cdf0dbd7fb4a2498824b994e2028b4fb8c3402bfdc1d7b",
+    "domain": "frontend",
+    "date": "2026-08-04",
+    "published_at": "2026-08-04T16:05:10Z",
+    "category": "framework-npm",
+    "title": "Flowise RCE via SQLite Record Manager Node",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-x3hf-7cj6-3r4m",
+    "tags": [
+      "CVE-2026-69259",
+      "critical",
+      "CWE-94",
+      "flowise",
+      "flowise-components"
+    ],
+    "summary": "============================================================================= Security Advisory elttam Topic: Flowise RCE via SQLite Record Manager Node Module: FlowiseAI/Flowise Disclosed: 24-Apr-2026 Credits: Alex Brown Affects: `FlowiseAI/Flowise 3.1.2` I. Background Flowise AI is an open-source, low-code platform…"
+  },
+  {
+    "id": "d3f44f69be293b40",
+    "hash": "d3f44f69be293b400e25bb8129fb6bc36262ac5c080e810872c05a3c0bc4121e",
+    "domain": "frontend",
+    "date": "2026-08-04",
+    "published_at": "2026-08-04T15:46:20Z",
+    "category": "framework-npm",
+    "title": "Flowise: Remote Code Execution Vulnerability in CSVAgent",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-x6vm-w76m-8j7g",
+    "tags": [
+      "CVE-2026-69256",
+      "critical",
+      "CWE-94",
+      "flowise-components",
+      "flowise"
+    ],
+    "summary": "Summary The CSVAgent node was observed to allow users to write Python code which gets executed via `pyodide`. The original intent was to allow users to utilise the `pandas` library for CSV processing. Although there is a denylist that checks for dangerous Python constructs from being passed in, `pandas` has a `read_pi…"
+  },
+  {
+    "id": "6a13f301bf732c19",
+    "hash": "6a13f301bf732c19738f3545dba2f50928c1b9af44d4a1d6457b11c772cc2036",
+    "domain": "frontend",
+    "date": "2026-08-04",
+    "published_at": "2026-08-04T15:40:28Z",
+    "category": "framework-npm",
+    "title": "Flowise: CSV Agent Remote Code Execution via Pyodide Code Injection — Root Shell Verified",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-vmv7-4m6c-3cg5",
+    "tags": [
+      "CVE-2026-69255",
+      "critical",
+      "CWE-94",
+      "flowise",
+      "flowise-components"
+    ],
+    "summary": "UPDATE 2026-05-20: Full RCE as root VERIFIED **This is not theoretical — a Meterpreter reverse shell session as root has been established on Flowise 3.1.2.** Verified Exploit Chain 1. Python code injection via `base64_string = \"${base64String}\"` (CSVAgent.ts line 161) 2. Pyodide `js` bridge provides access to the host…"
+  },
+  {
+    "id": "e75eca3fd77d104c",
+    "hash": "e75eca3fd77d104cf42b22d6b1d77a8aef275167939b49a350a675cf0e8d42cd",
+    "domain": "frontend",
+    "date": "2026-08-04",
+    "published_at": "2026-08-04T15:13:33Z",
+    "category": "framework-npm",
+    "title": "Flowise Sandbox Escape to RCE",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-wg86-r78f-74mp",
+    "tags": [
+      "CVE-2026-69253",
+      "critical",
+      "CWE-95",
+      "flowise",
+      "flowise-components"
+    ],
+    "summary": "============================================================================= Security Advisory elttam Topic: Flowise JavaScript Sandbox Escape Module: FlowiseAI/Flowise, FlowiseAI/nodevm Disclosed: 11-Apr-2026 Credits: Luke Jahnke and Alex Brown Affects: `FlowiseAI/Flowise 3.1.1`, `FlowiseAI/nodevm 3.9.25` I. Backgro…"
+  },
+  {
+    "id": "f46ee29955a88ca3",
+    "hash": "f46ee29955a88ca39ff7d480031ccad157f5109c1a7777347d92cef15f149e95",
+    "domain": "frontend",
+    "date": "2026-08-04",
+    "published_at": "2026-08-04T14:28:04Z",
+    "category": "framework-npm",
+    "title": "Flowise RCE via TypeORM DataSource",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-g32j-mmxr-gfq5",
+    "tags": [
+      "CVE-2026-69251",
+      "critical",
+      "CWE-94",
+      "flowise",
+      "flowise-components"
+    ],
+    "summary": "============================================================================= Security Advisory elttam Topic: Flowise RCE via TypeORM DataSource Module: FlowiseAI/Flowise Disclosed: 15-Apr-2026 Credits: Alex Brown Affects: `FlowiseAI/Flowise 3.1.2` I. Background Flowise AI is an open-source, low-code platform for buil…"
+  }
+]

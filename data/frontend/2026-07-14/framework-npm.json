@@ -1,0 +1,56 @@
+[
+  {
+    "id": "8c71f69b22184413",
+    "hash": "8c71f69b22184413bccfce26d0eb39911ddf911aefa2d81fcdbdc31d38c5e6ad",
+    "domain": "frontend",
+    "date": "2026-07-14",
+    "published_at": "2026-07-14T19:52:41Z",
+    "category": "framework-npm",
+    "title": "TidGi Desktop Remote Code Execution via Malicious TiddlyWiki Repository Import — Tiddler Startup Module Auto-Execution",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-9hc2-hjx8-q6pv",
+    "tags": [
+      "critical",
+      "CWE-94",
+      "tidgi"
+    ],
+    "summary": "Description TidGi Desktop through 0.13.0 contains a critical remote code execution vulnerability exploitable via a single Git repository import. The vulnerability leverages TiddlyWiki's module system, which automatically discovers and executes JavaScript code embedded in `.tid` files placed in the wiki's `tiddlers/` d…"
+  },
+  {
+    "id": "54cb6587a9c6e3b2",
+    "hash": "54cb6587a9c6e3b225e3cf8482bedeb6fa4d0d74c64f8c0329d04dc52e3569d4",
+    "domain": "frontend",
+    "date": "2026-07-14",
+    "published_at": "2026-07-14T19:07:14Z",
+    "category": "framework-npm",
+    "title": "n8n-MCP: Cross-tenant access to workflow version backups in multi-tenant HTTP deployments",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-j6r7-6fhx-77wx",
+    "tags": [
+      "CVE-2026-54052",
+      "critical",
+      "CWE-639",
+      "CWE-862",
+      "n8n-mcp"
+    ],
+    "summary": "Impact In multi-tenant HTTP deployments — where a single n8n-mcp server serves several tenants — the locally stored workflow version history (the automatic backups taken before workflow updates) was not isolated per tenant. An authenticated tenant could read workflow version snapshots belonging to other tenants, and c…"
+  },
+  {
+    "id": "4af228645872ddec",
+    "hash": "4af228645872ddec2954fe0a4753ab4590785aeb9da0cd43b8335c8db8252e31",
+    "domain": "frontend",
+    "date": "2026-07-14",
+    "published_at": "2026-07-14T03:31:35Z",
+    "category": "framework-npm",
+    "title": "SAP Approuter Vulnerable to HTTP Request Smuggling",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-8m85-wqg7-c529",
+    "tags": [
+      "CVE-2026-27690",
+      "critical",
+      "CWE-444",
+      "@sap/approuter"
+    ],
+    "summary": "Due to an HTTP Request Smuggling vulnerability in SAP Approuter, an unauthenticated attacker could send a specially crafted HTTP request that leads to request-response desynchronization. This could result in the exposure of user responses and cause the system to become unavailable. This leads to a high impact on confi…"
+  }
+]

@@ -1,0 +1,15 @@
+[
+  {
+    "id": "653b7a0103e6efc0",
+    "hash": "653b7a0103e6efc0a8af35f1d15384f11696e42f4e5d436d5059d1fd0c4ff701",
+    "domain": "frontend",
+    "date": "2026-12-20",
+    "published_at": "2026-12-20T11:53:04Z",
+    "category": "xss-dom",
+    "title": "DOMPurify 3.5.2",
+    "source": "DOMPurify Releases",
+    "url": "https://github.com/cure53/DOMPurify/releases/tag/3.5.2",
+    "tags": [],
+    "summary": "Changelog Fixed a SAFE_FOR_TEMPLATES bypass where table content could join text fragments, thanks @AndriGitDev Fixed FORCE_BODY dropping the <head> when combined with WHOLE_DOCUMENT Fixed FORCE_BODY removing the first child of a body node passed in Fixed nested shadow roots being sanitized repeatedly instead of once e…"
+  }
+]

@@ -1,0 +1,21 @@
+[
+  {
+    "id": "773b4a82738a65ee",
+    "hash": "773b4a82738a65eec86359b15c61933679ac157b04893cfa11acbff16f77c102",
+    "domain": "frontend",
+    "date": "2026-11-23",
+    "published_at": "2026-11-23T20:53:00Z",
+    "category": "xss-dom",
+    "title": "i18next deepExtend recurses into inherited built-ins, allowing corruption of shared built-in objects (DoS)",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-6jcc-5g8w-32mx",
+    "tags": [
+      "CVE-2026-63402",
+      "medium",
+      "CWE-471",
+      "CWE-1321",
+      "i18next"
+    ],
+    "summary": "Summary `deepExtend` in `src/utils.js` (reached via the public `addResourceBundle(lng, ns, data, deep, overwrite)` API) checked key existence with the `in` operator, which walks the prototype chain. A source key matching an inherited built-in (e.g. `hasOwnProperty`, `toString`, `valueOf`) therefore caused the function…"
+  }
+]

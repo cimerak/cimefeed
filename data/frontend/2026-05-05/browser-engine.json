@@ -1,0 +1,39 @@
+[
+  {
+    "id": "dfaac22a6e3135a7",
+    "hash": "dfaac22a6e3135a7e53ffffa53eb27b050f8727763a48461dc62b0868a9c0e66",
+    "domain": "frontend",
+    "date": "2026-05-05",
+    "published_at": "2026-05-05T16:44:16Z",
+    "category": "browser-engine",
+    "title": "VM2 Has a WASM Sandbox Escape",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-ffh4-j6h5-pg66",
+    "tags": [
+      "CVE-2026-26956",
+      "critical",
+      "CWE-94",
+      "CWE-693",
+      "vm2"
+    ],
+    "summary": "Summary Full sandbox escape with arbitrary code execution. Attacker code inside `VM.run()` obtains host process object and runs host commands with zero host cooperation. Details **Confirmed on:** vm2 3.10.4, Node.js v25.6.1 (x64 Linux) **Trigger:** Attacker-controlled code passed to `VM.run()` **Requires:** Node.js ve…"
+  },
+  {
+    "id": "14d83a3d46467963",
+    "hash": "14d83a3d46467963ff5343aa304d3c394cb49352ca25a4e3123792e1c8049142",
+    "domain": "frontend",
+    "date": "2026-05-05",
+    "published_at": "2026-05-05T00:34:32Z",
+    "category": "browser-engine",
+    "title": "Axios: unbounded recursion in toFormData causes DoS via deeply nested request data",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-62hf-57xw-28j9",
+    "tags": [
+      "CVE-2026-42039",
+      "medium",
+      "CWE-674",
+      "axios"
+    ],
+    "summary": "Summary toFormData recursively walks nested objects with no depth limit, so a deeply nested value passed as request data crashes the Node.js process with a RangeError. Details lib/helpers/toFormData.js:210 defines an inner `build(value, path)` that recurses into every object/array child (line 225: `build(el, path ? pa…"
+  }
+]

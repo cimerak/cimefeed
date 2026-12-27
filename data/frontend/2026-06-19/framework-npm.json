@@ -1,0 +1,20 @@
+[
+  {
+    "id": "f89970dd381ba1ee",
+    "hash": "f89970dd381ba1eecef74147887d8792c45eef016cac25e411aa3c46d9943891",
+    "domain": "frontend",
+    "date": "2026-06-19",
+    "published_at": "2026-06-19T13:35:05Z",
+    "category": "framework-npm",
+    "title": "Network-AI: Improper Neutralization of Special Elements used in an OS Command",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-qw6v-5fcf-5666",
+    "tags": [
+      "CVE-2026-54051",
+      "critical",
+      "CWE-78",
+      "network-ai"
+    ],
+    "summary": "Summary The agent sandbox gates shell commands behind an allowlist (`SandboxPolicy.isCommandAllowed`), which THREAT_MODEL.md calls the main control against a compromised agent (Adversary 3.2). The allowlist glob-matches the whole command string, but `ShellExecutor` runs that string through `/bin/sh -c`. So any wildcar…"
+  }
+]

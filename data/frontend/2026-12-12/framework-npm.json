@@ -1,0 +1,15 @@
+[
+  {
+    "id": "8527323b3e8551f3",
+    "hash": "8527323b3e8551f3efe73630ddd6a87d42f70d6d935c8d28e8d77a3d7fd011da",
+    "domain": "frontend",
+    "date": "2026-12-12",
+    "published_at": "2026-12-12T17:00:00Z",
+    "category": "framework-npm",
+    "title": "Pwned as intended: weaponizing documentation at scale",
+    "source": "PortSwigger Research",
+    "url": "https://portswigger.net/research/pwned-as-intended",
+    "tags": [],
+    "summary": "TLDR This research uncovers a series of common infrastructure misconfigurations that lead to severe security vulnerabilities: authentication bypass through Akamai Pragma variable disclosure, platform-"
+  }
+]

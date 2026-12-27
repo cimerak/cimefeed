@@ -1,0 +1,147 @@
+[
+  {
+    "id": "9f84d23e6a6efab2",
+    "hash": "9f84d23e6a6efab204367e3fe7d3eaa5cd3b38daa14b8aac8b002fe459d2f106",
+    "domain": "frontend",
+    "date": "2022-02-10",
+    "published_at": "2022-02-10T23:48:06Z",
+    "category": "framework-npm",
+    "title": "OS Command Injection in install-package",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-6m4r-m3gc-h4r5",
+    "tags": [
+      "CVE-2020-7629",
+      "critical",
+      "CWE-78",
+      "install-package"
+    ],
+    "summary": "install-package through 0.4.0 is vulnerable to Command Injection. It allows execution of arbitrary commands via the options argument."
+  },
+  {
+    "id": "f6f0a6990332c3ae",
+    "hash": "f6f0a6990332c3aec0ab193e5dc68769b3502f1e873c43e5405e86d9d0276b03",
+    "domain": "frontend",
+    "date": "2022-02-10",
+    "published_at": "2022-02-10T23:47:47Z",
+    "category": "framework-npm",
+    "title": "OS Command Injection in git-add-remote",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-h9v8-rm3m-5h5f",
+    "tags": [
+      "CVE-2020-7630",
+      "critical",
+      "CWE-78",
+      "git-add-remote"
+    ],
+    "summary": "git-add-remote through 1.0.0 is vulnerable to Command Injection. It allows execution of arbitrary commands via the name argument."
+  },
+  {
+    "id": "b4ecb240179f4497",
+    "hash": "b4ecb240179f449724e304225ed8d60197e01618411cd99e51732ff9e912696a",
+    "domain": "frontend",
+    "date": "2022-02-10",
+    "published_at": "2022-02-10T23:46:11Z",
+    "category": "framework-npm",
+    "title": "OS Command Injection in node-key-sender",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-4xrw-wvmq-8jmh",
+    "tags": [
+      "CVE-2020-7627",
+      "critical",
+      "CWE-78",
+      "node-key-sender"
+    ],
+    "summary": "node-key-sender through 1.0.11 is vulnerable to Command Injection. It allows execution of arbitrary commands via the 'arrParams' argument in the 'execute()' function."
+  },
+  {
+    "id": "59c591f6959ce5ad",
+    "hash": "59c591f6959ce5adbde24723cca41995f15dbb165ad7bdb351882779dab80c1d",
+    "domain": "frontend",
+    "date": "2022-02-10",
+    "published_at": "2022-02-10T23:45:28Z",
+    "category": "framework-npm",
+    "title": "Injection in op-browser",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-3hq6-rmv7-39vh",
+    "tags": [
+      "CVE-2020-7625",
+      "critical",
+      "CWE-78",
+      "op-browser"
+    ],
+    "summary": "op-browser through 1.0.9 is vulnerable to Command Injection. It allows execution of arbitrary commands via the url function."
+  },
+  {
+    "id": "7083691f534d2666",
+    "hash": "7083691f534d2666990dedaa29c6e9373dd73020d973c1cfb72e8935d01727c5",
+    "domain": "frontend",
+    "date": "2022-02-10",
+    "published_at": "2022-02-10T23:42:58Z",
+    "category": "framework-npm",
+    "title": "karma-mojo enables OS Command Injection",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-pf8j-vhg8-xmc3",
+    "tags": [
+      "CVE-2020-7626",
+      "critical",
+      "CWE-78",
+      "karma-mojo"
+    ],
+    "summary": "karma-mojo through 1.0.1 is vulnerable to Command Injection. It allows execution of arbitrary commands via the config argument."
+  },
+  {
+    "id": "f1871e9ad2f1c6a7",
+    "hash": "f1871e9ad2f1c6a735a5f1e449fa8fd5fd365420204c032a3164b8cc2de58743",
+    "domain": "frontend",
+    "date": "2022-02-10",
+    "published_at": "2022-02-10T23:37:22Z",
+    "category": "framework-npm",
+    "title": "OS Command Injection in jscover",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-c5hm-xc74-pqrg",
+    "tags": [
+      "CVE-2020-7623",
+      "critical",
+      "CWE-78",
+      "jscover"
+    ],
+    "summary": "jscover through 1.0.0 is vulnerable to Command Injection. It allows execution of arbitrary command via the source argument."
+  },
+  {
+    "id": "4e324d7841ce64e2",
+    "hash": "4e324d7841ce64e28f93a3d5b42f3949e83b1c2c7afa4e1eca13db92f41e60c6",
+    "domain": "frontend",
+    "date": "2022-02-10",
+    "published_at": "2022-02-10T23:36:54Z",
+    "category": "framework-npm",
+    "title": "OS Command Injection in strong-nginx-controller",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-4v9w-pvwr-38h3",
+    "tags": [
+      "CVE-2020-7621",
+      "critical",
+      "CWE-78",
+      "strong-nginx-controller"
+    ],
+    "summary": "strong-nginx-controller through 1.0.2 is vulnerable to Command Injection. It allows execution of arbitrary command as part of the '_nginxCmd()' function."
+  },
+  {
+    "id": "ad7bf12aca4f0499",
+    "hash": "ad7bf12aca4f0499b41c1271508c41ae8b81f840cdc2675bd0e6d5ad61074e11",
+    "domain": "frontend",
+    "date": "2022-02-10",
+    "published_at": "2022-02-10T20:20:31Z",
+    "category": "framework-npm",
+    "title": "OS Command Injection and Command Injection in kill-port-process",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-xp4x-j9vh-c3wf",
+    "tags": [
+      "CVE-2019-15609",
+      "critical",
+      "CWE-77",
+      "CWE-78",
+      "kill-port-process"
+    ],
+    "summary": "The kill-port-process package prior to version 2.2.0 is vulnerable to a Command Injection."
+  }
+]

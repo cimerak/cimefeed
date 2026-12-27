@@ -1,0 +1,95 @@
+[
+  {
+    "id": "6eb6518b4a5fc182",
+    "hash": "6eb6518b4a5fc182fa303455f4ca70dd47a19d60fb00fcfbd2c50de9b4295633",
+    "domain": "frontend",
+    "date": "2026-10-20",
+    "published_at": "2026-10-20T18:21:19Z",
+    "category": "xss-dom",
+    "title": "ApostropheCMS sanitize-html: SMIL animation namespace-prefix bypass allows javascript: URI injection (XSS)",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-374f-7chj-9948",
+    "tags": [
+      "CVE-2026-113657",
+      "low",
+      "CWE-79",
+      "sanitize-html"
+    ],
+    "summary": "Summary sanitize-html 2.17.7 introduced `animatesUrlAttribute()` to block SVG animation elements (`animate`, `animateColor`, `animateMotion`, `animateTransform`, `set`) when their `attributeName` targets a URL sink like `href`. However, this check is bypassed when the animation element uses a namespace prefix (e.g., `…"
+  },
+  {
+    "id": "bdc7172d54fa1616",
+    "hash": "bdc7172d54fa1616b607ec743076dda0afca10e522ca405b2a0761c6afdae684",
+    "domain": "frontend",
+    "date": "2026-10-20",
+    "published_at": "2026-10-20T18:18:49Z",
+    "category": "xss-dom",
+    "title": "ApostropheCMS: Client-side Prototype Pollution in apos.http.parseQuery leading to DOM-based XSS against authenticated users",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-m2m5-rw3w-cwmj",
+    "tags": [
+      "CVE-2026-113659",
+      "medium",
+      "CWE-79",
+      "CWE-1321",
+      "apostrophe"
+    ],
+    "summary": "Summary The client-side helper `apos.http.parseQuery()` in ApostropheCMS builds a nested object from a URL query string without sanitizing the keys `__proto__`, `constructor`, or `prototype`. Parsing an attacker-controlled query string therefore writes arbitrary properties onto `Object.prototype` (client-side prototyp…"
+  },
+  {
+    "id": "ffe0fd00b77e1a49",
+    "hash": "ffe0fd00b77e1a4997ecebbdd2a0d84a8c9059a5e840a7c935448bb2432516f1",
+    "domain": "frontend",
+    "date": "2026-10-20",
+    "published_at": "2026-10-20T18:15:33Z",
+    "category": "xss-dom",
+    "title": "ApostropheCMS: Incomplete CVE-2026-53606: `meta http-equiv=refresh` `content` still ships `javascript:` / `data:` URLs",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-cv27-6wvh-8x7j",
+    "tags": [
+      "CVE-2026-113661",
+      "medium",
+      "CWE-79",
+      "sanitize-html"
+    ],
+    "summary": "Summary CVE-2026-53606 expanded `allowedSchemesAppliedToAttributes` so named URL attributes (`action`, `formaction`, `data`, `poster`, `background`, later `ping`, `xlink:href`, …) go through `naughtyHref()`. A **URL nested inside `meta` `content`** (`http-equiv=refresh`) is not an attribute name on that list, so the e…"
+  },
+  {
+    "id": "49c6858da96fe0e9",
+    "hash": "49c6858da96fe0e93264180ec81babb4b2e884a7002886d614654a8812fe82a3",
+    "domain": "frontend",
+    "date": "2026-10-20",
+    "published_at": "2026-10-20T18:03:50Z",
+    "category": "xss-dom",
+    "title": "ApostropheCMS: Authenticated projection-exclusion prototype-member deletion in @apostrophecms/db-connect causes process-wide denial of service",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-j5rq-xfvr-p969",
+    "tags": [
+      "CVE-2026-113666",
+      "high",
+      "CWE-400",
+      "CWE-1321",
+      "@apostrophecms/db-connect",
+      "apostrophe"
+    ],
+    "summary": "Summary `@apostrophecms/db-connect` ships an in-memory MongoDB emulation used by its SQLite, PostgreSQL, and multipostgres adapters. Its `unsetNestedField` helper walks an attacker-controlled dotted field path with no segment validation and calls `delete` on the resolved property. A low-privileged authenticated user (…"
+  },
+  {
+    "id": "1c7d5bea5f30ee1a",
+    "hash": "1c7d5bea5f30ee1a7a39ac2c36f7ec63f01ed59dabe1efcbacfc7290d6879bc5",
+    "domain": "frontend",
+    "date": "2026-10-20",
+    "published_at": "2026-10-20T18:03:22Z",
+    "category": "xss-dom",
+    "title": "ApostropheCMS sanitize-html: nonTextTags discard region ends early on an implied close, letting <noscript> content render",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-x3q4-9hxx-gx8m",
+    "tags": [
+      "CVE-2026-113654",
+      "medium",
+      "CWE-79",
+      "sanitize-html"
+    ],
+    "summary": "Summary `sanitize-html` discards the *content* of every element in `nonTextTags`. It delimits that region using htmlparser2's close events, and ignores the `isImplied` flag htmlparser2 passes it. Closing a still-open **ancestor** from inside a ` ` makes htmlparser2 unwind its stack past the `noscript`; the synthetic i…"
+  }
+]

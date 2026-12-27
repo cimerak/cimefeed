@@ -1,0 +1,15 @@
+[
+  {
+    "id": "f392532bd3a108d9",
+    "hash": "f392532bd3a108d930884315fbe310a3813a24e4350a30c76d8294db96186f63",
+    "domain": "frontend",
+    "date": "2025-01-22",
+    "published_at": "2025-01-22T14:45:11Z",
+    "category": "framework-npm",
+    "title": "Stealing HttpOnly cookies with the cookie sandwich technique",
+    "source": "PortSwigger Research",
+    "url": "https://portswigger.net/research/stealing-httponly-cookies-with-the-cookie-sandwich-technique",
+    "tags": [],
+    "summary": "In this post, I will introduce the \"cookie sandwich\" technique which lets you bypass the HttpOnly flag on certain servers. This research follows on from Bypassing WAFs with the phantom $Version cookie"
+  }
+]

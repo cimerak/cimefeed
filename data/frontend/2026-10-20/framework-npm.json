@@ -1,0 +1,101 @@
+[
+  {
+    "id": "d9f2cbac2ad8cbbc",
+    "hash": "d9f2cbac2ad8cbbc6c658bf94ce8a4426e5c85bdd56737d90f597db308191d65",
+    "domain": "frontend",
+    "date": "2026-10-20",
+    "published_at": "2026-10-20T20:37:57Z",
+    "category": "framework-npm",
+    "title": "@angular/common: XSRF Token Leakage via URL Parsing Discrepancy in Angular HTTP Client (Incomplete fix for CVE-2025-66035)",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-jfgx-762w-99vr",
+    "tags": [
+      "CVE-2026-111753",
+      "medium",
+      "CWE-201",
+      "CWE-359",
+      "@angular/common"
+    ],
+    "summary": "An incomplete fix for [GHSA-58c5-g7wp-6w37](https://github.com/angular/angular/security/advisories/GHSA-58c5-g7wp-6w37) (`CVE-2025-66035`) in `@angular/common`'s HTTP Client (`HttpClient`) allows Cross-Site Request Forgery (XSRF) tokens to be leaked to attacker-controlled cross-origin domains when requests use URLs th…"
+  },
+  {
+    "id": "fda2386546661b4a",
+    "hash": "fda2386546661b4a0dd2faf3aceed900ba3f1ffcbcec98126efacf2d1126efb1",
+    "domain": "frontend",
+    "date": "2026-10-20",
+    "published_at": "2026-10-20T19:51:52Z",
+    "category": "framework-npm",
+    "title": "launch-editor: Editor CLI flag misinterpretation causing arbitrary command execution for some editors",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-r825-w8mm-5pxw",
+    "tags": [
+      "CVE-2026-112944",
+      "medium",
+      "CWE-88",
+      "launch-editor",
+      "vite",
+      "vite-plus"
+    ],
+    "summary": "Summary `launch-editor` forwarded file paths directly to editors without sanitization. If a path resembles a CLI flag, editors like Vim may interpret it as a command, potentially causing unintended file overwrites or command execution. Impact Direct `launch-editor` users Only apps that match all of the following condi…"
+  },
+  {
+    "id": "033259fce8a228a7",
+    "hash": "033259fce8a228a72908ff475fe33c547656ae2f242ba7a6fa08999571d522fa",
+    "domain": "frontend",
+    "date": "2026-10-20",
+    "published_at": "2026-10-20T19:48:25Z",
+    "category": "framework-npm",
+    "title": "launch-editor: `fs.existsSync()` existence check can be bypassed on Windows",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-587h-7wmj-h5pm",
+    "tags": [
+      "CVE-2026-112942",
+      "high",
+      "CWE-77",
+      "launch-editor",
+      "vite",
+      "vite-plus"
+    ],
+    "summary": "Summary `launch-editor` checked `fs.existsSync(fileName)` before passing a supplied path to an editor command. On Windows, an attacker can bypass this check with a crafted path ending in `\\\\..:line:column`. This removes the requirement that the attacker be able to place a file with a malicious filename. Combined with…"
+  },
+  {
+    "id": "d26a003924d2cb9f",
+    "hash": "d26a003924d2cb9fb66a0a669f3868511971655e2fa37c74c37069cd9154c0c8",
+    "domain": "frontend",
+    "date": "2026-10-20",
+    "published_at": "2026-10-20T18:30:24Z",
+    "category": "framework-npm",
+    "title": "launch-editor: escapeCmdArgs() omits % escaping on Windows",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-698v-4r3x-3vcv",
+    "tags": [
+      "CVE-2026-112943",
+      "medium",
+      "CWE-78",
+      "launch-editor",
+      "vite",
+      "vite-plus"
+    ],
+    "summary": "Summary `launch-editor` did not escape `%` on Windows when passing an argument to `cmd`. When an environment variable contained a malicious value, it was possible that that content to be executed. Impact Only apps that match all of the following conditions are affected: - The user uses Windows - An attacker can place…"
+  },
+  {
+    "id": "4cd512856e7f06ce",
+    "hash": "4cd512856e7f06ced4b8865c3abc0cad32cdc389cfcb63cf26de0c4a8c75dab2",
+    "domain": "frontend",
+    "date": "2026-10-20",
+    "published_at": "2026-10-20T18:05:35Z",
+    "category": "framework-npm",
+    "title": "ApostropheCMS: CAPTCHA response token not URL-encoded",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-44qr-rrjg-2cqq",
+    "tags": [
+      "CVE-2026-113667",
+      "medium",
+      "CWE-116",
+      "@apostrophecms/form",
+      "@apostrophecms/login-recaptcha",
+      "@apostrophecms/login-hcaptcha"
+    ],
+    "summary": "**Summary** Form and login CAPTCHA verification interpolate the user-supplied widget token unencoded into the server-side verification URL/body, allowing a crafted token to inject query parameters into the reCAPTCHA/hCaptcha verify request. **Details** - `packages/form/lib/recaptcha.js:39` — `recaptchaUri = 'https://w…"
+  }
+]

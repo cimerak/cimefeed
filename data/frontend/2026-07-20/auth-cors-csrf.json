@@ -1,0 +1,39 @@
+[
+  {
+    "id": "a4eaf0ee747075a5",
+    "hash": "a4eaf0ee747075a5ec08ed202489150c5a8bd76e7131459b40ceca45440a2742",
+    "domain": "frontend",
+    "date": "2026-07-20",
+    "published_at": "2026-07-20T23:26:27Z",
+    "category": "auth-cors-csrf",
+    "title": "Astro: composable `astro/hono` pipeline bypasses `security.checkOrigin` when `middleware()` is absent or misordered",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-8mv7-9c27-98vc",
+    "tags": [
+      "CVE-2026-73423",
+      "medium",
+      "CWE-352",
+      "astro"
+    ],
+    "summary": "Summary In the composable `astro/hono` pipeline, the `security.checkOrigin` protection is only installed by the `middleware()` primitive. The `actions()` and `pages()` primitives each dispatch to user code independently, so a pipeline that mounts either primitive before (or without) `middleware()` will bypass the orig…"
+  },
+  {
+    "id": "c6d011ac3967514d",
+    "hash": "c6d011ac3967514d590d32be25036ec8fd3637500ee9d8e43134d9a8d0da8309",
+    "domain": "frontend",
+    "date": "2026-07-20",
+    "published_at": "2026-07-20T22:01:56Z",
+    "category": "auth-cors-csrf",
+    "title": "webpack-dev-server vulnerable to cross-site request forgery via internal developer endpoints",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-f5vj-f2hx-8m93",
+    "tags": [
+      "CVE-2026-14620",
+      "medium",
+      "CWE-352",
+      "CWE-749",
+      "webpack-dev-server"
+    ],
+    "summary": "Impact The internal `/webpack-dev-server/open-editor` and `/webpack-dev-server/invalidate` endpoints perform state-changing actions on any `GET` request, without verifying that the request originated from the dev server's own page. Any website a developer visits while the dev server is running can trigger them cross-o…"
+  }
+]

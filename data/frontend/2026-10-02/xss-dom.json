@@ -1,0 +1,20 @@
+[
+  {
+    "id": "e01c737e6419c197",
+    "hash": "e01c737e6419c19788e45287fe1c3aee6d2e29309d52e51987601773208ae660",
+    "domain": "frontend",
+    "date": "2026-10-02",
+    "published_at": "2026-10-02T22:55:49Z",
+    "category": "xss-dom",
+    "title": "@a2ui/web_core: `openUrl` permits `javascript:` URI execution via agent-supplied button actions",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-72qq-p3r5-f7wq",
+    "tags": [
+      "CVE-2026-10032",
+      "critical",
+      "CWE-79",
+      "@a2ui/web_core"
+    ],
+    "summary": "Summary The `openUrl` function in `@a2ui/web_core` passes an agent-controlled URL directly to `window.open()` without validating the URI scheme. A malicious agent can supply a `javascript:` URI as the `url` argument of a `Button` component's `functionCall` action. When the user clicks the rendered button, arbitrary Ja…"
+  }
+]

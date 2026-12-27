@@ -1,0 +1,40 @@
+[
+  {
+    "id": "18c13bd5a8069b11",
+    "hash": "18c13bd5a8069b11ddd105eef7d0140830026b47ad76a742ac659f139a8c2354",
+    "domain": "frontend",
+    "date": "2026-12-03",
+    "published_at": "2026-12-03T23:56:52Z",
+    "category": "xss-dom",
+    "title": "DOMPurify SAFE_FOR_TEMPLATES bypass: nested <form> makes a template expression reassemble when sanitized output is reparsed",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-hrxw-jjj6-2g2j",
+    "tags": [
+      "CVE-2026-144292",
+      "high",
+      "CWE-79",
+      "CWE-1336",
+      "dompurify"
+    ],
+    "summary": "Summary With `SAFE_FOR_TEMPLATES: true`, DOMPurify 3.4.18 returns a string that contains no `{{` or `}}`, yet becomes a live `{{…}}` expression as soon as it is assigned to `innerHTML`. A template engine that compiles that DOM (verified with Vue 3 in-DOM templates and AngularJS 1.8.3) evaluates the attacker's expressi…"
+  },
+  {
+    "id": "c688528f3151b476",
+    "hash": "c688528f3151b4767ad4f853b8d7837826e2cf3e1a3dad3af75bef7a90be7cd9",
+    "domain": "frontend",
+    "date": "2026-12-03",
+    "published_at": "2026-12-03T18:07:54Z",
+    "category": "xss-dom",
+    "title": "DOMPurify: SAFE_FOR_TEMPLATES bypass: template expressions reassemble when sanitized output is reparsed (nested <form> and orphaned end tags)",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-qm7q-q8h9-jg8q",
+    "tags": [
+      "CVE-2026-140391",
+      "medium",
+      "CWE-79",
+      "CWE-1336",
+      "dompurify"
+    ],
+    "summary": "Summary With `SAFE_FOR_TEMPLATES: true`, DOMPurify 3.4.17 returns strings that contain no `{{` or `}}`, but which turn into a live `{{…}}` expression as soon as the string is assigned to `innerHTML`. A template engine that then compiles that DOM (verified with Vue 3 in-DOM templates and AngularJS 1.8.3) evaluates the…"
+  }
+]

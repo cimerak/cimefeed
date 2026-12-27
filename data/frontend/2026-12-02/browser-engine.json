@@ -1,0 +1,18 @@
+[
+  {
+    "id": "eb9c53830c83387e",
+    "hash": "eb9c53830c83387e97dd8f3177c7aa4770abe0600aa38cb5381567481a7cc0c7",
+    "domain": "frontend",
+    "date": "2026-12-02",
+    "published_at": "2026-12-02T00:00:00Z",
+    "category": "browser-engine",
+    "title": "Security Vulnerabilities fixed in Firefox 161.0.1",
+    "source": "Mozilla Advisory",
+    "url": "https://www.mozilla.org/en-US/security/advisories/mfsa2026-139/",
+    "tags": [
+      "high",
+      "CVE-2026-147141"
+    ],
+    "summary": "CVE-2026-147141: Information disclosure in the Toolkit component"
+  }
+]

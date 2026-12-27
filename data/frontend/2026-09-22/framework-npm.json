@@ -1,0 +1,28 @@
+[
+  {
+    "id": "35441a0721f4aad8",
+    "hash": "35441a0721f4aad89fb55b41e6288179994a3482cd79d42152cf9aec9c0cad33",
+    "domain": "frontend",
+    "date": "2026-09-22",
+    "published_at": "2026-09-22T18:00:00Z",
+    "category": "framework-npm",
+    "title": "Next.js Security Update for a Critical Upstream Issue",
+    "source": "Next.js Blog",
+    "url": "https://nextjs.org/blog/nextjs-security-update-september-22-2026",
+    "tags": [],
+    "summary": "The September 22, 2026 out-of-band security update for Next.js is now available"
+  },
+  {
+    "id": "3c7477838dff31f8",
+    "hash": "3c7477838dff31f827155ee0d9ae4ac502260546cfa2e60ba7630e1ef907ea36",
+    "domain": "frontend",
+    "date": "2026-09-22",
+    "published_at": "2026-09-22T15:00:00Z",
+    "category": "framework-npm",
+    "title": "Upcoming Next.js Security Update for a Critical Upstream Issue",
+    "source": "Next.js Blog",
+    "url": "https://nextjs.org/blog/upcoming-nextjs-security-release-september-22-2026",
+    "tags": [],
+    "summary": "Next.js 16.3.6 and 15.5.26 are planned for a critical out-of-band security update on September 22, 2026."
+  }
+]

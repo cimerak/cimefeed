@@ -1,0 +1,15 @@
+[
+  {
+    "id": "c869107ed7052087",
+    "hash": "c869107ed70520879494d631139ae6d38fc0155d6e29157b1f6c9fcb12b56bc3",
+    "domain": "frontend",
+    "date": "2026-03-16",
+    "published_at": "2026-03-16T00:00:00Z",
+    "category": "framework-npm",
+    "title": "Chaining service key leakage and path confusion in LangSmith (Resolved)",
+    "source": "CTBB Lab",
+    "url": "https://lab.ctbb.show/writeups/chaining-service-key-leakage-and-path-confusion-in-langsmith",
+    "tags": [],
+    "summary": "Introduction This post continues my exploration of LangSmith, which began with a high-level overview of the service and a detailed analysis of the LangSmith Playground described in my first post . Following this research, I shifted my focus to the service architecture to better understand the key components, their res…"
+  }
+]

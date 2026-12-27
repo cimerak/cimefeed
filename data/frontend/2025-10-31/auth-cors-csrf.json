@@ -1,0 +1,15 @@
+[
+  {
+    "id": "e9c6e6c652a52924",
+    "hash": "e9c6e6c652a529249ae11cb200cb769ea1e0af06d373a7897d38ca3ff4616848",
+    "domain": "frontend",
+    "date": "2025-10-31",
+    "published_at": "2025-10-31T00:00:00Z",
+    "category": "auth-cors-csrf",
+    "title": "Bypassing CSP with New Relic Custom Events",
+    "source": "CTBB Lab",
+    "url": "https://lab.ctbb.show/writeups/bypassing-csp-new-relic-custom-events-cspt",
+    "tags": [],
+    "summary": "This writeup outlines one of my favorite bugs I’ve ever found because of the sheer volume of unexpected solutions to chain-ending problems. The end result is ATO, and this was achieved by: Hijacking the destination of a POST request with sensitive JSON body CSP was tight, so could only hit target domain or Sentry or N…"
+  }
+]

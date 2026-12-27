@@ -1,0 +1,21 @@
+[
+  {
+    "id": "a3cde008cd287f1c",
+    "hash": "a3cde008cd287f1c564139b1ee2a87f31ad0139f65cbdb82e574f2242bdb9b7f",
+    "domain": "frontend",
+    "date": "2026-06-03",
+    "published_at": "2026-06-03T20:58:01Z",
+    "category": "auth-cors-csrf",
+    "title": "React Router's same-origin redirect with path starting // causes open redirect via protocol-relative URL reinterpretation",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-2j2x-hqr9-3h42",
+    "tags": [
+      "CVE-2026-40181",
+      "medium",
+      "CWE-601",
+      "react-router",
+      "@remix-run/router"
+    ],
+    "summary": "Certain URLs passed to the `redirect` function can trigger an open redirect to an external domain depending on the level of validation done by the application prior to returning the `redirect`. > [!NOTE] > This does not impact your React Router application if you are using [Declarative Mode](https://reactrouter.com/st…"
+  }
+]

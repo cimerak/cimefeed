@@ -1,0 +1,36 @@
+[
+  {
+    "id": "ebb7f4bf18cdb958",
+    "hash": "ebb7f4bf18cdb958aab3fe637d34f3cb45b0949b873ef5055de8fbeb60181be1",
+    "domain": "frontend",
+    "date": "2022-03-07",
+    "published_at": "2022-03-07T00:00:00Z",
+    "category": "browser-engine",
+    "title": "CVE-2022-26485: Mozilla Firefox Use-After-Free Vulnerability",
+    "source": "CISA KEV",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-26485",
+    "tags": [
+      "actively-exploited",
+      "CVE-2022-26485",
+      "CWE-416"
+    ],
+    "summary": "Mozilla Firefox contains a use-after-free vulnerability in XSLT parameter processing which can be exploited to perform arbitrary code execution."
+  },
+  {
+    "id": "29712c02dcd73cee",
+    "hash": "29712c02dcd73ceea0aa2e58c6f8dc7db19dbe8f30b0fd634e914d1386e6c47a",
+    "domain": "frontend",
+    "date": "2022-03-07",
+    "published_at": "2022-03-07T00:00:00Z",
+    "category": "browser-engine",
+    "title": "CVE-2022-26486: Mozilla Firefox Use-After-Free Vulnerability",
+    "source": "CISA KEV",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-26486",
+    "tags": [
+      "actively-exploited",
+      "CVE-2022-26486",
+      "CWE-416"
+    ],
+    "summary": "Mozilla Firefox contains a use-after-free vulnerability in WebGPU IPC Framework which can be exploited to perform arbitrary code execution."
+  }
+]

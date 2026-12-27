@@ -1,0 +1,58 @@
+[
+  {
+    "id": "3acd3768dbbc215f",
+    "hash": "3acd3768dbbc215f696d5869c98e4149e52610b8afc70a75ce4829287b9703df",
+    "domain": "frontend",
+    "date": "2026-06-03",
+    "published_at": "2026-06-03T21:05:17Z",
+    "category": "framework-npm",
+    "title": "React Router vulnerable to DoS via unbounded path expansion in __manifest endpoint",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-8x6r-g9mw-2r78",
+    "tags": [
+      "CVE-2026-42342",
+      "high",
+      "CWE-400",
+      "react-router",
+      "@remix-run/server-runtime"
+    ],
+    "summary": "There exists a potential DOS attack vector in React Router Framework Mode applications (as well as Remix v2.10.0 - 2.17.4). Certain requests can be crafted to consume disproportionate resources on the server, resulting in response time degredation and/or service unavailability for end users. > [!NOTE] > This does not…"
+  },
+  {
+    "id": "18da60cfd26ff7ed",
+    "hash": "18da60cfd26ff7edc1f5a0e3d279000270927f5913954a8d16a95b57fccf0f05",
+    "domain": "frontend",
+    "date": "2026-06-03",
+    "published_at": "2026-06-03T21:03:32Z",
+    "category": "framework-npm",
+    "title": "React Router's vendored turbo-stream v2 allows arbitrary constructor invocation via TYPE_ERROR deserialization leading to Unauth RCE",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-49rj-9fvp-4h2h",
+    "tags": [
+      "CVE-2026-42211",
+      "high",
+      "CWE-502",
+      "react-router"
+    ],
+    "summary": "When using React Router v7 in [Framework Mode](https://reactrouter.com/start/modes#framework), there exists a combination of steps that could potentially allow unauthorized RCE through external requests. This first requires the application code to have an existing prototype pollution vulnerability. This can be leverag…"
+  },
+  {
+    "id": "9c471ed272c71511",
+    "hash": "9c471ed272c71511b8edc4709e699621a3775a53e5e6a344495f884822e1d798",
+    "domain": "frontend",
+    "date": "2026-06-03",
+    "published_at": "2026-06-03T18:02:48Z",
+    "category": "framework-npm",
+    "title": "launch-editor vulnerable to command injection via the crafted request on Windows",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-c27g-q93r-2cwf",
+    "tags": [
+      "CVE-2024-52011",
+      "high",
+      "CWE-77",
+      "launch-editor",
+      "vite"
+    ],
+    "summary": "Summary Due to the insufficient sanitization of the `file` argument in the `launchEditor`, an attacker can execute arbitrary commands on Windows by supplying a filename that contains special characters. Impact If the following conditions are met, an attacker can execute arbitrary commands on the computer that is using…"
+  }
+]

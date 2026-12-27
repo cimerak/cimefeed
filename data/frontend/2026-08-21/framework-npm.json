@@ -1,0 +1,56 @@
+[
+  {
+    "id": "bf9533f65f1f702f",
+    "hash": "bf9533f65f1f702f78dd36453aaa8900d2ec800b1e32ef9c3479bf34a4a2d9b7",
+    "domain": "frontend",
+    "date": "2026-08-21",
+    "published_at": "2026-08-21T21:04:19Z",
+    "category": "framework-npm",
+    "title": "JSONata vulnerable to Arbitrary Code Execution via crafted JSONata expressions",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-66mm-25pp-rfff",
+    "tags": [
+      "CVE-2026-77415",
+      "critical",
+      "CWE-94",
+      "jsonata"
+    ],
+    "summary": "Before JSONata `2.2.1` and `1.8.8` it was possible to execute arbitrary code with crafted expressions, due to: - overwriting `$clone` allowing mutation of objects via transforms (see [`evaluateTransformExpression`](https://github.com/jsonata-js/jsonata/blob/8ee4476f8a228bfc7a62979ae0a9c13a4043cd03/src/jsonata.js#L1304…"
+  },
+  {
+    "id": "c718a93a93b5e70f",
+    "hash": "c718a93a93b5e70f552b756391b3bd55951a850810db30f7a2800ae234c81519",
+    "domain": "frontend",
+    "date": "2026-08-21",
+    "published_at": "2026-08-21T20:58:01Z",
+    "category": "framework-npm",
+    "title": "JSONata vulnerable to Arbitrary Code Execution via crafted JSONata expressions",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-2943-5xfg-gq5f",
+    "tags": [
+      "CVE-2026-77414",
+      "critical",
+      "CWE-94",
+      "jsonata"
+    ],
+    "summary": "Before JSONata `2.2.1` and `1.8.8` it was possible to execute arbitrary code with crafted expressions, due to a bypassable `hasOwnProperty` check in `environment.lookup` https://github.com/jsonata-js/jsonata/blob/8ee4476f8a228bfc7a62979ae0a9c13a4043cd03/src/jsonata.js#L1863-L1871 This was fixed in https://github.com/j…"
+  },
+  {
+    "id": "e8bccab1e32578df",
+    "hash": "e8bccab1e32578dfd62dc660bf24ebc6823240c2182cd57b50cf5035aa910212",
+    "domain": "frontend",
+    "date": "2026-08-21",
+    "published_at": "2026-08-21T20:57:07Z",
+    "category": "framework-npm",
+    "title": "JSONata: Arbitrary Code Execution via crafted JSONata expressions",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-8gq3-vp5j-2grp",
+    "tags": [
+      "CVE-2026-77413",
+      "critical",
+      "CWE-94",
+      "jsonata"
+    ],
+    "summary": "Impact Before JSONata `2.2.0` and `1.8.8` it was possible to execute arbitrary code with crafted expressions, due to a missing `hasOwnProperty` check in the `lookup` function: https://github.com/jsonata-js/jsonata/blob/f9632e01e6e67d4f9f00593f9795420cb4b57f48/src/functions.js#L1686-L1705 This was fixed with https://gi…"
+  }
+]

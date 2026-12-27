@@ -1,0 +1,114 @@
+[
+  {
+    "id": "98e9961cd4b60754",
+    "hash": "98e9961cd4b607540a22e9b706fb05ff3763d01c751caa63363c34a97e1c3d5c",
+    "domain": "frontend",
+    "date": "2026-05-05",
+    "published_at": "2026-05-05T00:26:29Z",
+    "category": "xss-dom",
+    "title": "Axios: Prototype Pollution Gadgets - Response Tampering, Data Exfiltration, and Request Hijacking",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-pf86-5x62-jrwf",
+    "tags": [
+      "CVE-2026-42033",
+      "high",
+      "CWE-1321",
+      "axios"
+    ],
+    "summary": "Summary When `Object.prototype` has been polluted by any co-dependency with keys that axios reads without a `hasOwnProperty` guard, an attacker can (a) silently intercept and modify every JSON response before the application sees it, or (b) fully hijack the underlying HTTP transport, gaining access to request credenti…"
+  },
+  {
+    "id": "76e8e6e779ed3698",
+    "hash": "76e8e6e779ed3698a8ac20ed1f184a9cddd5bc5bcabd135e6cab3c2dd154eccb",
+    "domain": "frontend",
+    "date": "2026-05-05",
+    "published_at": "2026-05-05T00:25:47Z",
+    "category": "xss-dom",
+    "title": "Axios: Header Injection via Prototype Pollution",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-6chq-wfr3-2hj9",
+    "tags": [
+      "CVE-2026-42035",
+      "high",
+      "CWE-113",
+      "CWE-1321",
+      "axios"
+    ],
+    "summary": "Summary A prototype pollution gadget exists in the Axios HTTP adapter (lib/adapters/http.js) that allows an attacker to inject arbitrary HTTP headers into outgoing requests. The vulnerability exploits duck-type checking of the data payload, where if Object.prototype is polluted with getHeaders, append, pipe, on, once,…"
+  },
+  {
+    "id": "4e0542d457deb16d",
+    "hash": "4e0542d457deb16d8bedfdf7630ce24d32995f5a727e74bf807c97f81e4449b2",
+    "domain": "frontend",
+    "date": "2026-05-05",
+    "published_at": "2026-05-05T00:25:22Z",
+    "category": "xss-dom",
+    "title": "Axios: XSRF Token Cross-Origin Leakage via Prototype Pollution Gadget in `withXSRFToken` Boolean Coercion",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-xx6v-rp6x-q39c",
+    "tags": [
+      "CVE-2026-42042",
+      "medium",
+      "CWE-183",
+      "CWE-201",
+      "axios"
+    ],
+    "summary": "Vulnerability Disclosure: XSRF Token Cross-Origin Leakage via Prototype Pollution Gadget in `withXSRFToken` Boolean Coercion Summary The Axios library's XSRF token protection logic uses JavaScript truthy/falsy semantics instead of strict boolean comparison for the `withXSRFToken` config property. When this property is…"
+  },
+  {
+    "id": "cee08a5066628a56",
+    "hash": "cee08a5066628a56e11e8e6eff99b1d5b1f1178c4ef1a6489716ef1c47b27d2f",
+    "domain": "frontend",
+    "date": "2026-05-05",
+    "published_at": "2026-05-05T00:21:39Z",
+    "category": "xss-dom",
+    "title": "Axios: Authentication Bypass via Prototype Pollution Gadget in `validateStatus` Merge Strategy",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-w9j2-pvgh-6h63",
+    "tags": [
+      "CVE-2026-42041",
+      "medium",
+      "CWE-287",
+      "CWE-1321",
+      "axios"
+    ],
+    "summary": "Vulnerability Disclosure: Authentication Bypass via Prototype Pollution Gadget in `validateStatus` Merge Strategy Summary The Axios library is vulnerable to a Prototype Pollution \"Gadget\" attack that allows any `Object.prototype` pollution to **silently suppress all HTTP error responses** (401, 403, 500, etc.), causin…"
+  },
+  {
+    "id": "f02da8dddd0f2ecb",
+    "hash": "f02da8dddd0f2ecbae929105c0f3aa546837671ab86647ed02f7d84c7ef76a5f",
+    "domain": "frontend",
+    "date": "2026-05-05",
+    "published_at": "2026-05-05T00:19:33Z",
+    "category": "xss-dom",
+    "title": "Axios: Invisible JSON Response Tampering via Prototype Pollution Gadget in `parseReviver`",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-3w6x-2g7m-8v23",
+    "tags": [
+      "CVE-2026-42044",
+      "medium",
+      "CWE-915",
+      "CWE-1321",
+      "axios"
+    ],
+    "summary": "Vulnerability Disclosure: Invisible JSON Response Tampering via Prototype Pollution Gadget in `parseReviver` Summary The Axios library is vulnerable to a Prototype Pollution \"Gadget\" attack that allows any `Object.prototype` pollution in the application's dependency tree to be escalated into **surgical, invisible modi…"
+  },
+  {
+    "id": "8a93db59fb29b1bd",
+    "hash": "8a93db59fb29b1bddb179dfbd3e58a41ab6f4491af57adff1c20769f3390be4a",
+    "domain": "frontend",
+    "date": "2026-05-05",
+    "published_at": "2026-05-05T00:18:38Z",
+    "category": "xss-dom",
+    "title": "Axios has prototype pollution read-side gadgets in HTTP adapter that allow credential injection and request hijacking",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-q8qp-cvcw-x6jj",
+    "tags": [
+      "CVE-2026-42264",
+      "high",
+      "CWE-1321",
+      "axios"
+    ],
+    "summary": "Summary Five config properties in the HTTP adapter are read via direct property access without `hasOwnProperty` guards, making them exploitable as prototype pollution gadgets. When `Object.prototype` is polluted by another dependency in the same process, axios silently picks up these polluted values on every outbound…"
+  }
+]

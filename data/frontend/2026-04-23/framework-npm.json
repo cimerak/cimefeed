@@ -1,0 +1,24 @@
+[
+  {
+    "id": "980d80fede6f95f2",
+    "hash": "980d80fede6f95f27b6bfae7dac8af02bf0a60e0fa295fdc32fdb1549d1da20f",
+    "domain": "frontend",
+    "date": "2026-04-23",
+    "published_at": "2026-04-23T21:46:07Z",
+    "category": "framework-npm",
+    "title": "OpenLearnX has Critical Remote Code Execution Through Python Sandbox Escape via Code Execution Environment",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-8h25-q488-4hxw",
+    "tags": [
+      "CVE-2026-41900",
+      "high",
+      "CWE-78",
+      "CWE-94",
+      "CWE-250",
+      "CWE-284",
+      "CWE-693",
+      "openlearnx"
+    ],
+    "summary": "Overview A critical Remote Code Execution (RCE) vulnerability was identified in the OpenLearnX code execution environment, allowing sandbox escape and arbitrary command execution. The issue has been fixed."
+  }
+]

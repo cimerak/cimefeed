@@ -1,0 +1,20 @@
+[
+  {
+    "id": "06be2884f9948de9",
+    "hash": "06be2884f9948de93b39433ecff84f852653d940293c16546838cba65ec12634",
+    "domain": "frontend",
+    "date": "2026-07-30",
+    "published_at": "2026-07-30T20:57:24Z",
+    "category": "framework-npm",
+    "title": "AWS Amplify Studio UI Component Properties Has an Input Validation Issue",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-hf3j-86p7-mfw8",
+    "tags": [
+      "CVE-2025-4318",
+      "critical",
+      "CWE-95",
+      "@aws-amplify/codegen-ui-react"
+    ],
+    "summary": "Summary The AWS Amplify Studio [amplify-codegen-ui](https://github.com/aws-amplify/amplify-codegen-ui) is a package that generates front-end code from UI Builder entities (components, forms, views, and themes) primarily used in AWS Amplify Studio for component previews and in AWS Command Line Interface (AWS CLI) for g…"
+  }
+]

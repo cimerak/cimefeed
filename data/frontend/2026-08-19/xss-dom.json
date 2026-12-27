@@ -1,0 +1,15 @@
+[
+  {
+    "id": "663f138f0db48281",
+    "hash": "663f138f0db482813cde3364493c272e7abc61397298e91e7abee74800c12cb0",
+    "domain": "frontend",
+    "date": "2026-08-19",
+    "published_at": "2026-08-19T10:19:32Z",
+    "category": "xss-dom",
+    "title": "DOMPurify 3.4.14",
+    "source": "DOMPurify Releases",
+    "url": "https://github.com/cure53/DOMPurify/releases/tag/3.4.14",
+    "tags": [],
+    "summary": "Fixed an issue with possible bypasses when risky tags are allow-listed, thanks @alirezarouhbakhsh Fixed a couple of edge cases with mixed document contexts, thanks @fishjojo1 Added the SVG pointer-events and vector-effect presentation attributes to the allow-list, thanks @Jaybhade Conducted another refactoring run, re…"
+  }
+]

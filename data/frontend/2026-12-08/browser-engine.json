@@ -1,0 +1,81 @@
+[
+  {
+    "id": "1a14ee282a69dc3f",
+    "hash": "1a14ee282a69dc3fc3ed9747de4cfa81e2797d235cbd513ad47210d9d0076535",
+    "domain": "frontend",
+    "date": "2026-12-08",
+    "published_at": "2026-12-08T14:28:00Z",
+    "category": "browser-engine",
+    "title": "Racing past HTTPS-First",
+    "source": "PortSwigger Research",
+    "url": "https://portswigger.net/research/racing-past-https-first",
+    "tags": [],
+    "summary": "Solving \"CORS vulnerability with trusted insecure protocols\" in Chrome 157 How a mismatch between two checks in Chrome's HTTPS-Upgrades code lets a page force a plain-HTTP top-level navigation, and wh"
+  },
+  {
+    "id": "dbdcaa1983f663b0",
+    "hash": "dbdcaa1983f663b08f802b41c7fa1dda33839dd1c5d29a4b98853486a9301315",
+    "domain": "frontend",
+    "date": "2026-12-08",
+    "published_at": "2026-12-08T00:00:00Z",
+    "category": "browser-engine",
+    "title": "Security Vulnerabilities fixed in Firefox ESR 153.9",
+    "source": "Mozilla Advisory",
+    "url": "https://www.mozilla.org/en-US/security/advisories/mfsa2026-138/",
+    "tags": [
+      "high",
+      "CVE-2026-147139",
+      "CVE-2026-135501",
+      "CVE-2026-135502",
+      "CVE-2026-147062",
+      "CVE-2026-135513",
+      "CVE-2026-147025",
+      "CVE-2026-147063"
+    ],
+    "summary": "CVE-2026-147139: Privilege escalation in the Machine Learning: General component; CVE-2026-135501: Sandbox escape due to use-after-free in the Audio/Video: cubeb component; CVE-2026-135502: Site isolation issue in the Graphics: WebRender component; CVE-2026-147062: Site isolation issue in the Graphics: CanvasWebGL com…"
+  },
+  {
+    "id": "55ae37b3d148fd96",
+    "hash": "55ae37b3d148fd96a5973c7e6218151c11e1fd8d2bff7b8a8b795045475c93c9",
+    "domain": "frontend",
+    "date": "2026-12-08",
+    "published_at": "2026-12-08T00:00:00Z",
+    "category": "browser-engine",
+    "title": "Security Vulnerabilities fixed in Firefox 162",
+    "source": "Mozilla Advisory",
+    "url": "https://www.mozilla.org/en-US/security/advisories/mfsa2026-136/",
+    "tags": [
+      "high",
+      "CVE-2026-147061",
+      "CVE-2026-147062",
+      "CVE-2026-147025",
+      "CVE-2026-147063",
+      "CVE-2026-147026",
+      "CVE-2026-147064",
+      "CVE-2026-147065"
+    ],
+    "summary": "CVE-2026-147061: Privilege escalation due to use-after-free in the Graphics: CanvasWebGL component; CVE-2026-147062: Site isolation issue in the Graphics: CanvasWebGL component; CVE-2026-147025: Incorrect boundary conditions in the Networking: Cache component; CVE-2026-147063: Same-origin policy bypass in the DOM: Nav…"
+  },
+  {
+    "id": "0d2b0599cc68e03b",
+    "hash": "0d2b0599cc68e03b30469757142948744fbc9ee09bf005dbd6aa0ce0065170a2",
+    "domain": "frontend",
+    "date": "2026-12-08",
+    "published_at": "2026-12-08T00:00:00Z",
+    "category": "browser-engine",
+    "title": "Security Vulnerabilities fixed in Firefox ESR 115.47",
+    "source": "Mozilla Advisory",
+    "url": "https://www.mozilla.org/en-US/security/advisories/mfsa2026-137/",
+    "tags": [
+      "high",
+      "CVE-2026-135513",
+      "CVE-2026-124866",
+      "CVE-2026-147025",
+      "CVE-2026-147026",
+      "CVE-2026-147027",
+      "CVE-2026-147028",
+      "CVE-2026-147029"
+    ],
+    "summary": "CVE-2026-135513: Sandbox escape due to use-after-free in the Networking: HTTP component; CVE-2026-124866: Use-after-free in the Layout component; CVE-2026-147025: Incorrect boundary conditions in the Networking: Cache component; CVE-2026-147026: Uninitialized memory in the Graphics: CanvasWebGL component; CVE-2026-147…"
+  }
+]

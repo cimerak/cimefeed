@@ -1,0 +1,57 @@
+[
+  {
+    "id": "2eee695ef6ea6ecc",
+    "hash": "2eee695ef6ea6ecc2ac15d24354558caee59fa46b870771856c32b0bd832a399",
+    "domain": "frontend",
+    "date": "2026-10-23",
+    "published_at": "2026-10-23T22:16:44Z",
+    "category": "auth-cors-csrf",
+    "title": "MSAL Node authorization code flow may disclose parameters to an attacker-controlled endpoint",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-xcx6-jx8p-x3h5",
+    "tags": [
+      "CVE-2026-109461",
+      "high",
+      "CWE-346",
+      "@azure/msal-node"
+    ],
+    "summary": "Impact Origin validation error in Microsoft Authentication Library (MSAL) for Node.js allows an unauthorized attacker to disclose information over a network. This affects the auth_code flow. Patches Version 7.1.0 and higher are patched. Workarounds Ensure you pass in only the auth_code to to acquireTokenByCode"
+  },
+  {
+    "id": "2bea02a0207cc4d3",
+    "hash": "2bea02a0207cc4d3db3f2ea1d15c4b955b8ef675effe669881f115eaeb6256a5",
+    "domain": "frontend",
+    "date": "2026-10-23",
+    "published_at": "2026-10-23T20:58:24Z",
+    "category": "auth-cors-csrf",
+    "title": "SvelteKit: URL redirection to untrusted site via enhanced form submission",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-pfhg-q3qv-9q6r",
+    "tags": [
+      "CVE-2026-114060",
+      "low",
+      "CWE-601",
+      "@sveltejs/kit"
+    ],
+    "summary": "Impact Applications using enhanced form actions (`use:enhance`) on routes that accept paths beginning with `//`, such as catch-all routes, may be vulnerable to an open redirect. Patches A fix has been prepared for `@sveltejs/kit` 3.0.0. Users should upgrade to 3.0.0 or later. The fix preserves leading double slashes i…"
+  },
+  {
+    "id": "a4ee441818661c4a",
+    "hash": "a4ee441818661c4a202878c27a3bbedb8f1530093f1ef89de320db2db6c7bd8b",
+    "domain": "frontend",
+    "date": "2026-10-23",
+    "published_at": "2026-10-23T18:29:02Z",
+    "category": "auth-cors-csrf",
+    "title": "obsidian-tc HTTP transport lacks Origin/DNS-rebinding protection, enabling drive-by vault access on loopback",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-pqh8-4pj7-32xx",
+    "tags": [
+      "CVE-2026-77363",
+      "critical",
+      "CWE-346",
+      "CWE-1385",
+      "obsidian-tc"
+    ],
+    "summary": "Impact The Streamable HTTP transport was constructed without `enableDnsRebindingProtection`/`allowedHosts`/`allowedOrigins` and performed no `Origin`-header validation. With the documented `auth.mode: \"none\"` loopback default, a **drive-by web page could `POST http://127.0.0.1/mcp`** and receive caller `http-local` wi…"
+  }
+]

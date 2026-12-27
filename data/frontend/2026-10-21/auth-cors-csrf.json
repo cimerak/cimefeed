@@ -1,0 +1,50 @@
+[
+  {
+    "id": "c40cff5aef82e628",
+    "hash": "c40cff5aef82e6281fb9734e71e08312ca571e66cedbd7664a547a8a343c9664",
+    "domain": "frontend",
+    "date": "2026-10-21",
+    "published_at": "2026-10-21T17:23:29Z",
+    "category": "auth-cors-csrf",
+    "title": "Storybook: Missing origin validation in Storybook preview allows code injection from malicious websites",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-f2ph-cmg5-wxc8",
+    "tags": [
+      "CVE-2026-114125",
+      "critical",
+      "CWE-22",
+      "CWE-94",
+      "CWE-96",
+      "CWE-346",
+      "CWE-441",
+      "CWE-749",
+      "CWE-862",
+      "CWE-1021",
+      "storybook",
+      "@storybook/core",
+      "@storybook/core-server",
+      "@storybook/experimental-addon-test",
+      "@storybook/addon-vitest",
+      "@storybook/addon-mcp"
+    ],
+    "summary": "**Summary:** A malicious website may be able to cause unauthorized file changes in a developer’s project while an affected Storybook development server is running. Under additional conditions, a changed file could be executed by a local runtime with the developer’s privileges. We are not aware of exploitation in the w…"
+  },
+  {
+    "id": "78e5487c011eece1",
+    "hash": "78e5487c011eece1d24305b01212fb515a7ed35425a412b4138de69210d99ff7",
+    "domain": "frontend",
+    "date": "2026-10-21",
+    "published_at": "2026-10-21T17:21:51Z",
+    "category": "auth-cors-csrf",
+    "title": "Electron: HID and USB permission checks can be attributed to the wrong origin",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-fw47-9c62-h3vw",
+    "tags": [
+      "CVE-2026-113800",
+      "medium",
+      "CWE-346",
+      "electron"
+    ],
+    "summary": "Impact For `hid` and `usb` permission checks made from an iframe, `session.setPermissionCheckHandler` was given the top-level frame's origin and details instead of the requesting frame's. Apps that allow these permissions based on origin could grant an embedded frame access intended for the top-level page. You're only…"
+  }
+]

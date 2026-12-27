@@ -1,0 +1,22 @@
+[
+  {
+    "id": "6a84745c0e2d17ff",
+    "hash": "6a84745c0e2d17ffe0c6074b90f51af2d93a1ce0cdec8c673c90d857d5bf08b5",
+    "domain": "frontend",
+    "date": "2026-05-04",
+    "published_at": "2026-05-04T16:29:15Z",
+    "category": "framework-npm",
+    "title": "VM2 Sandbox Breakout Through __lookupGetter__",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-grj5-jjm8-h35p",
+    "tags": [
+      "CVE-2026-24118",
+      "critical",
+      "CWE-94",
+      "CWE-693",
+      "CWE-749",
+      "vm2"
+    ],
+    "summary": "Summary VM2 suffers from a sandbox breakout vulnerability. This allows attackers to write code which can escape from the VM2 sandbox and execute arbitrary commands on the host system. Details The `__lookupGetter__` method allows to read the getter of an object. It is special in VM2 since it will switch between the hos…"
+  }
+]

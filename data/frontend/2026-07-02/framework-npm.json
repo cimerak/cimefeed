@@ -1,0 +1,56 @@
+[
+  {
+    "id": "602837638bc869a7",
+    "hash": "602837638bc869a7e53d0f5e2a55b108e682725913b5d2f6fe197d01331d6a83",
+    "domain": "frontend",
+    "date": "2026-07-02",
+    "published_at": "2026-07-02T20:56:55Z",
+    "category": "framework-npm",
+    "title": "9router's Hardcoded Default fallback JWT Secret Allows Authentication Bypass",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-jphh-m39h-6gwx",
+    "tags": [
+      "CVE-2026-49352",
+      "critical",
+      "CWE-798",
+      "9router"
+    ],
+    "summary": "Summary 9router uses a publicly known hardcoded string `\"9router-default-secret-change-me\"` as the fallback of JWT secret for all Dashboard session JWTs when the `JWT_SECRET` environment variable is not set. Because this secret is committed in the public repository and unchanged across all releases, any unauthenticate…"
+  },
+  {
+    "id": "4900d22be761bdb8",
+    "hash": "4900d22be761bdb89a252e2e8342e9230f5b03340eaf3c4ed45d12e10068e5cc",
+    "domain": "frontend",
+    "date": "2026-07-02",
+    "published_at": "2026-07-02T20:17:56Z",
+    "category": "framework-npm",
+    "title": "9router: Missing Authorization and OS Command Injection",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-g6g7-pvmx-m74p",
+    "tags": [
+      "CVE-2026-59800",
+      "critical",
+      "CWE-78",
+      "CWE-862",
+      "9router"
+    ],
+    "summary": "Unauthenticated RCE via `/api/tunnel/tailscale-install` **Affected:** `9router` (npm package) — current master (`v0.4.39`). Summary `POST /api/tunnel/tailscale-install` accepts a JSON body with a `sudoPassword` field and pipes it, followed by the body of `https://tailscale.com/install.sh`, into a child process spawned…"
+  },
+  {
+    "id": "344d5d9404e571dd",
+    "hash": "344d5d9404e571dd555e00ff305d18a1d68c9095db07d9a8b030ff0ebe1aade2",
+    "domain": "frontend",
+    "date": "2026-07-02",
+    "published_at": "2026-07-02T16:48:45Z",
+    "category": "framework-npm",
+    "title": "OpenClaw: QQBot admin commands could skip DM-only and allowFrom policy",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-w4v6-g3wm-w36c",
+    "tags": [
+      "critical",
+      "CWE-863",
+      "openclaw"
+    ],
+    "summary": "Summary QQBot admin commands could skip DM-only and allowFrom policy. In affected versions, a QQBot sender able to trigger the exported command could route admin commands without the QQBot-specific DM-only and allowFrom checks. This advisory is scoped to the named feature and configuration. It does not change OpenClaw…"
+  }
+]

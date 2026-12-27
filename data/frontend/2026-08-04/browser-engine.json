@@ -1,0 +1,21 @@
+[
+  {
+    "id": "bddec1d456b4c91f",
+    "hash": "bddec1d456b4c91f9e28ee424b80a4340ff9a04b85c1019ab7e0f99b7742fc5d",
+    "domain": "frontend",
+    "date": "2026-08-04",
+    "published_at": "2026-08-04T15:29:12Z",
+    "category": "browser-engine",
+    "title": "Flowise: RCE via NodeVM Sandbox Escape in executeJavaScriptCode() nodeVMOptions Override",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-3769-jgqc-cxm7",
+    "tags": [
+      "CVE-2026-69254",
+      "critical",
+      "CWE-94",
+      "flowise",
+      "flowise-components"
+    ],
+    "summary": "Summary A sandbox escape vulnerability in `executeJavaScriptCode()` allows any authenticated user to execute arbitrary system commands as root on the Flowise server. The function accepts caller-provided `nodeVMOptions` that override the default sandbox security settings via JavaScript's spread operator, allowing an at…"
+  }
+]

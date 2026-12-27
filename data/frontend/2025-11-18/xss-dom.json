@@ -1,0 +1,15 @@
+[
+  {
+    "id": "02fdf4714a49b748",
+    "hash": "02fdf4714a49b748c21864ab0162cd8517fe48e5bd8d267fa6886da2fc6e75b2",
+    "domain": "frontend",
+    "date": "2025-11-18",
+    "published_at": "2025-11-18T00:00:00Z",
+    "category": "xss-dom",
+    "title": "Challenge One - Strange XSS",
+    "source": "CTBB Lab",
+    "url": "https://lab.ctbb.show/research/challenge-one-strange-xss",
+    "tags": [],
+    "summary": "The following challenge page frames an inner.html page that is vulnerable to XSS. Frame the inner.html page from an attacker page and get JavaScript execution inside of it. Try not to share solutions too publicly. In one week, a writeup will be published and a second challenge will be released. A week after that a wri…"
+  }
+]

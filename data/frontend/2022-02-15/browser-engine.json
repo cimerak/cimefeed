@@ -1,0 +1,19 @@
+[
+  {
+    "id": "95a797c4da206c66",
+    "hash": "95a797c4da206c66a808da6b95ed6e6b9cc330ac2ad77514dadc82d4af46b3ed",
+    "domain": "frontend",
+    "date": "2022-02-15",
+    "published_at": "2022-02-15T00:00:00Z",
+    "category": "browser-engine",
+    "title": "CVE-2022-0609: Google Chromium Animation Use-After-Free Vulnerability",
+    "source": "CISA KEV",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-0609",
+    "tags": [
+      "actively-exploited",
+      "CVE-2022-0609",
+      "CWE-416"
+    ],
+    "summary": "Google Chromium Animation contains a use-after-free vulnerability that allows a remote attacker to potentially exploit heap corruption via a crafted HTML page. This vulnerability could affect multiple web browsers that utilize Chromium, including, but not limited to, Google Chrome, Microsoft Edge, and Opera."
+  }
+]

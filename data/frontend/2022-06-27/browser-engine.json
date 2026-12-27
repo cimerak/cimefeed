@@ -1,0 +1,19 @@
+[
+  {
+    "id": "ff60a8230e8f09ee",
+    "hash": "ff60a8230e8f09ee86268d0d5760862c7a81fa81c72577da046a1ba15dbe02f4",
+    "domain": "frontend",
+    "date": "2022-06-27",
+    "published_at": "2022-06-27T00:00:00Z",
+    "category": "browser-engine",
+    "title": "CVE-2021-30533: Google Chromium PopupBlocker Security Bypass Vulnerability",
+    "source": "CISA KEV",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-30533",
+    "tags": [
+      "actively-exploited",
+      "CVE-2021-30533",
+      "CWE-863"
+    ],
+    "summary": "Google Chromium PopupBlocker contains an insufficient policy enforcement vulnerability that allows a remote attacker to bypass navigation restrictions via a crafted iframe. This vulnerability could affect multiple web browsers that utilize Chromium, including, but not limited to, Google Chrome, Microsoft Edge, and Ope…"
+  }
+]

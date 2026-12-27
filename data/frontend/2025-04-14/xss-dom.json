@@ -1,0 +1,20 @@
+[
+  {
+    "id": "f4cd38cf063fe291",
+    "hash": "f4cd38cf063fe291b52690650b2629a0b41d10b60b52191f1c27bfb78f467002",
+    "domain": "frontend",
+    "date": "2025-04-14",
+    "published_at": "2025-04-14T19:10:42Z",
+    "category": "xss-dom",
+    "title": "@sveltejs/kit vulnerable to Cross-site Scripting via tracked search_params",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-6q87-84jw-cjhp",
+    "tags": [
+      "CVE-2025-32388",
+      "medium",
+      "CWE-79",
+      "@sveltejs/kit"
+    ],
+    "summary": "Summary Unsanitized search param names cause XSS vulnerability. You are affected if you iterate over all entries of `event.url.searchParams` inside a server `load` function. Attackers can exploit it by crafting a malicious URL and getting a user to click a link with said URL. Details SvelteKit tracks which parameters…"
+  }
+]

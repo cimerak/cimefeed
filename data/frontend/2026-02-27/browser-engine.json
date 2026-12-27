@@ -1,0 +1,15 @@
+[
+  {
+    "id": "0acb3c1186b7ace5",
+    "hash": "0acb3c1186b7ace58a0f3f02cf723e8dd485becd7dff70c80b952f2e4a73efa8",
+    "domain": "frontend",
+    "date": "2026-02-27",
+    "published_at": "2026-02-27T17:01:00Z",
+    "category": "browser-engine",
+    "title": "Cultivating a robust and efficient quantum-safe HTTPS",
+    "source": "Google Security",
+    "url": "http://security.googleblog.com/2026/02/cultivating-robust-and-efficient.html",
+    "tags": [],
+    "summary": "Posted by Chrome Secure Web and Networking Team Today we're announcing a new program in Chrome to make HTTPS certificates secure against quantum computers. The Internet Engineering Task Force (IETF) recently created a working group, PKI, Logs, And Tree Signatures (“PLANTS”), aiming to address the performance and bandw…"
+  }
+]

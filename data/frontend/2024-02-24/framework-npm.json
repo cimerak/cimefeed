@@ -1,0 +1,21 @@
+[
+  {
+    "id": "04806d20829f9cf3",
+    "hash": "04806d20829f9cf3df4e49f428900402d960828b01618f35fd081f91e0634b7c",
+    "domain": "frontend",
+    "date": "2024-02-24",
+    "published_at": "2024-02-24T06:30:17Z",
+    "category": "framework-npm",
+    "title": "sanitize-html Information Exposure vulnerability",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-rm97-x556-q36h",
+    "tags": [
+      "CVE-2024-21501",
+      "medium",
+      "CWE-200",
+      "CWE-538",
+      "sanitize-html"
+    ],
+    "summary": "Versions of the package sanitize-html before 2.12.1 are vulnerable to Information Exposure when used on the backend and with the style attribute allowed, allowing enumeration of files in the system (including project dependencies). An attacker could exploit this vulnerability to gather details about the file system st…"
+  }
+]

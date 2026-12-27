@@ -1,0 +1,39 @@
+[
+  {
+    "id": "05edad8528012251",
+    "hash": "05edad85280122514dd6e5b03712c0437d7690f65e52097e63574bc2ce65ba50",
+    "domain": "frontend",
+    "date": "2026-09-24",
+    "published_at": "2026-09-24T19:48:34Z",
+    "category": "auth-cors-csrf",
+    "title": "Cline: Cross-Origin WebSocket Hijacking in Cline Hub Dashboard (`/browser` endpoint)",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-3cj3-hqcr-g934",
+    "tags": [
+      "CVE-2026-59723",
+      "high",
+      "CWE-346",
+      "cline"
+    ],
+    "summary": "Summary The Cline Hub dashboard server (`@cline/cline-hub`), launched via the `cline dashboard` CLI command, accepts WebSocket connections on the `/browser` endpoint without validating the HTTP `Origin` header. When `ROOM_SECRET` is not set—the default for local (`127.0.0.1`) binds—`isAuthorizedBrowserRequest()` retur…"
+  },
+  {
+    "id": "24523da833a2c9ae",
+    "hash": "24523da833a2c9ae4de8005b517311a2bb5b11c293ae13d6d99fd9f828883dd1",
+    "domain": "frontend",
+    "date": "2026-09-24",
+    "published_at": "2026-09-24T19:36:57Z",
+    "category": "auth-cors-csrf",
+    "title": "DBHub HTTP transport DNS rebinding allows unauthenticated browser-origin SQL execution",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-fm8p-53ww-hf6w",
+    "tags": [
+      "CVE-2026-61742",
+      "critical",
+      "CWE-306",
+      "CWE-346",
+      "@bytebase/dbhub"
+    ],
+    "summary": "Summary DBHub `0.21.2` exposes an unauthenticated HTTP MCP endpoint when started with the documented HTTP transport mode, for example `--transport http --port 8080`. The HTTP server attempts to protect browser-origin access by checking whether the `Origin` hostname equals the `Host` hostname, then reflecting the valid…"
+  }
+]

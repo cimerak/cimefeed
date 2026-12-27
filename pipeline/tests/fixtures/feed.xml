@@ -1,0 +1,11 @@
+<?xml version="1.0"?>
+<rss version="2.0"><channel><title>Fixture</title>
+<item><title>DOM XSS through innerHTML</title><link>https://Example.com/a/?utm_source=x#frag</link>
+<pubDate>Sat, 26 Dec 2026 10:00:00 GMT</pubDate>
+<description><![CDATA[<p>A <b>DOMPurify</b> bypass.</p><script>alert(1)</script>]]></description></item>
+<item><title>CORS misconfiguration and CSRF</title><link>https://example.com/b</link>
+<pubDate>Sat, 26 Dec 2026 09:00:00 GMT</pubDate><description>OAuth redirect_uri</description></item>
+<item><title>Company picnic</title><link>https://example.com/c</link>
+<pubDate>Sat, 26 Dec 2026 08:00:00 GMT</pubDate><description>Sandwiches.</description></item>
+<item><title>Evil XSS link</title><link>javascript:alert(1)</link><description>XSS</description></item>
+</channel></rss>

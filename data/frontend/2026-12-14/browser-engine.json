@@ -1,0 +1,17 @@
+[
+  {
+    "id": "7dc55ca0fdc9775a",
+    "hash": "7dc55ca0fdc9775af4232cee861d316570245d9f391ccc973170d76eca59cd3c",
+    "domain": "frontend",
+    "date": "2026-12-14",
+    "published_at": "2026-12-14T18:00:29Z",
+    "category": "browser-engine",
+    "title": "WebKit Features for Safari 27.3",
+    "source": "WebKit",
+    "url": "https://webkit.org/blog/18661/webkit-features-for-safari-27-3/",
+    "tags": [
+      "News"
+    ],
+    "summary": "Safari 27.3 arrives today with support for Temporal in JavaScript; @function , if() , attr() , random-item() , and corner-shape in CSS; and popover=\"hint\" , closedby , and interactive-widget in HTML — and much more, 90 new features and 435 bug fixes in all. Plus Safari users get Vertical Tabs, Adaptive Dark Mode, and…"
+  }
+]

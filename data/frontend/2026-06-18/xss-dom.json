@@ -1,0 +1,22 @@
+[
+  {
+    "id": "e9cb4aefc783606f",
+    "hash": "e9cb4aefc783606f69a54120c5a07da35dc61b4e85d3307c0214287697b3a5d5",
+    "domain": "frontend",
+    "date": "2026-06-18",
+    "published_at": "2026-06-18T14:27:37Z",
+    "category": "xss-dom",
+    "title": "DOMPurify: Permanent `ALLOWED_ATTR` pollution via `setConfig()` bypassing the hook clone-guard (incomplete fix of the 3.4.7 hook-pollution patch)",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-cmwh-pvxp-8882",
+    "tags": [
+      "CVE-2026-65898",
+      "medium",
+      "CWE-79",
+      "CWE-471",
+      "CWE-665",
+      "dompurify"
+    ],
+    "summary": "Summary DOMPurify 3.4.7 shipped a security fix (\"permanent hook pollution\") that makes a registered `uponSanitizeAttribute` hook's mutation of `data.allowedAttributes` **non-persistent** — so allowing an attribute for one element does not leak into later `sanitize()` calls. The fix clones `ALLOWED_ATTR` inside `_parse…"
+  }
+]

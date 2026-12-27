@@ -1,0 +1,181 @@
+[
+  {
+    "id": "9fe68c8f36f0227e",
+    "hash": "9fe68c8f36f0227ef2a281f7dcab122508e3d7ae3fd2fe3535926208e2f66335",
+    "domain": "frontend",
+    "date": "2026-07-20",
+    "published_at": "2026-07-20T22:38:04Z",
+    "category": "framework-npm",
+    "title": "Axios form serializer maxDepth bypass via {} metatoken",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-hcpx-6fm6-wx23",
+    "tags": [
+      "CVE-2026-67321",
+      "medium",
+      "CWE-674",
+      "axios"
+    ],
+    "summary": "Summary Axios versions in the fixed lines for GHSA-62hf-57xw-28j9 still contain an incomplete depth-limit bypass in `lib/helpers/toFormData.js`. When serializing an object with a top-level key ending in `{}`, axios calls `JSON.stringify()` on that value before the `formSerializer.maxDepth` guard can inspect the nested…"
+  },
+  {
+    "id": "b2a2f1f4fc456870",
+    "hash": "b2a2f1f4fc45687015a9798299d15c0b07ff95f30446a8962d225ab5e56e2041",
+    "domain": "frontend",
+    "date": "2026-07-20",
+    "published_at": "2026-07-20T22:37:03Z",
+    "category": "framework-npm",
+    "title": "Axios: HTTP/2 streamed uploads bypass `maxBodyLength`",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-mwf2-3pr3-8698",
+    "tags": [
+      "CVE-2026-67318",
+      "medium",
+      "CWE-400",
+      "axios"
+    ],
+    "summary": "Summary Axios versions with Node.js HTTP/2 support allow streamed request bodies to bypass `maxBodyLength` enforcement when requests are sent with `httpVersion: 2`. This affects applications that rely on `maxBodyLength` as a hard cap while forwarding attacker-controlled streams, such as upload endpoints proxying user…"
+  },
+  {
+    "id": "32186410d93a5c07",
+    "hash": "32186410d93a5c0775b6737e0e4b2cb580643f1d9cd6252ca85fae292908cdff",
+    "domain": "frontend",
+    "date": "2026-07-20",
+    "published_at": "2026-07-20T22:27:12Z",
+    "category": "framework-npm",
+    "title": "Axios: Fetch adapter `ReadableStream` uploads bypass `maxBodyLength`",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-jqh4-m9w3-8hp9",
+    "tags": [
+      "CVE-2026-67317",
+      "medium",
+      "CWE-770",
+      "axios"
+    ],
+    "summary": "Summary axios’ fetch adapter does not enforce `maxBodyLength` for live WHATWG `ReadableStream` request bodies whose size cannot be determined before dispatch. Applications that use `adapter: \"fetch\"` and rely on `maxBodyLength` to cap untrusted upload/proxy streams can send the full stream even when it exceeds the con…"
+  },
+  {
+    "id": "f9d785cd31fcb421",
+    "hash": "f9d785cd31fcb421c79b9ea329841081eb21c83180cefe579da4c5642e177c97",
+    "domain": "frontend",
+    "date": "2026-07-20",
+    "published_at": "2026-07-20T22:20:18Z",
+    "category": "framework-npm",
+    "title": "Axios: NO_PROXY bypass for 0.0.0.0 local addresses in axios",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-f4gw-2p7v-4548",
+    "tags": [
+      "CVE-2026-67315",
+      "medium",
+      "CWE-183",
+      "CWE-918",
+      "axios"
+    ],
+    "summary": "Summary Axios versions containing `lib/helpers/shouldBypassProxy.js` do not treat `0.0.0.0` as a local address when evaluating `NO_PROXY` rules. In Node.js applications that use `HTTP_PROXY` or `HTTPS_PROXY` together with `NO_PROXY=localhost,127.0.0.1,::1` or similar, a request to `http://0.0.0.0: /` can be routed thr…"
+  },
+  {
+    "id": "4095fff3a7fe2d48",
+    "hash": "4095fff3a7fe2d48f21917c5c05181997b07c3a7e8e72060fa88a3f90c9c3537",
+    "domain": "frontend",
+    "date": "2026-07-20",
+    "published_at": "2026-07-20T22:02:31Z",
+    "category": "framework-npm",
+    "title": "webpack-dev-server vulnerable to denial of service via a malformed Host or Origin header",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-m28w-2pqf-7qgj",
+    "tags": [
+      "CVE-2026-14631",
+      "medium",
+      "CWE-20",
+      "CWE-248",
+      "webpack-dev-server"
+    ],
+    "summary": "Impact An unauthenticated peer that can reach the `webpack-dev-server` process can terminate it by sending either a normal HTTP request with a malformed `Host` header, or a WebSocket upgrade to the default `/ws` endpoint with a malformed `Origin` header. The malformed header triggers an uncaught exception in the host-…"
+  },
+  {
+    "id": "43e8fc888ea644b5",
+    "hash": "43e8fc888ea644b5d7e2564ae23b5079341e9f490026dc574b675aeac4367b85",
+    "domain": "frontend",
+    "date": "2026-07-20",
+    "published_at": "2026-07-20T21:58:27Z",
+    "category": "framework-npm",
+    "title": "Astro: Authorization Bypass via Decode Iteration Limit and Rewrite Path Canonicalization Mismatch",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-vj59-8hwv-xxmv",
+    "tags": [
+      "CVE-2026-59731",
+      "high",
+      "CWE-647",
+      "astro"
+    ],
+    "summary": "Astro 6.4.7 Authorization Bypass via Decode Iteration Limit and Rewrite Path Canonicalization Mismatch Summary Astro 6.4.7 appears to reintroduce a middleware authorization bypass pattern when a request path is encoded more deeply than the newly introduced iterative URL decoder's maximum decoding depth. The issue occu…"
+  },
+  {
+    "id": "1ef260151aa29692",
+    "hash": "1ef260151aa296922c0a34427c2355bf57b2045a334feae5a94eb62ee1fbf57d",
+    "domain": "frontend",
+    "date": "2026-07-20",
+    "published_at": "2026-07-20T21:52:03Z",
+    "category": "framework-npm",
+    "title": "node-tar: Decompression/parse DoS via unlimited input",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-23hp-3jrh-7fpw",
+    "tags": [
+      "CVE-2026-59873",
+      "critical",
+      "CWE-770",
+      "tar"
+    ],
+    "summary": "Summary A **Decompression/parse DoS via unlimited input** vulnerability in `node-tar` allows an attacker to exhaust server resources (disk space and CPU). Because the library does not enforce hard upper bounds on total decompressed data or entry counts, a small, maliciously crafted \"Gzip Bomb\" can be used to fill a se…"
+  },
+  {
+    "id": "d07025a72bb63373",
+    "hash": "d07025a72bb6337380e4b9b44f8c0ae391e091c4c00ff3ad3e765b0fabb305c9",
+    "domain": "frontend",
+    "date": "2026-07-20",
+    "published_at": "2026-07-20T17:58:59Z",
+    "category": "framework-npm",
+    "title": "Axios: Excessive recursion in formDataToJSON can cause denial of service",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-42h9-826w-cgv3",
+    "tags": [
+      "CVE-2026-67313",
+      "medium",
+      "CWE-400",
+      "CWE-674",
+      "axios"
+    ],
+    "summary": "Summary Axios versions `0.28.0` and later contain uncontrolled recursion in `formDataToJSON`, the helper behind the public `axios.formToJSON()` / named `formToJSON` API and the default request transform used when FormData is sent with an `application/json` content type. Applications are affected when they pass attacke…"
+  },
+  {
+    "id": "374a606ac37fa2f1",
+    "hash": "374a606ac37fa2f143861b7b78837a8e6f345bf8c210ed0b79c21de54f452f6a",
+    "domain": "frontend",
+    "date": "2026-07-20",
+    "published_at": "2026-07-20T17:48:18Z",
+    "category": "framework-npm",
+    "title": "Axios: Deep formToJSON Key Recursion Can Cause Denial of Service",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-pmv8-rq9r-6j72",
+    "tags": [
+      "CVE-2026-67312",
+      "medium",
+      "CWE-400",
+      "CWE-770",
+      "axios"
+    ],
+    "summary": "Summary Axios versions starting with `0.28.0` contain uncontrolled recursion in `formDataToJSON`, which is exposed as `axios.formToJSON()` and used internally when axios serialises `FormData` with `Content-Type: application/json`. If an application passes attacker-controlled `FormData` field names to this functionalit…"
+  },
+  {
+    "id": "d3ce9cd22072d3db",
+    "hash": "d3ce9cd22072d3db0046f181ec1a339ac56725b71d98efc30acbbb5d0019dbca",
+    "domain": "frontend",
+    "date": "2026-07-20",
+    "published_at": "2026-07-20T12:00:00Z",
+    "category": "framework-npm",
+    "title": "July 2026 Security Release",
+    "source": "Next.js Blog",
+    "url": "https://nextjs.org/blog/july-2026-security-release",
+    "tags": [],
+    "summary": "The July 2026 security release for Next.js is now available"
+  }
+]

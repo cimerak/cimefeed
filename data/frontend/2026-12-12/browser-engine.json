@@ -1,0 +1,20 @@
+[
+  {
+    "id": "03b124249fb142c1",
+    "hash": "03b124249fb142c16468c48cef7a9b0d8d8f76df7ff552168a91b5236a2b3a0f",
+    "domain": "frontend",
+    "date": "2026-12-12",
+    "published_at": "2026-12-12T00:38:49Z",
+    "category": "browser-engine",
+    "title": "convex: Cross-origin exposure of anonymous deployment keys enables local code execution",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-p8mc-r577-q897",
+    "tags": [
+      "high",
+      "CWE-522",
+      "CWE-942",
+      "convex"
+    ],
+    "summary": "Summary **Fix: update to `convex@1.48.0` or later and restart `npx convex dev`.** From `convex` 1.22.0 to 1.40.0, `npx convex dev` in anonymous mode (including [agent mode](https://docs.convex.dev/cli/agent-mode)) started a local HTTP server that returned the URL and admin key of every anonymous deployment, with `Acce…"
+  }
+]

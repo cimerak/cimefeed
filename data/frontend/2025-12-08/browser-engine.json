@@ -1,0 +1,18 @@
+[
+  {
+    "id": "5a5d8d502025f9be",
+    "hash": "5a5d8d502025f9be147efcafb78959968a00b59091ed7d53e97264c1b202809d",
+    "domain": "frontend",
+    "date": "2025-12-08",
+    "published_at": "2025-12-08T18:03:00Z",
+    "category": "browser-engine",
+    "title": "Architecting Security for Agentic Capabilities in Chrome",
+    "source": "Google Security",
+    "url": "http://security.googleblog.com/2025/12/architecting-security-for-agentic.html",
+    "tags": [
+      "chrome",
+      "chrome security"
+    ],
+    "summary": "Posted by Nathan Parker, Chrome security team Chrome has been advancing the web’s security for well over 15 years, and we’re committed to meeting new challenges and opportunities with AI. Billions of people trust Chrome to keep them safe by default, and this is a responsibility we take seriously. Following the recent…"
+  }
+]

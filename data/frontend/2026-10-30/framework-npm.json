@@ -1,0 +1,42 @@
+[
+  {
+    "id": "c85120f23fbd0c55",
+    "hash": "c85120f23fbd0c559ea1110b6bdff45f2a36eee481519e939f90436218e2ba7a",
+    "domain": "frontend",
+    "date": "2026-10-30",
+    "published_at": "2026-10-30T23:00:53Z",
+    "category": "framework-npm",
+    "title": "Nuxt: Dot segments in the request path bypass `server/middleware` path checks and server route rules on page routes",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-9v7c-q64q-vv33",
+    "tags": [
+      "CVE-2026-119200",
+      "medium",
+      "CWE-41",
+      "CWE-436",
+      "CWE-863",
+      "nuxt",
+      "@nuxt/nitro-server"
+    ],
+    "summary": "Summary Since `4.6.0`, Nuxt resolves `.` and `..` segments in the request path, including percent-encoded forms such as `%2e`, before rendering a page. Nitro's routing, Nitro's route rules and `server/middleware` see the path with those segments still in place. A request for `/%2e/admin` therefore renders the page at…"
+  },
+  {
+    "id": "6a8059da7e1ee59a",
+    "hash": "6a8059da7e1ee59a8bc74df87870b56239dc4ee8b8d7c85e592009308222bb90",
+    "domain": "frontend",
+    "date": "2026-10-30",
+    "published_at": "2026-10-30T22:57:22Z",
+    "category": "framework-npm",
+    "title": "Signal K resources API path traversal can disclose the JWT signing secret and enable remote code execution",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-4xm8-rg9h-jhq2",
+    "tags": [
+      "CVE-2026-123807",
+      "critical",
+      "CWE-22",
+      "signalk-server",
+      "@signalk/resources-provider"
+    ],
+    "summary": "Summary Path traversal in the Signal K resources and applicationData APIs lets an unauthenticated or low-privileged user read, write and delete files outside the storage root. Reading /security.json discloses the JWT signing secret, enabling admin token forgery and remote code execution. Details Description The v2 RES…"
+  }
+]

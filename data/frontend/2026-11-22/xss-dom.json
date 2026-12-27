@@ -1,0 +1,15 @@
+[
+  {
+    "id": "b0e243b3b417903b",
+    "hash": "b0e243b3b417903b9dbd9650040f9eb389b17c9a1f6a284748211029eeab4534",
+    "domain": "frontend",
+    "date": "2026-11-22",
+    "published_at": "2026-11-22T13:34:56Z",
+    "category": "xss-dom",
+    "title": "DOMPurify 3.5.0",
+    "source": "DOMPurify Releases",
+    "url": "https://github.com/cure53/DOMPurify/releases/tag/3.5.0",
+    "tags": [],
+    "summary": "This release contains security fixes and a few behavior changes, see below. There will be no further 3.4.x release. Changelog Fixed a further SAFE_FOR_TEMPLATES bypass where nested tags could reassemble expressions on reparse, thanks @e1abrador Fixed several ways for DOM-built input to get a template expression past S…"
+  }
+]

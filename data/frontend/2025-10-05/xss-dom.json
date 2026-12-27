@@ -1,0 +1,15 @@
+[
+  {
+    "id": "bd7912fd1f3cf818",
+    "hash": "bd7912fd1f3cf81883e3dad8e83b899f1c18c3aadc4221e0baddbd0121f29e45",
+    "domain": "frontend",
+    "date": "2025-10-05",
+    "published_at": "2025-10-05T00:00:00Z",
+    "category": "xss-dom",
+    "title": "HTML facts﹕ <​in​put ​ty​pe=​\"i​mag​e\"​> a​nd a <​f​ram​e​> XSS bypass",
+    "source": "CTBB Lab",
+    "url": "https://lab.ctbb.show/research/html-facts-input-image-frame-xss",
+    "tags": [],
+    "summary": "Some HTML facts I learned today: First one’s just weird likely not useful but <input type=\"image\"> is a thing apparently. It acts as a submit button and sends x / y coordinates of your mouse as extra parameters. who the heck uses this. Another that may be useful for XSS filter bypasses, as it’s an unusual tag name, wh…"
+  }
+]

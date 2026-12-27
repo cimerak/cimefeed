@@ -1,0 +1,20 @@
+[
+  {
+    "id": "bbbab61c5c0ade33",
+    "hash": "bbbab61c5c0ade332bbba20d7c1bcab5ab66d8104cfab8a133219b755ce5b710",
+    "domain": "frontend",
+    "date": "2026-02-18",
+    "published_at": "2026-02-18T21:50:23Z",
+    "category": "framework-npm",
+    "title": "Ghost has a SQL injection in Content API",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-w52v-v783-gw97",
+    "tags": [
+      "CVE-2026-26980",
+      "critical",
+      "CWE-89",
+      "ghost"
+    ],
+    "summary": "Impact A SQL injection vulnerability existed in Ghost's Content API that allowed unauthenticated attackers to read arbitrary data from the database. Vulnerable Versions This vulnerability is present in Ghost v3.24.0 to v6.19.0. Patches v6.19.1 contains a fix for this issue. **Note:** as this vulnerability lets an atta…"
+  }
+]

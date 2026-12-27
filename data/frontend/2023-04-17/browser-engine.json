@@ -1,0 +1,19 @@
+[
+  {
+    "id": "c52d6354671ba605",
+    "hash": "c52d6354671ba6059c1f12ecfe4892741d8f3ed1c19317a43155f56fc859bc06",
+    "domain": "frontend",
+    "date": "2023-04-17",
+    "published_at": "2023-04-17T00:00:00Z",
+    "category": "browser-engine",
+    "title": "CVE-2023-2033: Google Chromium V8 Type Confusion Vulnerability",
+    "source": "CISA KEV",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-2033",
+    "tags": [
+      "actively-exploited",
+      "CVE-2023-2033",
+      "CWE-843"
+    ],
+    "summary": "Google Chromium V8 Engine contains a type confusion vulnerability that allows a remote attacker to potentially exploit heap corruption via a crafted HTML page. This vulnerability could affect multiple web browsers that utilize Chromium, including, but not limited to, Google Chrome, Microsoft Edge, and Opera."
+  }
+]

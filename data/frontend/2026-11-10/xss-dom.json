@@ -1,0 +1,78 @@
+[
+  {
+    "id": "1abcc6d7a519d6e0",
+    "hash": "1abcc6d7a519d6e0c65790e069ba9660656e4426be1756dcdb64eaebf695d503",
+    "domain": "frontend",
+    "date": "2026-11-10",
+    "published_at": "2026-11-10T20:56:16Z",
+    "category": "xss-dom",
+    "title": "Mongoose walks into inherited properties when hydrating, setting, and merging, allowing overwrites of built-in functions (denial of service) and shared schema state",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-8332-j7wj-wjw4",
+    "tags": [
+      "CVE-2026-125117",
+      "high",
+      "CWE-1321",
+      "mongoose"
+    ],
+    "summary": "Summary Three Mongoose code paths copy data into objects by property name without checking whether the property is the object's own or inherited from its prototype: 1. Loading a document from the database (`init()`, also used by `Model.hydrate()`) 2. Setting a dotted path on a document (`$__set`, used by `new Model(ob…"
+  },
+  {
+    "id": "7024f891fe23312e",
+    "hash": "7024f891fe23312ea33b480654e571b419e4a202827cb63e5121c7775983ac96",
+    "domain": "frontend",
+    "date": "2026-11-10",
+    "published_at": "2026-11-10T20:46:33Z",
+    "category": "xss-dom",
+    "title": "Mongoose: Prototype pollution via Schema.prototype.virtual()",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-6972-9mcm-vhwj",
+    "tags": [
+      "CVE-2026-125118",
+      "medium",
+      "CWE-1321",
+      "mongoose"
+    ],
+    "summary": "Summary Prototype pollution via Schema.prototype.virtual() — the 2022 fix for CVE-2022-2564 / CVE-2022-24304 protected Schema.path()/add() but never virtual(), so the same class of bug is still exploitable in all maintained release lines. Details In lib/schema.js, Schema.prototype.virtual() (defined at line 2643) buil…"
+  },
+  {
+    "id": "a47b004e8df75f30",
+    "hash": "a47b004e8df75f30cd540bd17bffaca831c5dda52c1036fc4fa893d22f82a3df",
+    "domain": "frontend",
+    "date": "2026-11-10",
+    "published_at": "2026-11-10T15:57:51Z",
+    "category": "xss-dom",
+    "title": "OHIF Viewers: DOM-Based Cross Site Scripting (XSS) through MIME type of document",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-xwgp-w3pj-q5h3",
+    "tags": [
+      "CVE-2026-118670",
+      "high",
+      "CWE-79",
+      "@ohif/extension-dicom-pdf"
+    ],
+    "summary": "Summary An XSS (Cross-Site Scripting) vulnerability occurs when an attacker is able to inject their own JavaScript code into a web page's source, which is subsequently processed by the victim's browser. A common cause of this vulnerability is the failure to validate user-supplied data before displaying it within the v…"
+  },
+  {
+    "id": "8175cc5826fa3ddf",
+    "hash": "8175cc5826fa3ddfeb523e169bf84e4d4b0bf333b9cae066cab05606eda6b073",
+    "domain": "frontend",
+    "date": "2026-11-10",
+    "published_at": "2026-11-10T15:57:27Z",
+    "category": "xss-dom",
+    "title": "Altair: DOM-based XSS via attacker-controlled script URLs in the iframe sandbox",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-752m-7p75-49gf",
+    "tags": [
+      "CVE-2026-110802",
+      "medium",
+      "CWE-79",
+      "CWE-829",
+      "altair-static",
+      "altair-express-middleware",
+      "altair-koa-middleware",
+      "altair-fastify-plugin"
+    ],
+    "summary": "Summary Altair `8.5.7` accepts plugin configuration directly from the `iframe-sandbox` query string. When `plugin_sandbox_opts` contains `type: \"scripts\"` and an attacker-controlled URL in `scriptUrls`, the sandbox page creates a classic ` The script displays: Script executed in: http://localhost:4000 This confirms th…"
+  }
+]

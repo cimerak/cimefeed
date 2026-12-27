@@ -1,0 +1,20 @@
+[
+  {
+    "id": "6c50d5740ccce319",
+    "hash": "6c50d5740ccce319d48b2d0cefe9af832fffce11a405c85506bb5fbfcea21d5a",
+    "domain": "frontend",
+    "date": "2026-03-11",
+    "published_at": "2026-03-11T00:31:47Z",
+    "category": "xss-dom",
+    "title": "Hono vulnerable to Prototype Pollution possible through __proto__ key allowed in parseBody({ dot: true })",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-v8w9-8mx6-g223",
+    "tags": [
+      "CVE-2026-56763",
+      "medium",
+      "CWE-1321",
+      "hono"
+    ],
+    "summary": "Summary When using `parseBody({ dot: true })` in HonoRequest, specially crafted form field names such as `__proto__.x` could create objects containing a `__proto__` property. If the parsed result is later merged into regular JavaScript objects using unsafe merge patterns, this may lead to prototype pollution in the ta…"
+  }
+]

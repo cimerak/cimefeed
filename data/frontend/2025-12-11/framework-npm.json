@@ -1,0 +1,28 @@
+[
+  {
+    "id": "b6f020285f03692a",
+    "hash": "b6f020285f03692a545be1f8c1b124ff428bbc680d6275ca28581e84928b0be5",
+    "domain": "frontend",
+    "date": "2025-12-11",
+    "published_at": "2025-12-11T16:00:00Z",
+    "category": "framework-npm",
+    "title": "Next.js Security Update: December 11, 2025",
+    "source": "Next.js Blog",
+    "url": "https://nextjs.org/blog/security-update-2025-12-11",
+    "tags": [],
+    "summary": "Two additional vulnerabilities have been identified in React Server Components. Users should upgrade to patched versions immediately."
+  },
+  {
+    "id": "c521d97eb3b3cfe9",
+    "hash": "c521d97eb3b3cfe977d5480c4919a11f0624cb6a73215a9da986a21f8cd7f095",
+    "domain": "frontend",
+    "date": "2025-12-11",
+    "published_at": "2025-12-11T00:00:00Z",
+    "category": "framework-npm",
+    "title": "Denial of Service and Source Code Exposure in React Server Components",
+    "source": "React Blog",
+    "url": "https://react.dev/blog/2025/12/11/denial-of-service-and-source-code-exposure-in-react-server-components",
+    "tags": [],
+    "summary": "Security researchers have found and disclosed two additional vulnerabilities in React Server Components while attempting to exploit the patches in last week’s critical vulnerability. High vulnerability Denial of Service (CVE-2025-55184), and medium vulnerability Source Code Exposure (CVE-2025-55183)"
+  }
+]

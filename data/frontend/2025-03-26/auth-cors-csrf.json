@@ -1,0 +1,15 @@
+[
+  {
+    "id": "f064234298b3f590",
+    "hash": "f064234298b3f590e0bb39a245b3db373a04432152b63e5c3299edfd2e1e74fa",
+    "domain": "frontend",
+    "date": "2025-03-26",
+    "published_at": "2025-03-26T23:00:00Z",
+    "category": "auth-cors-csrf",
+    "title": "CSPT Resources",
+    "source": "Doyensec",
+    "url": "https://blog.doyensec.com/2025/03/27/cspt-resources.html",
+    "tags": [],
+    "summary": "As a follow up to Maxence Schmitt’s research on Client-Side Path Traversal (CSPT) , we wanted to encourage researchers, bug hunters, and security professionals to explore CSPT further, as it remains an underrated yet impactful attack vector. To support the community, we have compiled a list of blog posts, vulnerabilit…"
+  }
+]

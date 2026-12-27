@@ -1,0 +1,38 @@
+[
+  {
+    "id": "1817366de44f888e",
+    "hash": "1817366de44f888ed246b1a728d92f674598790ee2cf09b8295d013087b12c7a",
+    "domain": "frontend",
+    "date": "2026-05-29",
+    "published_at": "2026-05-29T17:51:05Z",
+    "category": "browser-engine",
+    "title": "vm2 sandbox escape via JSPI-backed Promise `.finally()` species bypass",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-6j2x-vhqr-qr7q",
+    "tags": [
+      "CVE-2026-47210",
+      "critical",
+      "CWE-913",
+      "vm2"
+    ],
+    "summary": "Summary A sandbox escape vulnerability in `vm2` allows arbitrary code execution in the host process when untrusted code is executed with async support on runtimes exposing WebAssembly JSPI (`WebAssembly.promising` / `WebAssembly.Suspending`). In the tested configuration, a JSPI-backed Promise can reach `Promise.protot…"
+  },
+  {
+    "id": "59a423415d3030df",
+    "hash": "59a423415d3030df27f7c0f0d7fbf3dd77392ea5a1a6d54f3f7d5c2e9dc7feac",
+    "domain": "frontend",
+    "date": "2026-05-29",
+    "published_at": "2026-05-29T17:33:58Z",
+    "category": "browser-engine",
+    "title": "vm2 has a Sandbox Escape issue",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-v6mx-mf47-r5wg",
+    "tags": [
+      "CVE-2026-47131",
+      "critical",
+      "CWE-913",
+      "vm2"
+    ],
+    "summary": "Summary By combining `Buffer.call.call({}.__lookupGetter__, Buffer, \"__proto__\")`, `Buffer.call.call({}.__lookupSetter__, Buffer, \"__proto__\")`, and Node.js's `ERR_INVALID_ARG_TYPE` Error, the host's `TypeError` constructor can be obtained, which allows the escape from the sandbox. This allows attackers to run arbitra…"
+  }
+]

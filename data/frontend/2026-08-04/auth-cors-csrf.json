@@ -1,0 +1,20 @@
+[
+  {
+    "id": "73959b7eb78d45f5",
+    "hash": "73959b7eb78d45f588b21564aa1911e96ec324344f5033eb36f13dfa32f4bdd7",
+    "domain": "frontend",
+    "date": "2026-08-04",
+    "published_at": "2026-08-04T19:37:36Z",
+    "category": "auth-cors-csrf",
+    "title": "Flowise: Unauthenticated OAuth2 token refresh endpoint returns access tokens — enables token theft for any connected service",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-qgvm-j2hm-6m38",
+    "tags": [
+      "CVE-2026-70478",
+      "critical",
+      "CWE-200",
+      "flowise"
+    ],
+    "summary": "Summary The OAuth2 token refresh endpoint (`POST /api/v1/oauth2-credential/refresh/:credentialId`) is in `WHITELIST_URLS`, meaning it requires **no authentication**. It decrypts the stored credential (containing `clientId`, `clientSecret`, `refresh_token`), sends a refresh request to the configured OAuth provider, and…"
+  }
+]

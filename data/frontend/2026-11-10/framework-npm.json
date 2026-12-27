@@ -1,0 +1,81 @@
+[
+  {
+    "id": "3f7cf41dc222a6e7",
+    "hash": "3f7cf41dc222a6e7ccc361e09d727ea5440e6b343b958fb5f62ed342f614995f",
+    "domain": "frontend",
+    "date": "2026-11-10",
+    "published_at": "2026-11-10T22:44:12Z",
+    "category": "framework-npm",
+    "title": "React: Unauthenticated Remote Code Execution in React Server Components",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-xqc2-xf4c-x3h3",
+    "tags": [
+      "CVE-2026-126187",
+      "critical",
+      "CWE-502",
+      "react-server-dom-parcel",
+      "react-server-dom-turbopack",
+      "react-server-dom-webpack"
+    ],
+    "summary": "Impact Crafted payloads targeting frameworks supporting React Server Components can lead to remote code execution. This only affects extremely rare cases where responses transport multiple typed arrays and an attacker-controlled value. Updating immediately is recommended. The vulnerability exists in versions 19.0.0 th…"
+  },
+  {
+    "id": "660e4a4676d99d0f",
+    "hash": "660e4a4676d99d0f24c743dba76067553c6f9c18dbe569ee40c59393a2ae6775",
+    "domain": "frontend",
+    "date": "2026-11-10",
+    "published_at": "2026-11-10T19:37:32Z",
+    "category": "framework-npm",
+    "title": "Mongoose: sanitizeFilter not applied on countDocuments",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-pcrw-h46h-c93h",
+    "tags": [
+      "CVE-2026-125120",
+      "critical",
+      "CWE-943",
+      "mongoose"
+    ],
+    "summary": "Impact `sanitizeFilter` is Mongoose's mechanism for protecting against query selector injection attacks. In older versions of Mongoose, `sanitizeFilter` was not applied for `countDocuments()` queries. Patches Patches have been released for all supported Mongoose major release lines. Please upgrade to the following ver…"
+  },
+  {
+    "id": "0f0ba7a341332f16",
+    "hash": "0f0ba7a341332f1614818b9a43aed741283e8d6f2889e11ffa4b30b659162f1e",
+    "domain": "frontend",
+    "date": "2026-11-10",
+    "published_at": "2026-11-10T15:57:25Z",
+    "category": "framework-npm",
+    "title": "bitcoinjs-lib: Undetected merkle node duplication in block root computation validates a forged transaction list",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-8vv3-6qpc-gpw6",
+    "tags": [
+      "CVE-2026-107846",
+      "critical",
+      "CWE-354",
+      "bitcoinjs-lib"
+    ],
+    "summary": "Summary `fastMerkleRoot` pads an odd level by hashing the last node with itself. It does not report that it did so, and `checkTxRoots` never looks for repeated transactions. A peer can therefore duplicate transactions to fill the pad and produce a block with a different transaction list but the same merkle root. The b…"
+  },
+  {
+    "id": "a949fb40c6739a64",
+    "hash": "a949fb40c6739a648dea3fff49fc1e74adc4c47729329df379d0833d5cd32a7e",
+    "domain": "frontend",
+    "date": "2026-11-10",
+    "published_at": "2026-11-10T15:56:52Z",
+    "category": "framework-npm",
+    "title": "node-opcua: Namespace-Level RBAC Fail-Open - Anonymous Write/Call Bypass via Unbound `DefaultRolePermissions",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-xggf-m53x-jc3f",
+    "tags": [
+      "CVE-2026-95860",
+      "critical",
+      "CWE-285",
+      "CWE-636",
+      "CWE-863",
+      "CWE-1188",
+      "node-opcua",
+      "node-opcua-address-space",
+      "node-opcua-server"
+    ],
+    "summary": "Summary An unauthenticated (**Anonymous**) client can **Write** protected Variables and **Call** privileged Methods on any Node that lacks explicit per-node permissions. This follows the inheritance model defined by OPC UA Part 3, §5.2.9, where nodes without an explicit `RolePermissions` attribute inherit the namespac…"
+  }
+]

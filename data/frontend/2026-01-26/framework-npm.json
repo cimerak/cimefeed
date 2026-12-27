@@ -1,0 +1,24 @@
+[
+  {
+    "id": "431596583d2bf232",
+    "hash": "431596583d2bf2326250f1d13e0ea9cb186f65c1d8e95228c0e142f1c3fdc992",
+    "domain": "frontend",
+    "date": "2026-01-26",
+    "published_at": "2026-01-26T18:55:13Z",
+    "category": "framework-npm",
+    "title": "dcap-qvl has Missing Verification for QE Identity",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-796p-j2gh-9m2q",
+    "tags": [
+      "CVE-2026-22696",
+      "critical",
+      "CWE-295",
+      "CWE-347",
+      "dcap-qvl",
+      "@phala/dcap-qvl",
+      "@phala/dcap-qvl-web",
+      "@phala/dcap-qvl-node"
+    ],
+    "summary": "Impact This vulnerability involves a critical gap in the cryptographic verification process within the dcap-qvl. The library fetches QE Identity collateral (including qe_identity, qe_identity_signature, and qe_identity_issuer_chain) from the PCCS. However, it skips to verify the QE Identity signature against its certi…"
+  }
+]

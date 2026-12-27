@@ -1,0 +1,41 @@
+[
+  {
+    "id": "4b09004e95d9f237",
+    "hash": "4b09004e95d9f2371ec93f28c96a64b9c713ea7576cb5323c7362156b4ded56a",
+    "domain": "frontend",
+    "date": "2026-05-19",
+    "published_at": "2026-05-19T20:03:24Z",
+    "category": "xss-dom",
+    "title": "Nuxt: `__nuxt_island` endpoint does not bind responses to request props, enabling shared-cache poisoning",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-g8wj-3cr3-6w7v",
+    "tags": [
+      "CVE-2026-46342",
+      "low",
+      "CWE-79",
+      "CWE-349",
+      "CWE-444",
+      "nuxt",
+      "@nuxt/nitro-server"
+    ],
+    "summary": "Summary The `/__nuxt_island/*` endpoint accepts attacker-controlled `props` query/body parameters and renders any island component without verifying that the URL-resident hash (` _ .json`) was actually issued for those inputs by ` `. The hash is computed and embedded client-side but never validated server-side, so the…"
+  },
+  {
+    "id": "fde2b1978d9a6a6a",
+    "hash": "fde2b1978d9a6a6a6ccbb164e450e23575186abef00a5f21094544133e6a3bcc",
+    "domain": "frontend",
+    "date": "2026-05-19",
+    "published_at": "2026-05-19T15:49:25Z",
+    "category": "xss-dom",
+    "title": "Nuxt: Reflected XSS in `navigateTo()` external redirect",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-fx6j-w5w5-h468",
+    "tags": [
+      "CVE-2026-45669",
+      "medium",
+      "CWE-83",
+      "nuxt"
+    ],
+    "summary": "Summary `navigateTo()` with `external: true` generates a server-side HTML redirect body containing a ` ` tag. The destination URL is only sanitized by replacing `\"` with `%22`, leaving `<`, `>`, `&`, and `'` unencoded. An attacker who can influence the URL passed to `navigateTo(url, { external: true })` can break out…"
+  }
+]

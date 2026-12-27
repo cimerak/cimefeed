@@ -1,0 +1,15 @@
+[
+  {
+    "id": "55ba32e24cf40db2",
+    "hash": "55ba32e24cf40db28aac977da43f8568be043c17939c6e75c6217c241d32e172",
+    "domain": "frontend",
+    "date": "2025-01-08",
+    "published_at": "2025-01-08T23:00:00Z",
+    "category": "auth-cors-csrf",
+    "title": "Bypassing File Upload Restrictions To Exploit Client-Side Path Traversal",
+    "source": "Doyensec",
+    "url": "https://blog.doyensec.com/2025/01/09/cspt-file-upload.html",
+    "tags": [],
+    "summary": "In my previous blog post , I demonstrated how a JSON file could be used as a gadget for Client-Side Path Traversal (CSPT) to perform Cross-Site Request Forgery (CSRF). That example was straightforward because no file upload restriction was enforced. However, real-world applications often impose restrictions on file up…"
+  }
+]

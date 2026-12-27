@@ -1,0 +1,21 @@
+[
+  {
+    "id": "1093a8e7f4f8f0dc",
+    "hash": "1093a8e7f4f8f0dc287beb4b51d0a0073eac54393350ae8c5ce26fd42165d9ac",
+    "domain": "frontend",
+    "date": "2026-11-19",
+    "published_at": "2026-11-19T20:38:35Z",
+    "category": "auth-cors-csrf",
+    "title": "Todoist MCP Server: Browser DNS rebinding lets websites write and delete Todoist data through local MCP server",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-833v-v58w-294h",
+    "tags": [
+      "CVE-2026-76807",
+      "critical",
+      "CWE-346",
+      "CWE-350",
+      "@doist/todoist-mcp"
+    ],
+    "summary": "The self-hosted `todoist-mcp-http` server accepts browser-origin MCP requests with attacker-controlled `Host` and `Origin` headers. A malicious website can use DNS rebinding to route its own origin to a victim's local `127.0.0.1` MCP server, then invoke Todoist MCP tools without a caller credential. This affects `gith…"
+  }
+]

@@ -1,0 +1,23 @@
+[
+  {
+    "id": "c359e069e78ed718",
+    "hash": "c359e069e78ed718507746e859d69bee9ddae5a856d6ad89ca8183ccc48b8ab1",
+    "domain": "frontend",
+    "date": "2026-07-07",
+    "published_at": "2026-07-07T20:56:19Z",
+    "category": "framework-npm",
+    "title": "@better-auth/sso provider registration has server-side request forgery via unvalidated OIDC endpoints",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-5rr4-8452-hf4v",
+    "tags": [
+      "CVE-2026-53513",
+      "critical",
+      "CWE-20",
+      "CWE-345",
+      "CWE-441",
+      "CWE-918",
+      "@better-auth/sso"
+    ],
+    "summary": "Am I affected? Users are affected if all of the following are true: - Their application uses `@better-auth/sso` at a version `>= 0.1.0, < 1.6.11` on the stable line, or any `1.7.0-beta.x` on the pre-release line. - The `sso()` plugin is added to their application's `betterAuth({ plugins: [...] })` array. - Any user wi…"
+  }
+]

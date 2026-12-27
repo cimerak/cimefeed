@@ -1,0 +1,20 @@
+[
+  {
+    "id": "75d2758076f1d36b",
+    "hash": "75d2758076f1d36bf3a0f90ec8ab989cec87ec39be19e4cecd74bc5e36e481fa",
+    "domain": "frontend",
+    "date": "2025-06-05",
+    "published_at": "2025-06-05T00:00:00Z",
+    "category": "browser-engine",
+    "title": "CVE-2025-5419: Google Chromium V8 Out-of-Bounds Read and Write Vulnerability",
+    "source": "CISA KEV",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-5419",
+    "tags": [
+      "actively-exploited",
+      "CVE-2025-5419",
+      "CWE-125",
+      "CWE-787"
+    ],
+    "summary": "Google Chromium V8 contains an out-of-bounds read and write vulnerability that could allow a remote attacker to potentially exploit heap corruption via a crafted HTML page. This vulnerability could affect multiple web browsers that utilize Chromium, including, but not limited to, Google Chrome, Microsoft Edge, and Ope…"
+  }
+]

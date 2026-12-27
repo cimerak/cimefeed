@@ -1,0 +1,19 @@
+[
+  {
+    "id": "086bed79ae1cbc82",
+    "hash": "086bed79ae1cbc828fb2e85a54127a1b8c8af3eb2e47873b2a1ce0f300c95823",
+    "domain": "frontend",
+    "date": "2024-05-16",
+    "published_at": "2024-05-16T00:00:00Z",
+    "category": "browser-engine",
+    "title": "CVE-2024-4761: Google Chromium V8 Out-of-Bounds Memory Write Vulnerability",
+    "source": "CISA KEV",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-4761",
+    "tags": [
+      "actively-exploited",
+      "CVE-2024-4761",
+      "CWE-787"
+    ],
+    "summary": "Google Chromium V8 Engine contains an unspecified out-of-bounds memory write vulnerability via a crafted HTML page. This vulnerability could affect multiple web browsers that utilize Chromium, including, but not limited to, Google Chrome, Microsoft Edge, and Opera."
+  }
+]

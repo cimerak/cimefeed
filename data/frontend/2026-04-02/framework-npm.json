@@ -1,0 +1,15 @@
+[
+  {
+    "id": "37b2204607e61168",
+    "hash": "37b2204607e611687fc330d472197f3a45f4424ec17e89de9b7ab438ef4b6d50",
+    "domain": "frontend",
+    "date": "2026-04-02",
+    "published_at": "2026-04-02T00:00:00Z",
+    "category": "framework-npm",
+    "title": "The Dot-Dot-Slash That Frameworks Hand You: CSPT Across Every Major Frontend Framework",
+    "source": "CTBB Lab",
+    "url": "https://lab.ctbb.show/research/the-dot-dot-slash-that-frameworks-hand-you",
+    "tags": [],
+    "summary": "{% raw %} How I mapped the decoding pipelines of 8 frontend frameworks and found that every single one gives attackers traversal primitives Client Side Path Traversal (CSPT) is my favorite gadget. It’s a client-side attack primitive that lets you bypass frontend route guards and control the location of the api call. I…"
+  }
+]

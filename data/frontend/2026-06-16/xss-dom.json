@@ -1,0 +1,76 @@
+[
+  {
+    "id": "ca0829d06dfeab0f",
+    "hash": "ca0829d06dfeab0f5ee3f2c0d9e5dc6626817312b99d28080568390c1918cf33",
+    "domain": "frontend",
+    "date": "2026-06-16",
+    "published_at": "2026-06-16T23:38:47Z",
+    "category": "xss-dom",
+    "title": "Cross-site scripting via <NoScript> slot content in Nuxt's head components",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-m3q2-p4fw-w38m",
+    "tags": [
+      "CVE-2026-56317",
+      "low",
+      "CWE-79",
+      "nuxt"
+    ],
+    "summary": "Impact Nuxt's globally registered ` ` component (from `@unhead/vue` head components, re-exported by Nuxt) wrote its default-slot content to the `innerHTML` of the ` ` head tag, bypassing the HTML escaping that `{{ }}` interpolation normally applies in Vue templates. Applications that placed untrusted, attacker-control…"
+  },
+  {
+    "id": "afde383ee8e5ed9d",
+    "hash": "afde383ee8e5ed9d6974c5aada04e3a496730a50cbb835ed19422024d36c467a",
+    "domain": "frontend",
+    "date": "2026-06-16",
+    "published_at": "2026-06-16T14:57:21Z",
+    "category": "xss-dom",
+    "title": "Astro: XSS via Unescaped Attribute Names in Spread Props",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-jrpj-wcv7-9fh9",
+    "tags": [
+      "CVE-2026-54298",
+      "medium",
+      "CWE-79",
+      "astro"
+    ],
+    "summary": "Summary The `spreadAttributes` function in Astro's server-side rendering pipeline iterates over object keys and passes them directly to `addAttribute`, which interpolates the key into the HTML output without escaping. When a developer uses the spread syntax `{...props}` on an HTML element and the object keys come from…"
+  },
+  {
+    "id": "3175eaa16282aab8",
+    "hash": "3175eaa16282aab8b1b13ac409191fd6e2872cd0fc218db61608ed9d2c77048b",
+    "domain": "frontend",
+    "date": "2026-06-16",
+    "published_at": "2026-06-16T14:05:06Z",
+    "category": "xss-dom",
+    "title": "Astro: Reflected XSS via unescaped slot name",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-8hv8-536x-4wqp",
+    "tags": [
+      "CVE-2026-50146",
+      "high",
+      "CWE-79",
+      "CWE-80",
+      "astro"
+    ],
+    "summary": "Summary When a component uses a `client:*` directive, Astro inserts named slot content into a `data-astro-template` attribute without HTML escaping the slot name allowing an attacker to break out of the attribute context and inject arbitrary HTML, resulting in reflected XSS during SSR. This is similar to GHSA-wrwg-2hg…"
+  },
+  {
+    "id": "c5d2d343e68d89fc",
+    "hash": "c5d2d343e68d89fcfc469007a792ccbbde0255dbf3796b9daff0bbdc6cf0f90e",
+    "domain": "frontend",
+    "date": "2026-06-16",
+    "published_at": "2026-06-16T13:49:36Z",
+    "category": "xss-dom",
+    "title": "Nuxt: Reflected XSS in `<NuxtLink>` via unsanitised `javascript:` or `data:` URL",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-934w-87qh-qr26",
+    "tags": [
+      "CVE-2026-53722",
+      "medium",
+      "CWE-79",
+      "CWE-83",
+      "nuxt"
+    ],
+    "summary": "Summary ` ` did not validate the URL scheme of values bound to its `to` or `href` props before rendering them into the `href` attribute of the underlying ` ` element. When an application binds attacker-controlled input (a query parameter, a CMS field, a user-supplied profile URL) to ` ` or `:href`, the attacker can su…"
+  }
+]

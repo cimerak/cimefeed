@@ -1,0 +1,57 @@
+[
+  {
+    "id": "b373c6d1ffd4ebf2",
+    "hash": "b373c6d1ffd4ebf2f3715b4706e1e5930a50fd08b341aab5f0dea6d2f4b964c0",
+    "domain": "frontend",
+    "date": "2026-10-07",
+    "published_at": "2026-10-07T20:31:51Z",
+    "category": "auth-cors-csrf",
+    "title": "Next.js has information disclosure in development server's Model Context Protocol endpoint",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-39w2-rjm5-chcv",
+    "tags": [
+      "CVE-2026-94486",
+      "low",
+      "CWE-346",
+      "next"
+    ],
+    "summary": "The Next.js development server (`next dev`) exposes a Model Context Protocol endpoint that does not verify which website a request originates from, allowing a malicious website visited by the developer to read sensitive development data — including the project's location on disk, source code snippets from error report…"
+  },
+  {
+    "id": "57bbb7c415137f9d",
+    "hash": "57bbb7c415137f9d8fbed0ef4e63c18b83a2625add8905c0bb0f46faa4f3ccdc",
+    "domain": "frontend",
+    "date": "2026-10-07",
+    "published_at": "2026-10-07T20:31:33Z",
+    "category": "auth-cors-csrf",
+    "title": "Next.js has information disclosure in App Router metadata image routes via dynamicParams bypass",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-f87g-xv8r-7p7x",
+    "tags": [
+      "CVE-2026-94485",
+      "medium",
+      "CWE-346",
+      "next"
+    ],
+    "summary": "In Next.js App Router applications built with webpack, metadata image routes such as opengraph-image and twitter-image ignore the `dynamicParams` route segment option. An attacker can request metadata image URLs for dynamic segments that were deliberately excluded from `generateStaticParams()`."
+  },
+  {
+    "id": "917604dc27db9f1e",
+    "hash": "917604dc27db9f1e5931fdca6c59d4a24057bfd8ae0eb28cf9a8aeda4e2bcb19",
+    "domain": "frontend",
+    "date": "2026-10-07",
+    "published_at": "2026-10-07T20:29:41Z",
+    "category": "auth-cors-csrf",
+    "title": "Payload external upload trust validation issue",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-pj5h-5q6c-3pfx",
+    "tags": [
+      "CVE-2026-105861",
+      "high",
+      "CWE-200",
+      "CWE-346",
+      "payload"
+    ],
+    "summary": "Impact Under certain external upload configurations, Payload could send authentication data to a destination that was not verified as trusted. If the affected request contained a valid session, this could expose that session to an unintended recipient. **You are affected if:** - You have enabled external URL-based upl…"
+  }
+]

@@ -1,0 +1,66 @@
+[
+  {
+    "id": "a7ffc4cec7991300",
+    "hash": "a7ffc4cec7991300d8d9815cbc1805ff9aba73a5d3fc3fb66cbb4ff37a8ffcb0",
+    "domain": "frontend",
+    "date": "2026-12-15",
+    "published_at": "2026-12-15T23:00:00Z",
+    "category": "browser-engine",
+    "title": "Chrome for Android Update",
+    "source": "Chrome Releases",
+    "url": "http://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html",
+    "tags": [
+      "Chrome for Android",
+      "Stable updates"
+    ],
+    "summary": "Hi, everyone! We've just released Chrome 159 (159.0.8154.107) for Android. It'll become available on Google Play over the next few days. This release includes stability and performance improvements. You can see a full list of the changes in the Git log . If you find a new issue, please let us know by filing a bug . An…"
+  },
+  {
+    "id": "af3f90249f717115",
+    "hash": "af3f90249f71711544b28b7f8259c925b0c35f53e3151e7262709b8213009d40",
+    "domain": "frontend",
+    "date": "2026-12-15",
+    "published_at": "2026-12-15T21:49:57Z",
+    "category": "browser-engine",
+    "title": "Extended Stable Update for Desktop",
+    "source": "Chrome Releases",
+    "url": "http://chromereleases.googleblog.com/2026/12/extended-stable-update-for-desktop_01746129279.html",
+    "tags": [
+      "Desktop Update",
+      "Extended Stable updates"
+    ],
+    "summary": "The Extended Stable channel has been updated to 156.0.8078.157 for Windows and Mac, which will roll out over the coming days/weeks. A full list of changes in this build is available in the Log . Security Fixes Note: Access to bug details and links may be kept restricted until a majority of users are updated with a fix…"
+  },
+  {
+    "id": "c04aeba72083e915",
+    "hash": "c04aeba72083e915544e5e26327c5c0fe46ff0f05025622d44bdc43b39532178",
+    "domain": "frontend",
+    "date": "2026-12-15",
+    "published_at": "2026-12-15T21:49:52Z",
+    "category": "browser-engine",
+    "title": "Stable Channel Update for Desktop",
+    "source": "Chrome Releases",
+    "url": "http://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html",
+    "tags": [
+      "Desktop Update",
+      "Stable updates"
+    ],
+    "summary": "The Stable channel has been updated to 159.0.8154.107/.108 for Windows and Mac and 159.0.8154.107 to Linux which will roll out over the coming days/weeks. A full list of changes in this build is available in the Log Security Fixes and Rewards Note: Access to bug details and links may be kept restricted until a majorit…"
+  },
+  {
+    "id": "3592c5eb91dc262e",
+    "hash": "3592c5eb91dc262e3a8a148dd2644f8e977613c088e7ccc993faf443fea1a11a",
+    "domain": "frontend",
+    "date": "2026-12-15",
+    "published_at": "2026-12-15T00:00:00Z",
+    "category": "browser-engine",
+    "title": "Security Vulnerabilities fixed in Firefox 162.0.1",
+    "source": "Mozilla Advisory",
+    "url": "https://www.mozilla.org/en-US/security/advisories/mfsa2026-142/",
+    "tags": [
+      "high",
+      "CVE-2026-151049"
+    ],
+    "summary": "CVE-2026-151049: Invalid pointer in the Layout: Generated Content, Lists, and Counters component"
+  }
+]

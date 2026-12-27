@@ -1,0 +1,20 @@
+[
+  {
+    "id": "547bedb8041d360f",
+    "hash": "547bedb8041d360f49adca579a3b4a901687685caef74938f5bb48f6b1b48720",
+    "domain": "frontend",
+    "date": "2026-10-08",
+    "published_at": "2026-10-08T22:09:06Z",
+    "category": "auth-cors-csrf",
+    "title": "AdonisJS: Unencoded route parameters can produce open redirects",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-2m6q-8v3h-jqww",
+    "tags": [
+      "CVE-2026-107718",
+      "medium",
+      "CWE-601",
+      "@adonisjs/http-server"
+    ],
+    "summary": "Route parameters are inserted into generated URLs without URI encoding. When an application passes untrusted input to a route whose first path segment is dynamic, a value beginning with / can produce a scheme-relative URL. For example: router.get('/:page', handler).as('pages.show') response.redirect().toRoute('pages.s…"
+  }
+]

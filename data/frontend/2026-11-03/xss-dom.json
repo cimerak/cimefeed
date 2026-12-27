@@ -1,0 +1,23 @@
+[
+  {
+    "id": "cb851f750dee0207",
+    "hash": "cb851f750dee0207644bd822f40c2b3edbfbf62fb6dd0953011a968feeb39f11",
+    "domain": "frontend",
+    "date": "2026-11-03",
+    "published_at": "2026-11-03T17:53:42Z",
+    "category": "xss-dom",
+    "title": "Elo JavaScript emitter has sandbox escape to arbitrary Node.js / browser code execution via unfiltered `.constructor` member access",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-33r5-xmm8-v6x5",
+    "tags": [
+      "CVE-2026-44267",
+      "critical",
+      "CWE-79",
+      "CWE-94",
+      "CWE-693",
+      "CWE-1336",
+      "@enspirit/elo"
+    ],
+    "summary": "Summary An unauthenticated attacker who controls a string passed to any Elo JavaScript-emission path — `defaultFormats.elo.parse()`, the `bin/elo` CLI, or the live browser playground at `elo-lang.org/try` — can execute arbitrary code in the host JavaScript runtime. A payload built from the `.constructor.constructor` c…"
+  }
+]

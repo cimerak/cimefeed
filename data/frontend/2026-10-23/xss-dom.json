@@ -1,0 +1,92 @@
+[
+  {
+    "id": "f78b20dd8390a74e",
+    "hash": "f78b20dd8390a74e74713dfdce6af397bbb71a4936c2e8b0165c6f7382d4e4d2",
+    "domain": "frontend",
+    "date": "2026-10-23",
+    "published_at": "2026-10-23T22:09:52Z",
+    "category": "xss-dom",
+    "title": "Serialize JavaScript: Cross-site scripting (XSS) via unescaped </script at the end of a serialized function body",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-m5mm-p8h7-m29v",
+    "tags": [
+      "CVE-2026-115897",
+      "low",
+      "CWE-79",
+      "serialize-javascript"
+    ],
+    "summary": "Impact `serialize-javascript` escapes its output so it is safe to embed inside a ` // } Embedded in a `"
+  },
+  {
+    "id": "b542c31a04f3ea1b",
+    "hash": "b542c31a04f3ea1bb8ccfee77c89e4dbbd4f5919aba8be7e84e1b59932d8a15f",
+    "domain": "frontend",
+    "date": "2026-10-23",
+    "published_at": "2026-10-23T22:06:13Z",
+    "category": "xss-dom",
+    "title": "Happy DOM: Incomplete fix for CVE-2026-33943: unsanitized import alias leads to host code execution",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-834v-8h66-3h79",
+    "tags": [
+      "CVE-2026-115895",
+      "high",
+      "CWE-94",
+      "happy-dom"
+    ],
+    "summary": "Summary The ESM compiler in `happy-dom@20.14.5` does not validate imported local binding aliases before interpolating them into generated JavaScript. As a result, an invalid ESM import alias can be transformed into a valid JavaScript destructuring default initializer and executed. This appears to be an alternate injec…"
+  },
+  {
+    "id": "bf6e9a80e13dd595",
+    "hash": "bf6e9a80e13dd5956571151ab3613e7917226bbde8614867f2cbdd5b8b1f2846",
+    "domain": "frontend",
+    "date": "2026-10-23",
+    "published_at": "2026-10-23T21:36:40Z",
+    "category": "xss-dom",
+    "title": "fast-uri vulnerable to scheme injection via an unescaped first-segment colon in suffix references",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-333x-w4r6-6crp",
+    "tags": [
+      "CVE-2026-110725",
+      "low",
+      "CWE-41",
+      "CWE-116",
+      "fast-uri"
+    ],
+    "summary": "Impact `fast-uri`'s `serialize()`, `normalize()`, and `resolve()`, when called with the non-default option `reference: 'suffix'` on a reference that has no authority, emit a relative reference whose first path segment contains a bare colon without escaping it. RFC 3986 section 3.3 requires the first segment of a `path…"
+  },
+  {
+    "id": "824a0d625056a309",
+    "hash": "824a0d625056a309b2fdbd3bfa0771793348405cee35ddd3dff8eab492da5ea6",
+    "domain": "frontend",
+    "date": "2026-10-23",
+    "published_at": "2026-10-23T20:55:31Z",
+    "category": "xss-dom",
+    "title": "odf-kit has HTML injection leading to XSS in odsToHtml() via unescaped style attribute values",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-2rqm-h6hv-g79v",
+    "tags": [
+      "medium",
+      "CWE-79",
+      "odf-kit"
+    ],
+    "summary": "Summary ODF style values are interpolated into `style=\"...\"` attributes without HTML-escaping in odf-kit's ODS to-HTML renderer (`odsToHtml()`). A double-quote character inside an attacker-controlled style value breaks out of the attribute, allowing arbitrary HTML/attribute injection — and therefore script execution (…"
+  },
+  {
+    "id": "5682e02e03ab7dd4",
+    "hash": "5682e02e03ab7dd4d93fcd41fb79f240140b4a67e47c0310638ae38ad555d1f4",
+    "domain": "frontend",
+    "date": "2026-10-23",
+    "published_at": "2026-10-23T20:43:30Z",
+    "category": "xss-dom",
+    "title": "SvelteKit : XSS via untrusted cache-control header in prerendered page",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-27mw-82g8-phjj",
+    "tags": [
+      "CVE-2026-114061",
+      "low",
+      "CWE-79",
+      "@sveltejs/kit"
+    ],
+    "summary": "Impact Applications that prerender pages and use `setHeaders` to set a `cache-control` header from an untrusted source are vulnerable to cross-site scripting (XSS). SvelteKit inserts the header value into a ` ` tag without escaping it. An attacker who can influence this value at prerender time can break out of the `co…"
+  }
+]

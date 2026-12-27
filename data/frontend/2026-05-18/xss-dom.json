@@ -1,0 +1,20 @@
+[
+  {
+    "id": "68d1ba29cb940b40",
+    "hash": "68d1ba29cb940b40a60d150c37a6670171ebeff2ae83264c3623db935b9bbe4c",
+    "domain": "frontend",
+    "date": "2026-05-18",
+    "published_at": "2026-05-18T17:07:04Z",
+    "category": "xss-dom",
+    "title": "@tmlmobilidade/utils has prototype pollution in its setValueAtPath",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-cmxg-94mg-jq94",
+    "tags": [
+      "CVE-2026-45325",
+      "high",
+      "CWE-1321",
+      "@tmlmobilidade/utils"
+    ],
+    "summary": "Impact Prototype pollution vulnerability in @tmlmobilidade/utils for setValueAtPath(). Patches A fix is available in versions 20260509.340.15 and up."
+  }
+]

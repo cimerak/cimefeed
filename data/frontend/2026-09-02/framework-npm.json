@@ -1,0 +1,39 @@
+[
+  {
+    "id": "0ff4bad2f83c84f0",
+    "hash": "0ff4bad2f83c84f06cf7ed86d35137d174c88c66e8648de0a453318725f38bf1",
+    "domain": "frontend",
+    "date": "2026-09-02",
+    "published_at": "2026-09-02T14:53:14Z",
+    "category": "framework-npm",
+    "title": "Orval: Import-time RCE via query-parameter default -> zod module-level template literal",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-p4cg-3328-rvfg",
+    "tags": [
+      "CVE-2026-72716",
+      "critical",
+      "CWE-1336",
+      "orval"
+    ],
+    "summary": "Summary Orval's zod schema generation emits the **query-parameter** `default` value as a module-level template literal (`export const …Default = ` `;`) without escaping `${` or the backtick. A default of the form `v${ }w` injects a live JavaScript expression evaluated when the generated zod schema module is imported,…"
+  },
+  {
+    "id": "4ef5a22d5fd6ee04",
+    "hash": "4ef5a22d5fd6ee0454dd353c066075734b1f71bdf8028f57a7f47a3a1aabefe0",
+    "domain": "frontend",
+    "date": "2026-09-02",
+    "published_at": "2026-09-02T14:52:56Z",
+    "category": "framework-npm",
+    "title": "Orval: Import-time RCE via schema property name -> computed-property-key injection in the zod client",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-6mr6-jvcr-2f25",
+    "tags": [
+      "CVE-2026-71866",
+      "critical",
+      "CWE-89",
+      "CWE-95",
+      "orval"
+    ],
+    "summary": "Summary orval's zod client emits each schema property name as a double-quoted key in the generated zod.object({...}) WITHOUT escaping the double quote. A \" in a property name closes the key and lands in object-literal context, where an injected computed property key [expr] is evaluated when zod.object({...}) runs -- w…"
+  }
+]

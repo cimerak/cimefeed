@@ -1,0 +1,20 @@
+[
+  {
+    "id": "d96769858e7c3cb9",
+    "hash": "d96769858e7c3cb985a13a88ed5e5ea12eec994ef13c274259275ef8ce29f6fa",
+    "domain": "frontend",
+    "date": "2026-07-24",
+    "published_at": "2026-07-24T21:50:45Z",
+    "category": "browser-engine",
+    "title": "sm-crypto: Predictable SM2 key generation in Node.js: default RNG uses Math.random + wall clock",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-vh45-f885-3848",
+    "tags": [
+      "CVE-2026-73567",
+      "critical",
+      "CWE-338",
+      "sm-crypto"
+    ],
+    "summary": "Summary `sm-crypto` (npm package **0.4.0**, the latest release, published 2026-01-20) generates SM2 private keys and signing ephemeral scalars from a single module-wide RNG instance (`src/sm2/utils.js`: `const rng = new SecureRandom()`). `SecureRandom` is jsbn's PRNG, which seeds an **ARC4** stream from `window.crypto…"
+  }
+]

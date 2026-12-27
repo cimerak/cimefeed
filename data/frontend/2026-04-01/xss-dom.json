@@ -1,0 +1,24 @@
+[
+  {
+    "id": "d60e89c1f51c2541",
+    "hash": "d60e89c1f51c2541af952575196e7b3d5dae871b83c5d5bd358d0b292459090d",
+    "domain": "frontend",
+    "date": "2026-04-01",
+    "published_at": "2026-04-01T23:50:27Z",
+    "category": "xss-dom",
+    "title": "lodash vulnerable to prototype pollution via array-path bypass in `_.unset`, `_.omit`, and `_.pullAt",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-f23m-r3pf-42rh",
+    "tags": [
+      "CVE-2026-2950",
+      "medium",
+      "CWE-1321",
+      "lodash",
+      "lodash-es",
+      "lodash-amd",
+      "lodash.unset",
+      "lodash.omit"
+    ],
+    "summary": "Impact The `_.unset`, `_.omit`, and `_.pullAt` functions are vulnerable to prototype pollution. The fix for [CVE-2025-13465](https://github.com/lodash/lodash/security/advisories/GHSA-xxjr-mmjv-4gpg) only guards against string key members, so an attacker can bypass the check by passing array-wrapped path segments. This…"
+  }
+]

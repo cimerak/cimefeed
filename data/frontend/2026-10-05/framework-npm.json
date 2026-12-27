@@ -1,0 +1,189 @@
+[
+  {
+    "id": "3153f1e4c32d8f97",
+    "hash": "3153f1e4c32d8f9774cdf7fe3db65c9e0517818ba3484eaf95d0b8b3036e0409",
+    "domain": "frontend",
+    "date": "2026-10-05",
+    "published_at": "2026-10-05T23:48:21Z",
+    "category": "framework-npm",
+    "title": "simple-git: `VISUAL` editor environment variable is omitted from unsafe editor detection",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-v5rq-49vh-5v5c",
+    "tags": [
+      "CVE-2026-102829",
+      "critical",
+      "CWE-78",
+      "CWE-184",
+      "@simple-git/argv-parser"
+    ],
+    "summary": "Security control bypass in `@simple-git/argv-parser`: Git's `VISUAL` editor fallback is not classified as `allowUnsafeEditor` Report metadata | Field | Value | | --- | --- | | Package | `@simple-git/argv-parser` (npm, `pkg:npm/%40simple-git/argv-parser`) | | Repository | https://github.com/steveukx/git-js | | Componen…"
+  },
+  {
+    "id": "ad731daaca99a37a",
+    "hash": "ad731daaca99a37ac5f64fbb2bcbdf8f5847cc40803d410773144187f7c31a8d",
+    "domain": "frontend",
+    "date": "2026-10-05",
+    "published_at": "2026-10-05T23:48:14Z",
+    "category": "framework-npm",
+    "title": "simple-git unsafe-operation guard does not block trailer command configuration",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-x6jw-m9v5-85vh",
+    "tags": [
+      "CVE-2026-102828",
+      "critical",
+      "CWE-78",
+      "CWE-184",
+      "simple-git"
+    ],
+    "summary": "Affected product The default `blockUnsafeOperationsPlugin` in `simple-git` when an application permits untrusted values to reach `SimpleGitOptions.config` or Git inline configuration arguments such as `-c = `. Summary `trailer. .cmd` is not recognized as unsafe by the default guard. Therefore, a configured inline valu…"
+  },
+  {
+    "id": "b4651631197167e3",
+    "hash": "b4651631197167e3cdabbb86b84d4f3b6657edd4c2a61e3f676c159d006b11e8",
+    "domain": "frontend",
+    "date": "2026-10-05",
+    "published_at": "2026-10-05T23:40:43Z",
+    "category": "framework-npm",
+    "title": "Seroval: `fromJSON()` Promise thenable assimilation invokes plugin-produced callables (bypass of GHSA-mv8w-475r-vwqw)",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-p6vx-979v-rg4c",
+    "tags": [
+      "CVE-2026-104846",
+      "critical",
+      "CWE-843",
+      "seroval"
+    ],
+    "summary": "A fulfilled Promise node deserialized by `fromJSON()` can trigger unintended invocation of a plugin-produced callable through native ECMAScript thenable assimilation. This bypasses the type-confusion fix in `seroval@1.5.3` (GHSA-mv8w-475r-vwqw / CVE-2026-59940) and affects every plugin-capable release from `0.12.0` th…"
+  },
+  {
+    "id": "d2fb90bc9d966e1c",
+    "hash": "d2fb90bc9d966e1c8b6739436ddf382fe0ecc8b1679de37eae19d17cf1de89ce",
+    "domain": "frontend",
+    "date": "2026-10-05",
+    "published_at": "2026-10-05T23:30:26Z",
+    "category": "framework-npm",
+    "title": "proxy-addr vulnerable to IP spoofing via IPv4-mapped IPv6 trust subnet",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-jqcg-44mw-7w3h",
+    "tags": [
+      "CVE-2026-90711",
+      "critical",
+      "CWE-290",
+      "CWE-348",
+      "CWE-697",
+      "proxy-addr"
+    ],
+    "summary": "Impact `proxy-addr` determines which network hops are trusted proxies so that `X-Forwarded-For` can be believed. When an application configures a trust subnet as an IPv4-mapped IPv6 address with a short prefix, such as `::ffff:10.0.0.0/8` (the correct spelling is `::ffff:10.0.0.0/104`), the subnet compiles with all-ze…"
+  },
+  {
+    "id": "48f8ea4b993bf861",
+    "hash": "48f8ea4b993bf861ae63f4308b4b84989c8d80a8b91cfb8be03a31a8a00c1515",
+    "domain": "frontend",
+    "date": "2026-10-05",
+    "published_at": "2026-10-05T23:24:29Z",
+    "category": "framework-npm",
+    "title": "vm2: NodeVM custom resolution bypasses external path boundaries",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-5h3f-q97h-ccvc",
+    "tags": [
+      "CVE-2026-100721",
+      "critical",
+      "CWE-863",
+      "vm2"
+    ],
+    "summary": "Summary At source revision `91034466bfb7f56b95fd48083ec6ca36d058f164` of vm2 3.11.8, an untrusted `NodeVM` guest can turn one allowlisted custom-resolved module into authorization for a separate file whose path merely shares the resolved path's string prefix. `LegacyResolver.customResolve` stores the resolved path in…"
+  },
+  {
+    "id": "e9067aaea7358be4",
+    "hash": "e9067aaea7358be4a99e018beb65ca6c49a7b74f8f5279296aea912dc7cdb29d",
+    "domain": "frontend",
+    "date": "2026-10-05",
+    "published_at": "2026-10-05T22:47:09Z",
+    "category": "framework-npm",
+    "title": "vm2: Sandbox Escape (NodeVM)",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-88hf-g992-jg85",
+    "tags": [
+      "CVE-2026-92955",
+      "critical",
+      "CWE-913",
+      "vm2"
+    ],
+    "summary": "Summary It being possible to obtain the host `__proto__` getter/setter, has been used in many reports: - https://github.com/patriksimek/vm2/security/advisories/GHSA-vwrp-x96c-mhwq - https://github.com/patriksimek/vm2/security/advisories/GHSA-v6mx-mf47-r5wg - https://github.com/patriksimek/vm2/security/advisories/GHSA-…"
+  },
+  {
+    "id": "e888ba29ed129645",
+    "hash": "e888ba29ed1296454fa4ecc4e49592bb7ec497a14abe81710a611bd1c4f32c7c",
+    "domain": "frontend",
+    "date": "2026-10-05",
+    "published_at": "2026-10-05T22:45:48Z",
+    "category": "framework-npm",
+    "title": "vm2: Host-returned Promise rejection can bypass vm2's unhandled-rejection hardening and terminate the host process",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-gjq8-xm47-88rc",
+    "tags": [
+      "CVE-2026-92954",
+      "critical",
+      "CWE-248",
+      "CWE-703",
+      "vm2"
+    ],
+    "summary": "Summary vm2 current head (`v3.11.5`, commit `7a1f5100b96f48d34e0fe104ab37c0acc5944f92`) can still be used to terminate the host Node.js process when sandbox code calls a host-realm function that returns a rejected host Promise and then ignores the returned value. This is an incomplete-fix variant of the `GHSA-hw58-p9x…"
+  },
+  {
+    "id": "d853a749bab011d0",
+    "hash": "d853a749bab011d0aca80b0434bf95f3bc0a8ff5ca3f289d49198e31bd448ba2",
+    "domain": "frontend",
+    "date": "2026-10-05",
+    "published_at": "2026-10-05T22:38:04Z",
+    "category": "framework-npm",
+    "title": "vm2 sandbox escape to host RCE via revisited host-wrapped AggregateError bypassing Error sanitization cycle short-circuit",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-x965-fc75-jpqh",
+    "tags": [
+      "CVE-2026-92934",
+      "critical",
+      "CWE-693",
+      "vm2"
+    ],
+    "summary": "Summary vm2 `3.11.6` (this fork's latest release) contains an incomplete-fix bypass of the Error.cause host-reference sanitization added in GHSA-m283-3h24-438v (commit `7e3faaf`). Sandbox code that catches a host-wrapped `AggregateError` which is *revisited within a single `handleException` traversal* (self-cycle, mut…"
+  },
+  {
+    "id": "6cbdc7f923ae326d",
+    "hash": "6cbdc7f923ae326d430daf0db0de11171f74441659153c20a5b37bd19a5b5dcb",
+    "domain": "frontend",
+    "date": "2026-10-05",
+    "published_at": "2026-10-05T22:34:50Z",
+    "category": "framework-npm",
+    "title": "vm2: NodeVM `require.external` without an explicit `require.root` grants unrestricted host filesystem access and full RCE",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-j3hm-6rg5-mchv",
+    "tags": [
+      "CVE-2026-92946",
+      "critical",
+      "CWE-913",
+      "vm2"
+    ],
+    "summary": "Summary `NodeVM`'s `require.external` option lets sandboxed code `require()` local files and npm packages. When `require.external` is enabled and `require.root` is **not explicitly set to a path that excludes `node_modules`**, two defaults combine to fully defeat the sandbox: - `require.root` defaults to **unrestricte…"
+  },
+  {
+    "id": "e856932d0d5590af",
+    "hash": "e856932d0d5590afd4d6e5b4453715e739c62019b840812a0486e329774162e8",
+    "domain": "frontend",
+    "date": "2026-10-05",
+    "published_at": "2026-10-05T22:34:35Z",
+    "category": "framework-npm",
+    "title": "vm2: Sandboxed code can read and write host-realm memory via Node's shared Buffer pool",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-fcqc-726x-5wfc",
+    "tags": [
+      "CVE-2026-92947",
+      "critical",
+      "CWE-200",
+      "CWE-653",
+      "CWE-668",
+      "vm2"
+    ],
+    "summary": "Summary Sandboxed code is able to disclose host memory used by small allocations by `Buffer.from`, `Buffer.concat`. Details vm2 exposes `Buffer` object to sandboxed code by default. Small [`Buffer` allocations](https://nodejs.org/api/buffer.html#static-method-bufferallocunsafesize) (for example, [Buffer.allocUnsafe()]…"
+  }
+]

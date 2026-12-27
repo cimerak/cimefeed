@@ -1,0 +1,38 @@
+[
+  {
+    "id": "88b4b1aae435500c",
+    "hash": "88b4b1aae435500c21aba4ee61bf66a310691db9d6992bcdcf008db149818d04",
+    "domain": "frontend",
+    "date": "2026-09-22",
+    "published_at": "2026-09-22T20:34:38Z",
+    "category": "xss-dom",
+    "title": "Unleash: CR-approval email renders user-controlled raw HTML",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-7hvx-28gp-mf6j",
+    "tags": [
+      "CVE-2026-76909",
+      "low",
+      "CWE-79",
+      "unleash-server"
+    ],
+    "summary": "Summary The change-request approval HTML email template renders fields as raw HTML. User who can create a change request can inject HTML into approval notification emails. I was not able to confirm Enterprise platform is using vulnerable code nor that it doesn't sanitize input. Details `src/mailtemplates/requested-cr-…"
+  },
+  {
+    "id": "2eb57009e6b14784",
+    "hash": "2eb57009e6b14784fbd8eb1dfb124be580b1999eb811b178ae668a54dde2fdd8",
+    "domain": "frontend",
+    "date": "2026-09-22",
+    "published_at": "2026-09-22T20:34:35Z",
+    "category": "xss-dom",
+    "title": "Novu: Stored XSS in In-App Inbox via notification redirect.url javascript: scheme",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-8gr3-5j6f-25gp",
+    "tags": [
+      "CVE-2026-75510",
+      "medium",
+      "CWE-79",
+      "@novu/js"
+    ],
+    "summary": "Summary The `@novu/js` In-App Inbox renderer passes a notification's `redirect.url` to `window.open()` with no URL-scheme validation. The value originates from a notification's call-to-action and is delivered to the recipient verbatim. An authenticated organization member (or any holder of the environment API key) cre…"
+  }
+]

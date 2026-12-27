@@ -1,0 +1,81 @@
+domain: frontend
+
+# GitHub advisories are the union of three queries, so one missing CWE cannot hide a bug.
+ghsa:
+  ecosystem: npm
+  cwes: [CWE-79, CWE-80, CWE-83, CWE-87, CWE-94, CWE-113, CWE-116, CWE-346, CWE-349, CWE-352,
+         CWE-384, CWE-444, CWE-525, CWE-601, CWE-614, CWE-915, CWE-942, CWE-1004, CWE-1021,
+         CWE-1275, CWE-1321, CWE-1336]
+  packages: [next, react, react-dom, react-router, vue, nuxt, "@angular/core", "@angular/common",
+             svelte, "@sveltejs/kit", astro, "@remix-run/react", vite, webpack, webpack-dev-server,
+             dompurify, sanitize-html, jquery, lodash, axios]
+  severities: [critical]
+  max_pages: 3
+
+# CISA Known Exploited Vulnerabilities: entries mentioning any of these.
+kev:
+  match: [chromium, chrome, v8, webkit, safari, firefox, next.js, react]
+
+# Mozilla Foundation Security Advisories for Firefox.
+mfsa:
+  latest: 15
+
+# trusted: keep every entry (no keyword dropping).
+# category: fixed category for the feed, skipping keyword routing.
+# require_any: entry must mention one of these before it is considered at all.
+feeds:
+  - {name: PortSwigger Research, url: "https://portswigger.net/research/rss", trusted: true}
+  - {name: CTBB Lab, url: "https://lab.ctbb.show/feed.xml", trusted: true}
+  - {name: Jorian Woltjer, url: "https://jorianwoltjer.com/blog/rss.xml", trusted: true}
+  - {name: DOMPurify Releases, url: "https://github.com/cure53/DOMPurify/releases.atom", category: xss-dom}
+  - name: Chrome Releases
+    url: https://chromereleases.googleblog.com/feeds/posts/default
+    category: browser-engine
+    require_any: [security fix, CVE-]
+  - name: WebKit
+    url: https://webkit.org/feed/
+    category: browser-engine
+    require_any: [CVE-, vulnerability, security fix]
+  - {name: Mozilla Security, url: "https://blog.mozilla.org/security/feed/"}
+  - name: Project Zero
+    url: https://projectzero.google/feed.xml
+    require_any: [browser, Chrome, V8, WebKit, Firefox, JavaScript]
+  - name: Google Security
+    url: https://security.googleblog.com/feeds/posts/default
+    require_any: [XSS, CSRF, Chrome, browser, JavaScript]
+  - name: GitHub Security Lab
+    url: https://github.blog/tag/github-security-lab/feed/
+    require_any: [XSS, CSRF, CORS, browser, JavaScript, prototype pollution]
+  - name: SonarSource
+    url: https://www.sonarsource.com/blog/rss.xml
+    require_any: [XSS, CSRF, CORS, prototype pollution, JavaScript]
+  - name: Doyensec
+    url: https://blog.doyensec.com/atom.xml
+    require_any: [XSS, CSRF, CORS, browser, JavaScript, OAuth, postMessage, prototype pollution]
+  - name: Trail of Bits
+    url: https://blog.trailofbits.com/feed/
+    require_any: [XSS, CSRF, CORS, browser, JavaScript, prototype pollution]
+  - name: huli
+    url: https://blog.huli.tw/atom.xml
+    require_any: [XSS, CSRF, CORS, CSP, browser, CTF]
+  - name: Next.js Blog
+    url: https://nextjs.org/feed.xml
+    require_any: [CVE-, vulnerability, security]
+  - {name: React Blog, url: "https://react.dev/rss.xml", require_any: [CVE-, vulnerability]}
+  - {name: Angular Blog, url: "https://blog.angular.dev/feed", require_any: [CVE-, vulnerability, XSS]}
+
+# Used for trusted feeds and advisories that match no keyword or CWE.
+default_category: framework-npm
+
+# Order breaks ties. Keywords are case-insensitive whole words.
+categories:
+  - slug: xss-dom
+    cwes: [CWE-79, CWE-1321]
+    keywords: [XSS, cross-site scripting, DOM, DOMPurify, innerHTML, prototype pollution, gadget, gadgets]
+  - slug: browser-engine
+    keywords: [Chrome, Chromium, V8, WebKit, Safari, SpiderMonkey, Firefox, WebAssembly, Wasm, Fetch API]
+  - slug: auth-cors-csrf
+    cwes: [CWE-352, CWE-601, CWE-346, CWE-1021]
+    keywords: [CORS, CSP, Content Security Policy, SameSite, CSRF, cross-site request forgery, OAuth, redirect_uri, open redirect, postMessage, cache poisoning, clickjacking]
+  - slug: framework-npm
+    keywords: [React, Next.js, Vue, Svelte, Angular, Vite, Webpack, npm]

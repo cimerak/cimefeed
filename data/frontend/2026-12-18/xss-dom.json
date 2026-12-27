@@ -1,0 +1,66 @@
+[
+  {
+    "id": "9bae7ebf2f15ee80",
+    "hash": "9bae7ebf2f15ee805e475aa28ac28a050c6ccb54ac127ce486092337dc813527",
+    "domain": "frontend",
+    "date": "2026-12-18",
+    "published_at": "2026-12-18T23:21:04Z",
+    "category": "xss-dom",
+    "title": "Cross-Site Scripting in Vaadin Icon via an SVG Loaded Through the src Property",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-4j9p-q6f9-vmwg",
+    "tags": [
+      "CVE-2026-136173",
+      "low",
+      "CWE-79",
+      "com.vaadin:vaadin",
+      "com.vaadin:vaadin-core",
+      "com.vaadin:vaadin-icons-flow",
+      "@vaadin/icon"
+    ],
+    "summary": "Cross-site scripting in Vaadin Icon. fetches an SVG and renders its markup with Lit unsafeSVG without sanitization, so SVG event-handler attributes execute script in the application origin when the application binds src to attacker-influenced data. Flow SvgIcon (src constructors, setSrc) reaches the same sink. Full ad…"
+  },
+  {
+    "id": "0d88314185e0c28a",
+    "hash": "0d88314185e0c28a10e2d8815cabccb0c0480a36ad3970b68b967b7ac64e66b6",
+    "domain": "frontend",
+    "date": "2026-12-18",
+    "published_at": "2026-12-18T23:19:33Z",
+    "category": "xss-dom",
+    "title": "Vaadin Rich Text Editor video embeds enable stored cross-site scripting",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-25pm-c39m-65gr",
+    "tags": [
+      "CVE-2026-120350",
+      "medium",
+      "CWE-79",
+      "@vaadin/rich-text-editor",
+      "com.vaadin:vaadin-rich-text-editor-flow",
+      "com.vaadin:vaadin",
+      "com.vaadin:vaadin-core"
+    ],
+    "summary": "Summary The Vaadin Rich Text Editor exports a video embed without escaping its value and then parses the resulting HTML into live DOM, so a crafted embed runs script in the browser of anyone who opens the content. Details The editor bundles Quill 2.0.3, whose video blot writes its value into a link without escaping it…"
+  },
+  {
+    "id": "a40689677af59169",
+    "hash": "a40689677af591698314f5a7dda5d47dbdcdf9182a572983c746dd84b4d076aa",
+    "domain": "frontend",
+    "date": "2026-12-18",
+    "published_at": "2026-12-18T21:45:35Z",
+    "category": "xss-dom",
+    "title": "Prototype pollution in Vaadin Charts and Component Base deep merge helpers",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-gwfx-7pfc-xg68",
+    "tags": [
+      "CVE-2026-91860",
+      "medium",
+      "CWE-1321",
+      "com.vaadin:vaadin",
+      "com.vaadin:vaadin-core",
+      "com.vaadin:vaadin-charts-flow",
+      "@vaadin/charts",
+      "@vaadin/component-base"
+    ],
+    "summary": "A prototype pollution vulnerability exists in the deep merge helpers of Vaadin Charts and Vaadin Component Base. Merging an object the application does not control into a chart configuration or into a component's i18n property writes onto Object.prototype, making the injected properties visible to every object in the…"
+  }
+]

@@ -1,0 +1,23 @@
+[
+  {
+    "id": "bf6910e3e92e2428",
+    "hash": "bf6910e3e92e2428b10fe5c3bc9472426c53172ea0cc4db7d49490d2e1b7f4ec",
+    "domain": "frontend",
+    "date": "2026-12-22",
+    "published_at": "2026-12-22T19:44:50Z",
+    "category": "auth-cors-csrf",
+    "title": "chrome-devtools-axi: DNS rebinding against the unauthenticated local bridge yields full control of the user's Chrome session via arbitrary CDP commands",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-x439-jhfh-v9x2",
+    "tags": [
+      "CVE-2026-102343",
+      "high",
+      "CWE-290",
+      "CWE-306",
+      "CWE-346",
+      "CWE-352",
+      "chrome-devtools-axi"
+    ],
+    "summary": "Summary `chrome-devtools-axi` runs a long-lived local \"bridge\" HTTP server (default `http://127.0.0.1:9224`) that proxies requests straight into `chrome-devtools-mcp`, which drives a real Chrome instance over the Chrome DevTools Protocol (CDP). The server's request handler dispatches purely on HTTP method and path: it…"
+  }
+]

@@ -1,0 +1,20 @@
+[
+  {
+    "id": "28bb10308382c798",
+    "hash": "28bb10308382c798f4b971044e3dc3d24a537ef67311907d2b0eb6c4c3a3b8b7",
+    "domain": "frontend",
+    "date": "2026-10-15",
+    "published_at": "2026-10-15T20:15:27Z",
+    "category": "auth-cors-csrf",
+    "title": "Nuxt OG Image cache poisoning through derivable cache keys on unsigned dynamic image routes",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-2x6f-rp82-ppmj",
+    "tags": [
+      "CVE-2026-102527",
+      "medium",
+      "CWE-349",
+      "nuxt-og-image"
+    ],
+    "summary": "**Vendor:** Nuxt **Product:** Nuxt OG Image **Version:** 6.2.5 **Description:** Due to the specifics of caching and key generation in the Open Graph image cache created by the module, an unauthenticated attacker can modify the content of the image (for example, the `title` parameter) that is delivered to the user. **I…"
+  }
+]

@@ -1,0 +1,64 @@
+[
+  {
+    "id": "7f8b4b243d12ff35",
+    "hash": "7f8b4b243d12ff35236adb514c7fe573a405f352aa8514a1f715f37ecff1a216",
+    "domain": "frontend",
+    "date": "2026-10-14",
+    "published_at": "2026-10-14T18:00:00Z",
+    "category": "framework-npm",
+    "title": "Next.js Security Update for Upstream Vulnerabilities",
+    "source": "Next.js Blog",
+    "url": "https://nextjs.org/blog/nextjs-security-update-october-14-2026",
+    "tags": [],
+    "summary": "The October 14, 2026 out-of-band security update for Next.js is now available"
+  },
+  {
+    "id": "97dbdbfdc39652d2",
+    "hash": "97dbdbfdc39652d209a56adfbffb87747b294348c20aea82460890f1ccab5a2d",
+    "domain": "frontend",
+    "date": "2026-10-14",
+    "published_at": "2026-10-14T15:32:28Z",
+    "category": "framework-npm",
+    "title": "nodejs-whisper allows OS command injection through crafted audio file paths",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-2f48-3555-fpx6",
+    "tags": [
+      "CVE-2026-110644",
+      "critical",
+      "CWE-78",
+      "nodejs-whisper"
+    ],
+    "summary": "nodejs-whisper through 0.3.1 contains an OS command injection vulnerability in convertToWavType() that allows attackers to execute commands by supplying crafted audio file paths. Attackers can provide file names containing $() command substitution or closing quotes, which are interpolated into an ffmpeg command run vi…"
+  },
+  {
+    "id": "aa547e9e39302526",
+    "hash": "aa547e9e39302526d8f3688a871b269efdc5d21cc8236f4f2346ffd363a07bec",
+    "domain": "frontend",
+    "date": "2026-10-14",
+    "published_at": "2026-10-14T15:32:27Z",
+    "category": "framework-npm",
+    "title": "git-diff: OS command injection vulnerability via crafted strings to the gitDiff API",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-6wfj-92cw-88vg",
+    "tags": [
+      "CVE-2026-110634",
+      "critical",
+      "CWE-78",
+      "git-diff"
+    ],
+    "summary": "git-diff before 2.0.7 contains an OS command injection vulnerability that allows attackers to execute shell commands by supplying crafted strings to the gitDiff API. Attackers who control a diffed document string can embed $(cmd) or backtick substitutions that shelljs.exec evaluates, running commands with Node.js proc…"
+  },
+  {
+    "id": "cd7f6fd702196fd6",
+    "hash": "cd7f6fd702196fd63a06627a1ec58de7b316d2c14c4ee60b3d7d322bcc344e1f",
+    "domain": "frontend",
+    "date": "2026-10-14",
+    "published_at": "2026-10-14T11:00:00Z",
+    "category": "framework-npm",
+    "title": "Package managers have an integrity problem",
+    "source": "Trail of Bits",
+    "url": "https://blog.trailofbits.com/2026/10/14/package-managers-have-an-integrity-problem/",
+    "tags": [],
+    "summary": "I tested 25 of the most popular package managers to check whether they detect a compromised package repository injecting malicious code into legitimate packages. This code integrity problem could be solved using cryptographic hashes or signatures, but many package managers are still vulnerable to this threat. Of the 2…"
+  }
+]

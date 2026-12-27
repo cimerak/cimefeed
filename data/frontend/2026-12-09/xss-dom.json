@@ -1,0 +1,20 @@
+[
+  {
+    "id": "50221f3e77957169",
+    "hash": "50221f3e779571696f659b2c33030d2569b3eb0c6dccf22606a2b29d65b9200a",
+    "domain": "frontend",
+    "date": "2026-12-09",
+    "published_at": "2026-12-09T22:21:07Z",
+    "category": "xss-dom",
+    "title": "Saulx Utils: Prototype pollution possible in deepMerge and deepMergeArrays",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-h939-v5pf-p5xq",
+    "tags": [
+      "CVE-2026-113777",
+      "high",
+      "CWE-1321",
+      "@saulx/utils"
+    ],
+    "summary": "Vulnerability Disclosure Report (Server-Side Prototype Pollution) --- Title Server-Side Prototype Pollution in `@saulx/utils@6.7.2` via `deepMerge()` and `deepMergeArrays()` --- Summary `@saulx/utils` versions `<= 6.7.2` are vulnerable to server-side prototype pollution (CWE-1321) in the `deepMergeArrays()` and `deepM…"
+  }
+]

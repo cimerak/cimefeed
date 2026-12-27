@@ -1,0 +1,17 @@
+[
+  {
+    "id": "5be1ae7fb90886ff",
+    "hash": "5be1ae7fb90886ffb40eda583e7e36194bf9d84698052b282ba3fbd0a74724cb",
+    "domain": "frontend",
+    "date": "2024-04-04",
+    "published_at": "2024-04-04T19:27:41Z",
+    "category": "browser-engine",
+    "title": "Rapidly Leveling up Firefox Security",
+    "source": "Mozilla Security",
+    "url": "https://blog.mozilla.org/security/2024/04/04/rapidly-leveling-up-firefox-security/",
+    "tags": [
+      "Security"
+    ],
+    "summary": "At Mozilla, we believe in an open web that is safe to use. To that end, we improve and maintain the security of people using Firefox around the world. This includes a solid track record of responding to security bugs in the wild, especially with bug bounty programs such as Pwn2Own. As soon as we discover a critical se…"
+  }
+]

@@ -1,0 +1,39 @@
+[
+  {
+    "id": "dfb1898c125ba880",
+    "hash": "dfb1898c125ba880771748f420339cef80a7aabeeaf65f3088aa529d5d5821b6",
+    "domain": "frontend",
+    "date": "2026-08-17",
+    "published_at": "2026-08-17T17:32:47Z",
+    "category": "browser-engine",
+    "title": "vm2: NodeVM `builtin: ['*']` exposes `os` and `dns` — process-wide observability reads AND writes that hijack the host (sibling class of GHSA-9g8x-92q2-p28f)",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-m5w8-4gq2-6f8x",
+    "tags": [
+      "critical",
+      "CWE-200",
+      "CWE-285",
+      "CWE-732",
+      "vm2"
+    ],
+    "summary": "NodeVM `builtin: ['*']` exposes `os` and `dns` — process-wide observability reads AND writes that hijack the host (sibling class of GHSA-9g8x-92q2-p28f) **CWE**: CWE-200 (Exposure of Sensitive Information to an Unauthorized Actor) chained with CWE-732 (Incorrect Permission Assignment for Critical Resource) and CWE-285…"
+  },
+  {
+    "id": "93a2c9979060f4d3",
+    "hash": "93a2c9979060f4d311fc90865f0d24c33b7834beea19d991513080f60290447b",
+    "domain": "frontend",
+    "date": "2026-08-17",
+    "published_at": "2026-08-17T17:32:41Z",
+    "category": "browser-engine",
+    "title": "vm2: Sandbox Breakout Using Dangerous Host Proto Mutators",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-cfcw-xp6x-25gj",
+    "tags": [
+      "CVE-2026-47698",
+      "critical",
+      "CWE-913",
+      "vm2"
+    ],
+    "summary": "Summary VM2 suffers from a sandbox breakout vulnerability. This allows attackers to write code which can escape from the VM2 sandbox and execute arbitrary commands on the host system. Details The fix for https://github.com/patriksimek/vm2/security/advisories/GHSA-v6mx-mf47-r5wg is insufficient and can be bypassed by r…"
+  }
+]

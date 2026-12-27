@@ -1,0 +1,20 @@
+[
+  {
+    "id": "d5d671be689ed54b",
+    "hash": "d5d671be689ed54bf9ed466cd5bba9ee51a28661cc8111b8e91bf7848ff10391",
+    "domain": "frontend",
+    "date": "2026-07-28",
+    "published_at": "2026-07-28T22:19:23Z",
+    "category": "framework-npm",
+    "title": "@hypequery/clickhouse has SQL Injection in parameter escaping that allows arbitrary SQL execution",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-6wcc-39rp-hh9p",
+    "tags": [
+      "CVE-2026-54658",
+      "critical",
+      "CWE-89",
+      "@hypequery/clickhouse"
+    ],
+    "summary": "A SQL injection vulnerability exists in the `escapeValue()` function used for parameter substitution. `escapeValue()` dispatches on the type of the parameter value, and two of its branches failed to escape safely. An attacker who can control a parameter value can terminate the enclosing string literal and have the res…"
+  }
+]

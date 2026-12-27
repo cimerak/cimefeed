@@ -1,0 +1,15 @@
+[
+  {
+    "id": "bb41d9be585f489b",
+    "hash": "bb41d9be585f489b211c7c58cb669fcfb0875a2f98088eba2b85d8f4677569c8",
+    "domain": "frontend",
+    "date": "2026-04-09",
+    "published_at": "2026-04-09T17:07:00Z",
+    "category": "browser-engine",
+    "title": "Protecting Cookies with Device Bound Session Credentials",
+    "source": "Google Security",
+    "url": "http://security.googleblog.com/2026/04/protecting-cookies-with-device-bound.html",
+    "tags": [],
+    "summary": "Posted by Ben Ackerman, Chrome team, Daniel Rubery, Chrome team and Guillaume Ehinger, Google Account Security team Following our April 2024 announcement , Device Bound Session Credentials (DBSC) is now entering public availability for Windows users on Chrome 146, and expanding to macOS in an upcoming Chrome release.…"
+  }
+]

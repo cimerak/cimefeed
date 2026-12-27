@@ -1,0 +1,15 @@
+[
+  {
+    "id": "663719b9685e12f9",
+    "hash": "663719b9685e12f923b4d01fa51ce8b9ebaa9a0cb530ff17cd2451f81b6bcf82",
+    "domain": "frontend",
+    "date": "2026-02-23",
+    "published_at": "2026-02-23T00:00:00Z",
+    "category": "xss-dom",
+    "title": "Total.js RCE gadgets all around",
+    "source": "CTBB Lab",
+    "url": "https://lab.ctbb.show/research/totaljs-rce-gadgets",
+    "tags": [],
+    "summary": "Overview In this article, I’ll walk you through some security vulnerabilities recently found in Total.js framework versions 4 and 5. If you’re not familiar with it, Total.js is a full-stack Node.js framework built entirely in pure JavaScript with zero external dependencies. That self-contained design is great for keep…"
+  }
+]

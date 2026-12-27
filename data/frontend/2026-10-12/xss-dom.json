@@ -1,0 +1,15 @@
+[
+  {
+    "id": "3db8e6c590d81166",
+    "hash": "3db8e6c590d81166fa04354e21cfc46d056cd0fb513ddd12445aa695b6c1b006",
+    "domain": "frontend",
+    "date": "2026-10-12",
+    "published_at": "2026-10-12T12:38:37Z",
+    "category": "xss-dom",
+    "title": "DOMPurify 3.4.17",
+    "source": "DOMPurify Releases",
+    "url": "https://github.com/cure53/DOMPurify/releases/tag/3.4.17",
+    "tags": [],
+    "summary": "Fixed an issue with IN_PLACE , SAFE_FOR_TEMPLATES and shadow roots, thanks @manus-pi Fixed IN_PLACE handling of nodes that hooks or custom elements tough during sanitization, thanks @uttej-badwane Fixed the SMIL attributeName guard in XHTML mode, thanks @Koukyosyumei Hardened several smaller edge cases (namespaces, li…"
+  }
+]

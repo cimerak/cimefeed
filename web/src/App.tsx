@@ -1,0 +1,186 @@
+import { useEffect, useMemo, useState } from 'react'
+import BugCard from './components/BugCard'
+import Pagination, { PAGE_SIZES } from './components/Pagination'
+import type { FeedItem, Status } from './types'
+
+const chip = 'cursor-pointer border px-1.5 py-0.5 font-mono text-xs'
+const control = 'border border-zinc-700 bg-zinc-900 px-2 py-1.5 font-mono text-sm'
+const unique = (values: string[]) => [...new Set(values)].sort()
+const CHIP_LIMIT = 10
+const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec']
+
+/** "2024-11-12" -> "12 Nov 2024", independent of the viewer's time zone. */
+function dayLabel(date: string) {
+  const [year, month, day] = date.split('-').map(Number)
+  return `${day} ${MONTHS[month - 1]} ${year}`
+}
+
+function byDay(items: FeedItem[]) {
+  const days = new Map<string, FeedItem[]>()
+  for (const item of items) days.set(item.date, [...(days.get(item.date) ?? []), item])
+  return [...days]
+}
+
+export default function App() {
+  const [items, setItems] = useState<FeedItem[] | null>(null)
+  const [error, setError] = useState('')
+  const [query, setQuery] = useState('')
+  const [domain, setDomain] = useState('')
+  const [category, setCategory] = useState('')
+  const [allChips, setAllChips] = useState(false)
+  const [status, setStatus] = useState<Status | null>(null)
+  const [page, setPage] = useState(1)
+  const [size, setSize] = useState(PAGE_SIZES[0])
+
+  useEffect(() => {
+    fetch('data/index.json', { cache: 'no-cache' })
+      .then((response) => {
+        if (!response.ok) throw new Error(`HTTP ${response.status}`)
+        return response.json()
+      })
+      .then(setItems)
+      .catch((e: Error) => setError(e.message))
+    // Optional: the feed still works without a status file.
+    fetch('data/status.json', { cache: 'no-cache' })
+      .then((response) => (response.ok ? response.json() : null))
+      .then(setStatus)
+      .catch(() => {})
+  }, [])
+
+  const searchable = useMemo(
+    () =>
+      (items ?? []).map((item) => ({
+        item,
+        text: [item.title, item.summary, item.source, ...item.tags].join(' ').toLowerCase(),
+      })),
+    [items],
+  )
+  const inDomain = (items ?? []).filter((i) => !domain || i.domain === domain)
+  const terms = query.toLowerCase().split(/\s+/).filter(Boolean)
+  const results = searchable
+    .filter(
+      ({ item, text }) =>
+        (!domain || item.domain === domain) &&
+        (!category || item.category === category) &&
+        terms.every((term) => text.includes(term)),
+    )
+    .map(({ item }) => item)
+
+  const total = Math.max(1, Math.ceil(results.length / size))
+  const current = Math.min(page, total)
+  const shown = results.slice((current - 1) * size, current * size)
+
+  /** Any filter change returns to the first page. */
+  const filter = (set: (value: string) => void) => (value: string) => {
+    set(value)
+    setPage(1)
+  }
+
+  const counts = new Map<string, number>()
+  for (const item of inDomain) counts.set(item.category, (counts.get(item.category) ?? 0) + 1)
+  const categories = unique([...counts.keys()])
+  const chips = categories.filter((c, i) => allChips || i < CHIP_LIMIT || c === category)
+
+  const age = status ? (Date.now() - Date.parse(status.last_run)) / 3_600_000 : 0
+  const stale = age > 36
+
+  const pagination = (
+    <Pagination
+      page={current}
+      total={total}
+      size={size}
+      onPage={setPage}
+      onSize={(n) => {
+        setSize(n)
+        setPage(1)
+      }}
+    />
+  )
+
+  return (
+    <main className="mx-auto max-w-4xl space-y-4 p-4">
+      <header className="flex items-baseline justify-between border-b border-zinc-800 pb-2">
+        <h1 className="font-mono text-xl font-bold text-emerald-400">cime-feed</h1>
+        <span className="font-mono text-xs text-zinc-500">
+          {results.length} / {items?.length ?? 0} items
+          {status && ` · updated ${age < 1 ? 'under 1' : Math.floor(age)}h ago`}
+        </span>
+      </header>
+
+      {status && (stale || status.failed.length > 0) && (
+        <p role="alert" className="border border-amber-800 p-2 font-mono text-xs text-amber-300">
+          {stale && `No ingestion for ${Math.floor(age)} hours: check the Actions tab. `}
+          {status.failed.length > 0 && `Failed last run: ${status.failed.join(', ')}`}
+        </p>
+      )}
+
+      <div className="flex flex-wrap gap-2">
+        <input
+          type="search"
+          autoFocus
+          aria-label="Search"
+          placeholder="Search title, summary, source, tags"
+          className={`${control} min-w-60 flex-1`}
+          value={query}
+          onChange={(e) => filter(setQuery)(e.target.value)}
+        />
+        <select
+          aria-label="Domain"
+          className={control}
+          value={domain}
+          onChange={(e) => {
+            filter(setDomain)(e.target.value)
+            setCategory('')
+          }}
+        >
+          <option value="">All domains</option>
+          {unique((items ?? []).map((i) => i.domain)).map((d) => (
+            <option key={d}>{d}</option>
+          ))}
+        </select>
+      </div>
+
+      <div className="flex flex-wrap gap-1" role="group" aria-label="Category">
+        {['', ...chips].map((c) => (
+          <button
+            key={c}
+            aria-pressed={c === category}
+            className={`${chip} ${c === category ? 'border-emerald-500 text-emerald-300' : 'border-zinc-800 text-zinc-400'}`}
+            onClick={() => filter(setCategory)(c)}
+          >
+            {c || 'all'} <span className="text-zinc-600">{c ? counts.get(c) : inDomain.length}</span>
+          </button>
+        ))}
+        {categories.length > CHIP_LIMIT && (
+          <button className={`${chip} border-zinc-800 text-sky-400`} onClick={() => setAllChips(!allChips)}>
+            {allChips ? 'less' : `+${categories.length - chips.length} more`}
+          </button>
+        )}
+      </div>
+
+      {error ? (
+        <p className="text-red-400">Could not load data/index.json: {error}</p>
+      ) : items === null ? (
+        <p className="text-zinc-500">Loading…</p>
+      ) : (
+        <>
+          {pagination}
+          {byDay(shown).map(([date, group]) => (
+            <section key={date} aria-label={dayLabel(date)}>
+              <h2 className="mb-2 flex items-center gap-3 font-mono text-xs text-zinc-400">
+                {dayLabel(date)}
+                <span className="h-px flex-1 bg-zinc-800" />
+              </h2>
+              <ul className="space-y-1.5">
+                {group.map((item) => (
+                  <BugCard key={item.hash} item={item} showDomain={!domain} />
+                ))}
+              </ul>
+            </section>
+          ))}
+          {shown.length === 0 ? <p className="text-zinc-500">No matching items.</p> : pagination}
+        </>
+      )}
+    </main>
+  )
+}

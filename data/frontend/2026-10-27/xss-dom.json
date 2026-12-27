@@ -1,0 +1,60 @@
+[
+  {
+    "id": "478e4bcef5d732cb",
+    "hash": "478e4bcef5d732cbf0def7c2095c22715a05349fd5a7262246e9bd459fb769b3",
+    "domain": "frontend",
+    "date": "2026-10-27",
+    "published_at": "2026-10-27T21:07:12Z",
+    "category": "xss-dom",
+    "title": "TinyMCE Cross-Site Scripting (XSS) vulnerability using media plugin `data-mce-object` serialization",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-mf2p-h6hf-fcwm",
+    "tags": [
+      "CVE-2026-116675",
+      "high",
+      "CWE-79",
+      "tinymce",
+      "TinyMCE",
+      "tinymce/tinymce"
+    ],
+    "summary": "Impact Stored XSS vulnerability in the media plugin. Attackers can inject malicious scripts via elements crafted through the data-mce-object attribute, which are created and executed before sanitization. Impacts users of TinyMCE with the media plugin enabled. Patches This vulnerability has been patched in TinyMCE 8.9.…"
+  },
+  {
+    "id": "cf79144f2ec63372",
+    "hash": "cf79144f2ec63372e4ec87013796a77c0316f6ca0bb78f27f04a9d03bfee1fda",
+    "domain": "frontend",
+    "date": "2026-10-27",
+    "published_at": "2026-10-27T21:05:13Z",
+    "category": "xss-dom",
+    "title": "CKEditor: Cross-site scripting (XSS) in the engine package",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-v6mg-96c6-gmpq",
+    "tags": [
+      "CVE-2026-116687",
+      "low",
+      "CWE-79",
+      "ckeditor5",
+      "@ckeditor/ckeditor5-engine"
+    ],
+    "summary": "Impact A Cross-Site Scripting (XSS) vulnerability has been discovered in the CKEditor 5 engine. This vulnerability could be triggered by inserting specially crafted markup under a specific General HTML Support configuration that allows inserting objects, leading to unauthorized JavaScript code execution in a browser c…"
+  },
+  {
+    "id": "7db756f793e2f4e1",
+    "hash": "7db756f793e2f4e1bf97a3d980cd8e978b0f801703c79ddfa56fddd792fcc1e1",
+    "domain": "frontend",
+    "date": "2026-10-27",
+    "published_at": "2026-10-27T21:05:06Z",
+    "category": "xss-dom",
+    "title": "CKEditor: Cross-site scripting (XSS) in the engine package",
+    "source": "GitHub Advisory",
+    "url": "https://github.com/advisories/GHSA-rh54-vffm-5fvp",
+    "tags": [
+      "CVE-2026-116688",
+      "high",
+      "CWE-79",
+      "ckeditor5",
+      "@ckeditor/ckeditor5-engine"
+    ],
+    "summary": "Impact A Cross-Site Scripting (XSS) vulnerability has been discovered in the CKEditor 5 engine. This vulnerability is caused by a prototype pollution issue in the `es-toolkit` library used in the CKEditor 5 codebase. This vulnerability could lead to unauthorized JavaScript code execution when the editor processes inco…"
+  }
+]
