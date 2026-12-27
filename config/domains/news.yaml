@@ -70,4 +70,4 @@ feeds:
   - {name: Exodus Intelligence, category: writeups, url: https://blog.exodusintel.com/feed/}
   - {name: Trail of Bits, category: writeups, url: https://blog.trailofbits.com/feed/}
   - {name: secret.club, category: writeups, url: https://secret.club/feed.xml}
-  - {name: 0xdf, category: writeups, url: https://0xdf.gitlab.io/feed.xml}
+  - {name: "0xdf", category: writeups, url: https://0xdf.gitlab.io/feed.xml}

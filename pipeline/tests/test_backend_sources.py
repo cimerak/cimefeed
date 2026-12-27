@@ -1,3 +1,4 @@
+import yaml
 from pathlib import Path
 
 import respx
@@ -69,3 +70,11 @@ def test_ghsa_malware_block_says_which_versions_are_bad():
     assert item.category == "malicious-package"
     assert item.text == "Bad versions: 1.0.1. Steals tokens."
     assert item.tags == ["evil", "npm"]
+
+
+def test_feed_names_are_text():
+    # Unquoted YAML such as 0xdf is read as a number.
+    root = Path(__file__).resolve().parents[2] / "config" / "domains"
+    for path in root.glob("*.yaml"):
+        for feed in yaml.safe_load(path.read_text()).get("feeds") or []:
+            assert isinstance(feed["name"], str), f"{path.name}: {feed['name']!r}"
