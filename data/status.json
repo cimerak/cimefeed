@@ -1,6 +1,8 @@
 {
-  "last_run": "2026-12-27T15:12:11Z",
-  "new_items": 577,
-  "sources": 52,
-  "failed": []
+  "last_run": "2026-12-27T16:00:05Z",
+  "new_items": 2125,
+  "sources": 86,
+  "failed": [
+    "Hacker News"
+  ]
 }
