@@ -1,6 +1,8 @@
 import { useEffect, useMemo, useState } from 'react'
 import BugCard from './components/BugCard'
+import HtmlViewer from './components/HtmlViewer'
 import Links from './components/Links'
+import MarkdownViewer from './components/MarkdownViewer'
 import Pagination, { PAGE_SIZES } from './components/Pagination'
 import type { FeedItem, Status } from './types'
 
@@ -123,6 +125,8 @@ export default function App() {
   return (
     <main className="mx-auto max-w-4xl space-y-4 p-4 pb-16 lg:pb-4">
       <Links />
+      <MarkdownViewer />
+      <HtmlViewer />
       <header className="flex items-baseline justify-between border-b border-zinc-800 pb-2">
         <h1 className="font-mono text-xl font-bold text-emerald-400">
           <a
